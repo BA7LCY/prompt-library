@@ -1,0 +1,5719 @@
+{
+  "presets": [],
+  "fragments": [
+    {
+      "id": "a018eaca9c2632387a007919790ff42d",
+      "name": "站立",
+      "category": "action",
+      "prompt": "standing",
+      "description": "角色直立站着。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "dbbeacf2882f8e99fe946c807e363b93",
+      "name": "坐姿",
+      "category": "action",
+      "prompt": "sitting",
+      "description": "角色处于坐着的状态。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "589b4efd2dddf2891ed4c6888ab0456f",
+      "name": "跪姿",
+      "category": "action",
+      "prompt": "kneeling",
+      "description": "双膝或膝部着地的跪姿。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4276d4fe0f3e58f490359911bb77cf6b",
+      "name": "单膝跪地",
+      "category": "action",
+      "prompt": "on_one_knee",
+      "description": "一条腿跪地，另一条腿支撑。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1523601453d4c406777dcb9351473654",
+      "name": "躺卧",
+      "category": "action",
+      "prompt": "lying",
+      "description": "身体整体处于躺着的状态。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "355de0e64343f06b9a5e6399d4edbbf0",
+      "name": "仰躺",
+      "category": "action",
+      "prompt": "on_back",
+      "description": "背部朝下躺着。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4b5f11801c5526a4fc86df71fd1c3bec",
+      "name": "侧躺",
+      "category": "action",
+      "prompt": "on_side",
+      "description": "身体侧向躺着。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1efa087491320c6a131a02490720df9f",
+      "name": "俯卧",
+      "category": "action",
+      "prompt": "on_stomach",
+      "description": "腹部朝下趴着。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "796c9860d7058ae4513281cf77859f3d",
+      "name": "蹲姿",
+      "category": "action",
+      "prompt": "squatting",
+      "description": "屈膝降低身体重心的蹲姿。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c492a6bfd441910febca52f445d10d85",
+      "name": "斜躺 / 倚躺",
+      "category": "action",
+      "prompt": "reclining",
+      "description": "身体向后倚靠、半躺半坐。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "bf4c6b7271be06704d85ffcdc65be823",
+      "name": "保持平衡",
+      "category": "action",
+      "prompt": "balancing",
+      "description": "身体处于明显维持平衡的姿态。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1bc25bb395c576a0ad2495de59f6c7ca",
+      "name": "单腿站立",
+      "category": "action",
+      "prompt": "standing_on_one_leg",
+      "description": "只用一条腿支撑身体站立。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "feb126c315bfc886509f7a9a316b4c8a",
+      "name": "分腿站姿",
+      "category": "action",
+      "prompt": "legs_apart",
+      "description": "站立时双腿明显分开。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2bfe6fc4b7e6a8a1686c7f64fdadfa8d",
+      "name": "正座",
+      "category": "action",
+      "prompt": "seiza",
+      "description": "日式正座，跪坐在脚跟上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2d1c76f65410d7c185ddf411ea3a16f6",
+      "name": "鸭子坐 / W坐",
+      "category": "action",
+      "prompt": "wariza",
+      "description": "双腿分别折向身体两侧的坐姿。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f092e2b557b0507af3a9bc05b3f5c036",
+      "name": "横座",
+      "category": "action",
+      "prompt": "yokozuwari",
+      "description": "双腿并拢折向身体一侧。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e4366fd81c68ef41867be1921f096507",
+      "name": "盘腿坐 / 胡坐",
+      "category": "action",
+      "prompt": "indian_style",
+      "description": "双腿交叉盘坐。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "70b9b49284f0ad12babc81144b69e66a",
+      "name": "莲花坐",
+      "category": "action",
+      "prompt": "lotus_position",
+      "description": "双腿盘起、双脚置于对侧大腿附近。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "005f08794ab22c632f240137d78bec80",
+      "name": "蝴蝶坐",
+      "category": "action",
+      "prompt": "butterfly_sitting",
+      "description": "屈膝向两侧打开，双脚靠近。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1b0f02d629f2be7e7e1ecc18989049dd",
+      "name": "4字坐姿",
+      "category": "action",
+      "prompt": "figure_four_sitting",
+      "description": "一只脚踝搭在另一条腿上形成4字。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "98908de1341141ce3610bdcbb4f90798",
+      "name": "抱膝坐",
+      "category": "action",
+      "prompt": "hugging_own_legs",
+      "description": "坐着抱住自己的双腿或膝盖。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "755e05f36288971ee6579e51231c5bf1",
+      "name": "胎儿姿势",
+      "category": "action",
+      "prompt": "fetal_position",
+      "description": "身体蜷缩，膝盖靠近胸部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f55db7999a0b8c01eeefcd74f481df7c",
+      "name": "交叉双腿",
+      "category": "action",
+      "prompt": "crossed_legs",
+      "description": "双腿交叉或翘腿的姿态。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "30140cb9b4754dc1017006a015a1aa20",
+      "name": "四肢着地",
+      "category": "action",
+      "prompt": "all_fours",
+      "description": "双手和双膝等四点支撑身体。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "162e1b2b0cffc4510a494ce14a0efa26",
+      "name": "上身趴低臀部抬高",
+      "category": "action",
+      "prompt": "top-down_bottom-up",
+      "description": "前半身压低、臀部明显抬高。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5b39f1fd24b00540053cf396f067cc5f",
+      "name": "伏地 / 跪伏",
+      "category": "action",
+      "prompt": "prostration",
+      "description": "跪地并将上身俯伏到地面。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f8ad94316f57807f3fe24a657e6e2f0c",
+      "name": "胸部支撑倒立",
+      "category": "action",
+      "prompt": "chest_stand",
+      "description": "胸部着地支撑，双腿向上翻起。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3cb985c3b1da2221833dfd52693ed26e",
+      "name": "畏缩蜷缩",
+      "category": "action",
+      "prompt": "cowering",
+      "description": "因害怕而缩起身体、降低姿态。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ea1dc68cc828fd7ce70049543ce5983a",
+      "name": "十字受刑姿势",
+      "category": "action",
+      "prompt": "crucifixion",
+      "description": "身体展开并呈类似十字架固定姿态。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fa8367aa70ae65e51e2c72f6e3056e2b",
+      "name": "脸着地",
+      "category": "action",
+      "prompt": "faceplant",
+      "description": "身体向前倒下，脸部贴地。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "cbcbc87ccd56a65e7eae7eef5a238ff7",
+      "name": "战斗架势",
+      "category": "action",
+      "prompt": "fighting_stance",
+      "description": "摆出准备攻击或防御的战斗姿势。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "da36a28706d590f855b1f9c8e838228e",
+      "name": "拔刀术架势",
+      "category": "action",
+      "prompt": "battoujutsu_stance",
+      "description": "手靠近刀柄，摆出准备拔刀的姿势。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ffaa68f002eb65a7f8a2843160869fc0",
+      "name": "伸展身体",
+      "category": "action",
+      "prompt": "stretching",
+      "description": "伸展身体或拉伸肌肉的姿态。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "be83c8007ed8355f6c53501f3a0b2631",
+      "name": "超级英雄落地",
+      "category": "action",
+      "prompt": "superhero_landing",
+      "description": "低身单膝或手撑地的英雄式落地姿势。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3df308fbeeae596c462a4f62184321a6",
+      "name": "倒置姿态",
+      "category": "action",
+      "prompt": "upside-down",
+      "description": "整个身体上下颠倒。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7e79a7091ed2b52d2a545a05906b4f8e",
+      "name": "手倒立",
+      "category": "action",
+      "prompt": "handstand",
+      "description": "用双手或手臂支撑身体倒立。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a375349caefccf80323173b0a4c592b5",
+      "name": "瑜伽姿势",
+      "category": "action",
+      "prompt": "yoga",
+      "description": "摆出明显的瑜伽体式。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ac930a83a9043f3fce143142490ed59e",
+      "name": "手臂支撑身体",
+      "category": "action",
+      "prompt": "arm_support",
+      "description": "用手臂或手支撑自身重量。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "26ade60e808571a8b58a79022b95f138",
+      "name": "托头 / 枕头姿势",
+      "category": "action",
+      "prompt": "head_rest",
+      "description": "头部由手、手臂或物体支撑。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d381a466a83d3327b4b69e43557ec0d2",
+      "name": "对立式站姿",
+      "category": "action",
+      "prompt": "contrapposto",
+      "description": "重心偏向一条腿，髋肩形成自然反向倾斜。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d769d5851c6c3b889e49d1a548b76cf9",
+      "name": "摆姿势",
+      "category": "action",
+      "prompt": "posing",
+      "description": "有意识地摆出供拍摄或展示的姿势。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "deef962efc1da2ff8094ae87b70748d3",
+      "name": "低头",
+      "category": "action",
+      "prompt": "head_down",
+      "description": "头部明显向下倾。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "0c1722d3976596eb562fec644db6df0e",
+      "name": "歪头",
+      "category": "action",
+      "prompt": "head_tilt",
+      "description": "头部向左或右侧倾斜。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f022abfededa68e3142ae47b95a52c3c",
+      "name": "仰头",
+      "category": "action",
+      "prompt": "head_back",
+      "description": "头部明显向后仰。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5aae1987406804f96c690fd640e1a8c4",
+      "name": "转头",
+      "category": "action",
+      "prompt": "turning_head",
+      "description": "头部相对身体明显转向一侧。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "15000092afcd9e327560eee64c904377",
+      "name": "弓背 / 腰向前挺",
+      "category": "action",
+      "prompt": "arched_back",
+      "description": "脊柱中段向前推出，身体形成弧线。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "38637836fe194c15c2e945674a2f2da3",
+      "name": "背部后弯",
+      "category": "action",
+      "prompt": "bent_back",
+      "description": "脊柱中段向后弯曲。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d141fbea0251c5c7b09436a3f4e54d72",
+      "name": "弯腰",
+      "category": "action",
+      "prompt": "bent_over",
+      "description": "上半身明显向前弯下。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4b190219b735f75dd1f76815e6ddc93e",
+      "name": "倾身",
+      "category": "action",
+      "prompt": "leaning",
+      "description": "身体整体明显倾斜。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3b0b9c3914ccc5ee13adbeb6055004d2",
+      "name": "身体后倾",
+      "category": "action",
+      "prompt": "leaning_back",
+      "description": "上半身向后倾斜。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "da09f07df13e3ef8e0e6e7b0df879536",
+      "name": "身体前倾",
+      "category": "action",
+      "prompt": "leaning_forward",
+      "description": "上半身向前倾斜。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "73f6435587ca626128b3d278e1aee9b1",
+      "name": "身体侧倾",
+      "category": "action",
+      "prompt": "leaning_to_the_side",
+      "description": "上半身明显向一侧倾斜。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "822ac8e6de4cd042a790e24c3d6400a0",
+      "name": "懒散驼背",
+      "category": "action",
+      "prompt": "slouching",
+      "description": "身体松垮、肩背下沉的姿态。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5e73ee20ce63798cd8312e72a036908b",
+      "name": "挺胯后仰",
+      "category": "action",
+      "prompt": "sway_back",
+      "description": "骨盆前移、上身后仰形成S形姿态。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b8211b12c784ac5d31129a49e92eb98e",
+      "name": "扭转躯干",
+      "category": "action",
+      "prompt": "twisted_torso",
+      "description": "胸腹部相对髋部发生明显旋转。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3670ec6eea0a3aa363c59b8b0f36a9bd",
+      "name": "单臂举起",
+      "category": "action",
+      "prompt": "arm_up",
+      "description": "一只手臂向上抬起。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "04401895c43f3cfb170652f9e1a45ba0",
+      "name": "双臂高举",
+      "category": "action",
+      "prompt": "arms_up",
+      "description": "双臂举到眼睛以上或头顶附近。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "542ad6cb7a7c69707260d0f62348be88",
+      "name": "单手举起",
+      "category": "action",
+      "prompt": "hand_up",
+      "description": "一只手抬到上半身附近或更高。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fd2770372a73f96e5da15839ba01e7b5",
+      "name": "双手举起",
+      "category": "action",
+      "prompt": "hands_up",
+      "description": "双手抬到上半身附近或更高。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "54aecbcf9f0d451f6e098fb8e035fa39",
+      "name": "单臂垂在身侧",
+      "category": "action",
+      "prompt": "arm_at_side",
+      "description": "一只手臂自然垂在身体侧面。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3ed7638626d179201f4e128de103cdbc",
+      "name": "双臂垂在身侧",
+      "category": "action",
+      "prompt": "arms_at_sides",
+      "description": "双臂自然垂在身体两侧。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "96ee29e50ec9f429638936f8b116b6fe",
+      "name": "单臂置于脑后",
+      "category": "action",
+      "prompt": "arm_behind_head",
+      "description": "一只手臂弯曲放到头后方。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5a3a64d5cafe22c8443c5f9746283829",
+      "name": "双臂置于脑后",
+      "category": "action",
+      "prompt": "arms_behind_head",
+      "description": "双臂弯曲放在头后方。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f3a22bad1fc25d3fbe905a24e9ab2c1c",
+      "name": "单臂背后",
+      "category": "action",
+      "prompt": "arm_behind_back",
+      "description": "一只手臂放在背后。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "710f05ac4f9cbc617e0d7f1a5d0e61e5",
+      "name": "双臂背后",
+      "category": "action",
+      "prompt": "arms_behind_back",
+      "description": "双臂都放在背后。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "41f78573c9148f1fb700c017761f8b60",
+      "name": "双臂交叉",
+      "category": "action",
+      "prompt": "crossed_arms",
+      "description": "双臂在胸前交叉。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "28c96e86cfdd2ed37caca1fa365b4207",
+      "name": "单臂伸出",
+      "category": "action",
+      "prompt": "outstretched_arm",
+      "description": "一只手臂向外伸展。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d295d3b4d62d7e8bcc643a83fa50c565",
+      "name": "双臂伸出",
+      "category": "action",
+      "prompt": "outstretched_arms",
+      "description": "双臂向外或向前伸展。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "cf4b19d03c6e3384ef7af245179d3a8d",
+      "name": "张开双臂",
+      "category": "action",
+      "prompt": "spread_arms",
+      "description": "双臂向身体两侧大幅展开。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c34212c7b93f3c6ede1dc95d106acdae",
+      "name": "双臂横过身体",
+      "category": "action",
+      "prompt": "arms_across_body",
+      "description": "双臂横向挡在身体前方。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9721df351c2e0577eef88023ddbca264",
+      "name": "手臂横过腰部",
+      "category": "action",
+      "prompt": "arm_across_waist",
+      "description": "一只手臂横放在自己的腰前。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "56ec1fafa3efede51eeebc7cb76edfe2",
+      "name": "单臂托在胸下",
+      "category": "action",
+      "prompt": "arm_under_breasts",
+      "description": "一只上臂位于胸部下方。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ccedbc6b1616fdcb3b012836e259e86f",
+      "name": "双臂托在胸下",
+      "category": "action",
+      "prompt": "arms_under_breasts",
+      "description": "双臂位于胸部下方，常与抱臂同时出现。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ee5511ae002efdd373c901bbfa85b7be",
+      "name": "手靠近头部",
+      "category": "action",
+      "prompt": "hand_to_head",
+      "description": "一只手靠近自己的头部，不要求实际接触。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6ad046378f9a95cd1c19ddbddabafa31",
+      "name": "单手插入头发",
+      "category": "action",
+      "prompt": "hand_in_own_hair",
+      "description": "一只手伸进或抓入自己的头发。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "15b1caaf0e753fc2b45f0af9ef21fdb0",
+      "name": "双手插入头发",
+      "category": "action",
+      "prompt": "hands_in_own_hair",
+      "description": "双手伸进或抓入自己的头发。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "db4f8e7e10244943a125e65fc036017a",
+      "name": "单手放头上",
+      "category": "action",
+      "prompt": "hand_on_own_head",
+      "description": "一只手放在自己的头部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "edc0044596f09b6a1bd907ea52006445",
+      "name": "双手放头上",
+      "category": "action",
+      "prompt": "hands_on_own_head",
+      "description": "双手放在自己的头部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "0f2bb770205573725a178a395df0c7c7",
+      "name": "单手摸脸",
+      "category": "action",
+      "prompt": "hand_on_own_face",
+      "description": "一只手放在自己的脸上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "99b0bca6e32cdf682544fc68cb75e024",
+      "name": "双手捧脸",
+      "category": "action",
+      "prompt": "hands_on_own_face",
+      "description": "双手放在自己的脸部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "dedbb42d76e8a51c8da1d094358c037e",
+      "name": "单手托腮",
+      "category": "action",
+      "prompt": "hand_on_own_cheek",
+      "description": "一只手放在自己的脸颊上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8f64abe33fb3372c5358b9bd36d697f0",
+      "name": "双手捧脸颊",
+      "category": "action",
+      "prompt": "hands_on_own_cheeks",
+      "description": "双手分别放在自己的两侧脸颊。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "20a2c536e318ba5f282c839e2f9c8e0c",
+      "name": "单手托下巴",
+      "category": "action",
+      "prompt": "hand_on_own_chin",
+      "description": "一只手放在自己的下巴上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fc90b90745d48e93fb551641e1e4f4d7",
+      "name": "双手托下巴",
+      "category": "action",
+      "prompt": "hands_on_own_chin",
+      "description": "双手一起托住自己的下巴。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "187307ef1b68d49a82eb12507779bf90",
+      "name": "单手摸脖子",
+      "category": "action",
+      "prompt": "hand_on_own_neck",
+      "description": "一只手放在自己的颈部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3a0e9ec9e2ae3e962047d7c65bbfb51e",
+      "name": "双手摸脖子",
+      "category": "action",
+      "prompt": "hands_on_own_neck",
+      "description": "双手放在自己的颈部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4b379084a577298c9ec6070c7fc113cf",
+      "name": "单手搭肩",
+      "category": "action",
+      "prompt": "hand_on_own_shoulder",
+      "description": "一只手放在自己的肩膀上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "bd77fb12017e5efb1b0168d7b9042243",
+      "name": "单手放胸前",
+      "category": "action",
+      "prompt": "hand_on_own_chest",
+      "description": "一只手自然放在自己的胸口。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "66d864c200f45f5613c08184510a4afc",
+      "name": "双手放胸前",
+      "category": "action",
+      "prompt": "hands_on_own_chest",
+      "description": "双手放在自己的胸口。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c4b36ff28a98eb8f778b4ecac0c55394",
+      "name": "单手放腹部",
+      "category": "action",
+      "prompt": "hand_on_own_stomach",
+      "description": "一只手放在自己的腹部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2d541f6102dea828aff9c2432d4a541b",
+      "name": "双手放腹部",
+      "category": "action",
+      "prompt": "hands_on_own_stomach",
+      "description": "双手放在自己的腹部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5000b45d777ec81b2d493b4f21cb6360",
+      "name": "单手叉腰",
+      "category": "action",
+      "prompt": "hand_on_own_hip",
+      "description": "一只手放在自己的髋部或腰侧。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1eb91bec72f6aabeea512807b2cfb41b",
+      "name": "双手叉腰",
+      "category": "action",
+      "prompt": "hands_on_own_hips",
+      "description": "双手分别放在自己的两侧髋部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "06f9dc10c5ca99efe5bcf193aeeb35a7",
+      "name": "手搭自己手臂",
+      "category": "action",
+      "prompt": "hand_on_own_arm",
+      "description": "一只手放在自己的另一条手臂上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2b84e3bf973f795fbbb4b8afeecc5bdc",
+      "name": "双手搭自己双臂",
+      "category": "action",
+      "prompt": "hands_on_own_arms",
+      "description": "双手分别接触自己的手臂。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "85f5839402a278758ae9f1b8ad023efc",
+      "name": "手扶自己手肘",
+      "category": "action",
+      "prompt": "hand_on_own_elbow",
+      "description": "一只手放在自己的另一侧手肘。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b37b9dcb20f73040ce0fdf230967e430",
+      "name": "手搭自己手腕",
+      "category": "action",
+      "prompt": "hand_on_own_wrist",
+      "description": "一只手放在自己的另一侧手腕。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a64209ed7cc5cfe44a0bb03522fe0dff",
+      "name": "握住自己手腕",
+      "category": "action",
+      "prompt": "holding_own_wrist",
+      "description": "一只手握住自己的另一侧手腕或前臂。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fc072915ab93d3865930de91db9476df",
+      "name": "双手藏进对侧袖子",
+      "category": "action",
+      "prompt": "hands_in_opposite_sleeves",
+      "description": "双手分别伸进相对一侧的袖子里。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e9f52260e0640865e1fbe455f76dca5a",
+      "name": "单手插兜",
+      "category": "action",
+      "prompt": "hand_in_pocket",
+      "description": "一只手插进一个口袋。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "500f7ea82961668e2803ae98e216a2ea",
+      "name": "双手同兜",
+      "category": "action",
+      "prompt": "hands_in_pocket",
+      "description": "双手插进同一个口袋，常见于连帽衫袋。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "377152900847b3b3aa3e3673098189e1",
+      "name": "双手插兜",
+      "category": "action",
+      "prompt": "hands_in_pockets",
+      "description": "双手分别插进两个口袋。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "36948084ca8cb226bd901d14c6d05025",
+      "name": "单手放大腿",
+      "category": "action",
+      "prompt": "hand_on_own_thigh",
+      "description": "一只手放在自己的大腿上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "bf40668e05dafa2a616453c12d27d354",
+      "name": "双手放双腿",
+      "category": "action",
+      "prompt": "hands_on_own_thighs",
+      "description": "双手分别放在自己的两侧大腿上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d5127ffb12bf8d6352d58aac29c56024",
+      "name": "单手放膝盖",
+      "category": "action",
+      "prompt": "hand_on_own_knee",
+      "description": "一只手放在自己的膝盖上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a208ef05890be2a5e6a46ad3d489e968",
+      "name": "双手放膝盖",
+      "category": "action",
+      "prompt": "hands_on_own_knees",
+      "description": "双手放在自己的膝盖上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "df2066abb0b5e84f8ace05940cd5a04b",
+      "name": "单手搭腿",
+      "category": "action",
+      "prompt": "hand_on_own_leg",
+      "description": "一只手放在自己的腿上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "87a94cedd851064067c6bd77116dccc8",
+      "name": "双手搭单腿",
+      "category": "action",
+      "prompt": "hands_on_own_leg",
+      "description": "双手一起放在自己的同一条腿上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8da6b55136d0ea0855eb1b84cb43441b",
+      "name": "双手搭双腿",
+      "category": "action",
+      "prompt": "hands_on_own_legs",
+      "description": "双手分别或同时放在自己的双腿上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b1cec5c07934510e63557c29922c9d9e",
+      "name": "单手扶脚踝",
+      "category": "action",
+      "prompt": "hand_on_own_ankle",
+      "description": "一只手放在自己的脚踝上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6c325ef75bbf2a843a03be59404a3691",
+      "name": "单手扶小腿",
+      "category": "action",
+      "prompt": "hand_on_own_calf",
+      "description": "一只手放在自己的小腿上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1f358c63664a0cc1d1ae27c295dbec74",
+      "name": "手搭对侧大腿",
+      "category": "action",
+      "prompt": "hand_on_own_opposite_thigh",
+      "description": "一只手跨过身体放在对侧大腿上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2bd02c5bbd6a18c773e5a9eb101c89aa",
+      "name": "手放双腿之间",
+      "category": "action",
+      "prompt": "hand_between_own_legs",
+      "description": "一只手位于自己的两腿之间。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "965c0694a7a520efe015da56d7854d8e",
+      "name": "单手放腿面",
+      "category": "action",
+      "prompt": "hand_on_lap",
+      "description": "一只手放在坐姿时的大腿上表面。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3601ec58b649262f65717a67fa2dbac8",
+      "name": "双手放腿面",
+      "category": "action",
+      "prompt": "hands_on_lap",
+      "description": "坐着或跪着时，双手放在腿面上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "af0712b2115e5c0d1f52b92e07cfc4b6",
+      "name": "抱住自己一条腿",
+      "category": "action",
+      "prompt": "holding_own_leg",
+      "description": "用手抓住或抱住自己的一条腿。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "53af5b5d9eea9b9c66dce298e51222a2",
+      "name": "握住自己脚踝",
+      "category": "action",
+      "prompt": "holding_own_ankle",
+      "description": "用手握住自己的一个脚踝。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5125ebc4d8702c92b544c36c6f85e47f",
+      "name": "握住双脚踝",
+      "category": "action",
+      "prompt": "holding_own_ankles",
+      "description": "双手握住自己的两个脚踝。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "992554d1fe664fcefb18b3cc7a04d0ee",
+      "name": "抱住自己单腿",
+      "category": "action",
+      "prompt": "hugging_own_leg",
+      "description": "用双臂环抱自己的一条腿。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d52f2f4c459ed61c1ef579da180b85c6",
+      "name": "抱住自己双腿",
+      "category": "action",
+      "prompt": "hugging_own_legs",
+      "description": "用双臂环抱自己的双腿或膝盖。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3e494a1284f009d627dda6feef76a6df",
+      "name": "手臂支靠",
+      "category": "action",
+      "prompt": "arm_rest",
+      "description": "手臂靠在物体或身体部位上休息。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "129548020dbfa7c025815b1a27594e77",
+      "name": "双臂搭膝",
+      "category": "action",
+      "prompt": "arms_on_knees",
+      "description": "双臂放在膝盖上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7ab3a685a734bf619476a214199801a7",
+      "name": "单肘撑膝",
+      "category": "action",
+      "prompt": "elbow_on_knee",
+      "description": "一只手肘支在膝盖上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2cf9daf68e7a29c649fccd6da6b8cb94",
+      "name": "双肘撑膝",
+      "category": "action",
+      "prompt": "elbows_on_knees",
+      "description": "双肘分别支在膝盖上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "686ae5cb9a3f82b78c09451eb377ace7",
+      "name": "单肘撑大腿",
+      "category": "action",
+      "prompt": "elbow_on_thigh",
+      "description": "一只手肘支在大腿上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "36ab9dbb27999ceacee9417e3c85dc62",
+      "name": "双肘撑大腿",
+      "category": "action",
+      "prompt": "elbows_on_thighs",
+      "description": "双肘分别支在大腿上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "692e5bf58ee18265b39c8edc69bd59ea",
+      "name": "手臂搭膝",
+      "category": "action",
+      "prompt": "arm_on_knee",
+      "description": "一条手臂放在膝盖上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8ca7f0976a7c7316ad31b926cef8250d",
+      "name": "手臂搭大腿",
+      "category": "action",
+      "prompt": "arm_on_thigh",
+      "description": "一条手臂放在大腿上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8719501ccb7a994ff5d61e9230d93190",
+      "name": "手肘支靠",
+      "category": "action",
+      "prompt": "elbow_rest",
+      "description": "用手肘靠在物体或身体部位上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "56569df2d73cbd5b9796533503354f7d",
+      "name": "手放桌面",
+      "category": "action",
+      "prompt": "hand_on_table",
+      "description": "一只手放在桌面上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b92494e413357f545e7864d23ba7719d",
+      "name": "双前臂放桌面",
+      "category": "action",
+      "prompt": "arms_on_table",
+      "description": "两条前臂平放在桌面上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "93321e56c0b29a25a9608e684982397a",
+      "name": "单前臂放桌面",
+      "category": "action",
+      "prompt": "arm_on_table",
+      "description": "一条前臂平放在桌面上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d8f594318d4f097ae2d61cc226baf47a",
+      "name": "头靠手",
+      "category": "action",
+      "prompt": "head_on_hand",
+      "description": "头部靠在自己的手上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2becbdc16e0a7442852772bc5ebd37e2",
+      "name": "行走",
+      "category": "action",
+      "prompt": "walking",
+      "description": "角色正在步行。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c10e8e5af4e6c6d1aa8c8f41639f68b3",
+      "name": "奔跑",
+      "category": "action",
+      "prompt": "running",
+      "description": "角色正在快速跑动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "0dff1fb193802fad727297510cd99263",
+      "name": "行进 / 齐步走",
+      "category": "action",
+      "prompt": "marching",
+      "description": "以整齐或有节奏的步伐前进。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3be6036a988fbdf44b3ab6e27872fbb8",
+      "name": "徒步",
+      "category": "action",
+      "prompt": "hiking",
+      "description": "在户外进行较长距离步行。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "564af894105938abb52207c81d0ddacb",
+      "name": "蹦跳前进",
+      "category": "action",
+      "prompt": "skipping",
+      "description": "以轻快的跳步方式向前移动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4cab78ffcf7e46dd05e767953c8fe1ec",
+      "name": "迈步",
+      "category": "action",
+      "prompt": "stepping",
+      "description": "正在抬脚或落脚迈出一步。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8acf20449fd5b28aed0c34f07d56c9b6",
+      "name": "跺脚",
+      "category": "action",
+      "prompt": "stomping",
+      "description": "用脚重重踩下。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7086303a4a125b0b1ab21599b7be2f7c",
+      "name": "爬行",
+      "category": "action",
+      "prompt": "crawling",
+      "description": "身体贴近地面用四肢向前移动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9d273c0bef6b1906f68b25b46d732f94",
+      "name": "攀爬",
+      "category": "action",
+      "prompt": "climbing",
+      "description": "借助手脚向上或沿表面移动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c35aa20a134b2f4a5b4e9b4debb3a065",
+      "name": "绳降",
+      "category": "action",
+      "prompt": "rappelling",
+      "description": "借助绳索从高处向下移动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a6cf62a5c38852dd064040fcd1cc3d91",
+      "name": "追赶",
+      "category": "action",
+      "prompt": "chasing",
+      "description": "快速移动追逐目标。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e91337955dde84b49b2f5872ed3cd0ca",
+      "name": "绊倒",
+      "category": "action",
+      "prompt": "tripping",
+      "description": "走或跑时失去平衡向前跌倒。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5667eada2122bc5253069f38870ac8ba",
+      "name": "滑倒",
+      "category": "action",
+      "prompt": "slipping",
+      "description": "因脚下打滑而失去平衡。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3b8ac9f73d46ea26439372091b5ce343",
+      "name": "滑行",
+      "category": "action",
+      "prompt": "sliding",
+      "description": "身体沿表面持续滑动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "bf53c481d1d0469eafe32cd293361cb6",
+      "name": "跳跃",
+      "category": "action",
+      "prompt": "jumping",
+      "description": "身体主动离开地面跃起。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f060516a2e10d4f9280664224fb4b300",
+      "name": "单脚跳 / 小跳",
+      "category": "action",
+      "prompt": "hopping",
+      "description": "以单脚或短促方式跳动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5988b8de23a4da0631adfa7d57fe29ab",
+      "name": "扑跃",
+      "category": "action",
+      "prompt": "pouncing",
+      "description": "朝目标或对象猛地跳扑过去。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "0f569361bb2bc47235a6065464f077b8",
+      "name": "落地",
+      "category": "action",
+      "prompt": "landing",
+      "description": "从空中下降并正在着地。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "093dbf53a621ef071861e15208e7a6b4",
+      "name": "俯冲落地",
+      "category": "action",
+      "prompt": "dive",
+      "description": "角色从空中快速下降、即将落地。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fd236769e5bce5ba4ba90513b5fd6a27",
+      "name": "跳水 / 潜入",
+      "category": "action",
+      "prompt": "diving",
+      "description": "身体向水中或下方俯冲进入。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a97f65d08d724f6807e91c4eb5f473d2",
+      "name": "坠落",
+      "category": "action",
+      "prompt": "falling",
+      "description": "身体不受支撑地向下落。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "de72ad84375a1453ce4f9143b74cd77d",
+      "name": "昏倒",
+      "category": "action",
+      "prompt": "fainting",
+      "description": "因失去意识而正在倒下。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f58631a00b90fe5157b556e055a6f13d",
+      "name": "漂浮",
+      "category": "action",
+      "prompt": "floating",
+      "description": "身体悬浮而没有明显支撑。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2096a55c996bf0c7bc8a11b633593efb",
+      "name": "飞行",
+      "category": "action",
+      "prompt": "flying",
+      "description": "角色主动在空中移动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3bbf5465399238d1b19c915fe52ba109",
+      "name": "拍动",
+      "category": "action",
+      "prompt": "flapping",
+      "description": "翅膀或类似部位反复拍动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "75b627251a3da4e92c4709be5156e97a",
+      "name": "腾空 / 发射",
+      "category": "action",
+      "prompt": "launching",
+      "description": "角色或身体被快速送入空中。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "95ce2f633bcf89709be88e6cd7ef3a29",
+      "name": "翻滚",
+      "category": "action",
+      "prompt": "rolling",
+      "description": "身体沿地面或自身轴线滚动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d87d02b02a3a4cfcf8764e8b5e78a446",
+      "name": "旋转",
+      "category": "action",
+      "prompt": "spinning",
+      "description": "身体快速围绕自身轴线转动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "86314f36928108da55ceb549ec69b470",
+      "name": "摆荡",
+      "category": "action",
+      "prompt": "swinging",
+      "description": "身体或肢体来回摆动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "bd665a484805ba75b26050da8c223ad3",
+      "name": "摇摆",
+      "category": "action",
+      "prompt": "swaying",
+      "description": "身体缓慢左右或前后摆动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a8894bcbfda649802240bbacbc6fc4fd",
+      "name": "弹跳",
+      "category": "action",
+      "prompt": "bouncing",
+      "description": "身体上下反复弹起。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c1207df2d6e8c5aff1517376b1f3a783",
+      "name": "乱挥挣动",
+      "category": "action",
+      "prompt": "flailing",
+      "description": "四肢失控般大幅挥动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "34738129139e13f22784ebc851e17a04",
+      "name": "摇晃",
+      "category": "action",
+      "prompt": "shaking",
+      "description": "身体明显快速来回晃动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7b3388c92359edd5eedce483f2dff310",
+      "name": "发抖",
+      "category": "action",
+      "prompt": "trembling",
+      "description": "身体因紧张、寒冷等轻微持续颤抖。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3d0b792a7552916affb3156a5da4743a",
+      "name": "抽动",
+      "category": "action",
+      "prompt": "twitching",
+      "description": "身体或肢体出现短促抽动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "afe1cfbb53ac14cb5b90d4bac78dd3ba",
+      "name": "挣扎",
+      "category": "action",
+      "prompt": "struggling",
+      "description": "身体持续用力扭动或反抗。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "45f860370cfae3e241608f26a4f403d6",
+      "name": "游泳",
+      "category": "action",
+      "prompt": "swimming",
+      "description": "在水中用身体划动前进。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "51f9bccb459697c221d0231d0f9cdf7a",
+      "name": "自由潜水",
+      "category": "action",
+      "prompt": "freediving",
+      "description": "不使用呼吸设备在水下潜游。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "30b964888026bc1d3ddce3b9b7555074",
+      "name": "涉水",
+      "category": "action",
+      "prompt": "wading",
+      "description": "在较浅的水中步行移动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7e262083db9c056e40d44df5a5361d09",
+      "name": "冲浪",
+      "category": "action",
+      "prompt": "surfing",
+      "description": "站在冲浪板等载体上随浪移动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ac57ad14de3b4ccc6125b52b6962985a",
+      "name": "扫帚冲浪",
+      "category": "action",
+      "prompt": "broom_surfing",
+      "description": "站在扫帚上像冲浪一样移动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "0fcef88831de23918bef2d4388674bb1",
+      "name": "空中冲浪",
+      "category": "action",
+      "prompt": "sky_surfing",
+      "description": "在空中以冲浪姿态滑行。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ded4900ae32e642b89e477af6b4b9348",
+      "name": "下沉",
+      "category": "action",
+      "prompt": "sinking",
+      "description": "身体正在水中或其他介质中向下沉。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4f203f2b64f8fe1e8a8b4684a48a2eaa",
+      "name": "扑水 / 溅水",
+      "category": "action",
+      "prompt": "splashing",
+      "description": "动作使水花明显飞溅。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9d3ec53f5eb49766255b724bbece84d7",
+      "name": "滑行运动",
+      "category": "action",
+      "prompt": "skating",
+      "description": "穿滑冰鞋或轮滑装备滑行。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ca8191de4afdf9ce3d8a25a825615ca8",
+      "name": "花样滑冰",
+      "category": "action",
+      "prompt": "figure_skating",
+      "description": "进行花样滑冰动作。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2ae91b29f93fda0546c313abf7308909",
+      "name": "滑冰",
+      "category": "action",
+      "prompt": "ice_skating",
+      "description": "在冰面上用冰刀鞋滑行。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "10ef2a32e6a907183c2597cda438555a",
+      "name": "滑雪",
+      "category": "action",
+      "prompt": "skiing",
+      "description": "使用滑雪板在雪地移动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6e19223cac62532ab026457834e141aa",
+      "name": "划船",
+      "category": "action",
+      "prompt": "rowing",
+      "description": "用桨驱动船只移动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a33a0f60b73b76126b4f258b8ea56f56",
+      "name": "竞速",
+      "category": "action",
+      "prompt": "racing",
+      "description": "角色正在进行速度竞赛。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7acf80ebcd17f9383744f165962bee41",
+      "name": "跳舞",
+      "category": "action",
+      "prompt": "dancing",
+      "description": "身体随节奏做连续舞蹈动作。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1cc78bfe26e1d73c375ebe97eb0e2a99",
+      "name": "钢管舞",
+      "category": "action",
+      "prompt": "pole_dancing",
+      "description": "围绕钢管进行舞蹈和身体动作。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "697d37212f3a7e4642d82b5911c9a883",
+      "name": "踢击",
+      "category": "action",
+      "prompt": "kicking",
+      "description": "用腿或脚击打人物或物体的动作。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b38b742367aea58bfd2e1bf6216371e1",
+      "name": "飞踢",
+      "category": "action",
+      "prompt": "flying_kick",
+      "description": "腾空或跃起后用腿脚进行踢击。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b65fb9c9f1fe9ec546806acaa0536036",
+      "name": "飞身双脚踢 / Dropkick",
+      "category": "action",
+      "prompt": "drop_kick",
+      "description": "跳起后以双脚同时朝目标踢出，身体常呈后仰或近水平状态。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "bbcfbdfcb407244a49b514bcf671a2f2",
+      "name": "裆部踢击",
+      "category": "action",
+      "prompt": "crotch_kick",
+      "description": "踢向对方裆部的攻击动作。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9d11dd8c5d7af84b95920cf5a12269e6",
+      "name": "膝击",
+      "category": "action",
+      "prompt": "kneeing",
+      "description": "用膝部向目标进行撞击或攻击。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9686d84e4cc7ccf38620b0c09d0a8380",
+      "name": "踢向观众",
+      "category": "action",
+      "prompt": "kicking_viewer",
+      "description": "角色准备朝画面观看者方向踢击；Danbooru 将从下方重踩的视角区分为 stomping_viewer。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "da511242d22e60bbb51c84526294c43e",
+      "name": "高踢",
+      "category": "action",
+      "prompt": "high_kick",
+      "description": "将腿抬到较高位置进行踢击。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9efaee0ab1048a47a94cc72536919956",
+      "name": "踩向观众",
+      "category": "action",
+      "prompt": "stomping_viewer",
+      "description": "从观看者视角，角色抬脚准备或正在向镜头方向重踩，常伴随单脚站立。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ae4feda18c42e9e330523258e6bb131d",
+      "name": "踩到观众",
+      "category": "action",
+      "prompt": "stepping_on_viewer",
+      "description": "从观看者视角，角色的脚已经踩到画面边缘/观看者方向，强调“踩上去”而非空中重踩。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c5a987d28ca740710fbfec879efba366",
+      "name": "被踩 / 踩踏互动",
+      "category": "action",
+      "prompt": "stepped_on",
+      "description": "画面中一名角色正被另一名角色踩在身上，表示踩踏发生在角色之间。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8537e40a443470caeab8dfc6e4b31b5d",
+      "name": "站在他人身上",
+      "category": "action",
+      "prompt": "standing_on_person",
+      "description": "角色以双脚站在另一角色身体上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "161ae5094d04e2ff7f3066a04f89772b",
+      "name": "站在他人头上",
+      "category": "action",
+      "prompt": "standing_on_another's_head",
+      "description": "角色以脚站在另一角色头部上方或头上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "bf65f927807c6ac695470531d8421abc",
+      "name": "双腿并拢",
+      "category": "action",
+      "prompt": "legs_together",
+      "description": "双腿整体靠拢在一起。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "42de6a0b91388248e69b709e5aac94f7",
+      "name": "双腿分开",
+      "category": "action",
+      "prompt": "legs_apart",
+      "description": "双腿明显向两侧分开。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "47c5332baa220d435f14d3a08c387578",
+      "name": "脚踝交叉",
+      "category": "action",
+      "prompt": "crossed_ankles",
+      "description": "双腿主要在脚踝处交叉。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "836b0d03764bcb433901a71076a032d4",
+      "name": "双腿折叠",
+      "category": "action",
+      "prompt": "legs_folded",
+      "description": "膝盖完全弯曲，小腿贴近大腿。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "044ee930eb2e8043dd61ae90d9e84021",
+      "name": "单腿抬起",
+      "category": "action",
+      "prompt": "leg_up",
+      "description": "一条腿明显抬高。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a1ad51690835d3823d59a1946298f838",
+      "name": "双腿抬起",
+      "category": "action",
+      "prompt": "legs_up",
+      "description": "两条腿同时抬高。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "481b26f7a1c03fc217c498b8ec542824",
+      "name": "抬腿动作",
+      "category": "action",
+      "prompt": "leg_lift",
+      "description": "一条腿主动向上抬起形成明显姿态。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "081964ace18b8f6ea03373eea5081f0e",
+      "name": "单腿伸直",
+      "category": "action",
+      "prompt": "outstretched_leg",
+      "description": "一条腿完全向外伸直。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d75476d1f956709721afd287f8d93809",
+      "name": "双腿伸直",
+      "category": "action",
+      "prompt": "outstretched_legs",
+      "description": "两条腿同时向外伸直。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "cfbdd16c4525ff790516923ba66dfaf6",
+      "name": "单膝抬起",
+      "category": "action",
+      "prompt": "knee_up",
+      "description": "一侧膝盖明显抬高。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f3186cefc887bbdd384d6141697561b1",
+      "name": "双膝抬起",
+      "category": "action",
+      "prompt": "knees_up",
+      "description": "坐、躺或悬空时双膝弯曲抬起。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "cfb450d96c0d10f7c71cf83a2ed24497",
+      "name": "屈膝靠胸",
+      "category": "action",
+      "prompt": "knees_to_chest",
+      "description": "双膝收向胸口形成蜷缩姿态。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "cea04bc3833c4a7019b4c2c60f22e9a7",
+      "name": "膝分脚并",
+      "category": "action",
+      "prompt": "knees_apart_feet_together",
+      "description": "双膝向外分开，但双脚靠在一起。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8f0a40fa7e3cf8c9605944c6b6c298f9",
+      "name": "膝并脚分",
+      "category": "action",
+      "prompt": "knees_together_feet_apart",
+      "description": "双膝靠在一起，双脚向两侧分开。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e44e2850673acbb165fc41561ea50848",
+      "name": "单膝跪",
+      "category": "action",
+      "prompt": "one_knee",
+      "description": "一侧膝盖着地或明显处于单膝姿态。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6ac187fa57d8c123723804752f40f1ec",
+      "name": "正坐",
+      "category": "action",
+      "prompt": "seiza",
+      "description": "日式正坐，双膝跪地并坐在脚跟附近。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "0ebad9495ffe6aedbb6bd7552a9305dd",
+      "name": "女子坐 / W坐",
+      "category": "action",
+      "prompt": "wariza",
+      "description": "双膝朝前、双脚分向两侧，臀部落在地面。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c482d0557b52d610ac2ecc285099e7ee",
+      "name": "横坐 / 侧坐",
+      "category": "action",
+      "prompt": "yokozuwari",
+      "description": "坐地时双腿折向身体同一侧。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "753fcee0c0b0af3525b50f7708cbb944",
+      "name": "盘腿坐",
+      "category": "action",
+      "prompt": "indian_style",
+      "description": "双腿交叉盘坐在地面。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f954c7037ba5b8e23b633aa7544b1806",
+      "name": "抱腿 / 抱膝",
+      "category": "action",
+      "prompt": "hugging_own_legs",
+      "description": "用双臂环抱自己的腿部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3853242d369823075115ef2ced70bb6a",
+      "name": "抓住自己的腿",
+      "category": "action",
+      "prompt": "holding_own_leg",
+      "description": "用手握住、托住或拉住自己的腿。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7d23a6f5a9585cc4c959fbf2f49addf1",
+      "name": "手放在自己腿上",
+      "category": "action",
+      "prompt": "hand_on_own_leg",
+      "description": "一只手放在自己的腿部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "101da822ee19287155ad871d61e9b406",
+      "name": "手放在自己膝盖上",
+      "category": "action",
+      "prompt": "hand_on_own_knee",
+      "description": "一只手搭在自己的膝盖上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9037d5c87a0331e3a12115ffb83bdce1",
+      "name": "双手扶膝",
+      "category": "action",
+      "prompt": "hands_on_own_knees",
+      "description": "双手分别搭在自己的膝盖上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "aaab5b3851679aca166242d1e11d9bd3",
+      "name": "双手扶脚 / 抓脚",
+      "category": "action",
+      "prompt": "hands_on_feet",
+      "description": "双手接触、扶住或抓住自己的脚部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4eff3894a692b014403016337ecb4ffd",
+      "name": "大幅分腿",
+      "category": "action",
+      "prompt": "spread_legs",
+      "description": "双腿明显向两侧张开。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1ae9f2b1fefc8bcfcee2653911a9b4a5",
+      "name": "劈叉",
+      "category": "action",
+      "prompt": "split",
+      "description": "双腿向相反方向展开形成劈叉。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c614219aa47ee911d3c3163c53583402",
+      "name": "坐姿劈叉",
+      "category": "action",
+      "prompt": "sitting_split",
+      "description": "坐在地面或平面上完成劈叉。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fe8f05c6cedd10a923d6b2c7f0be61de",
+      "name": "站立劈叉",
+      "category": "action",
+      "prompt": "standing_split",
+      "description": "站立时将一条腿大幅抬高形成劈叉。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fe9e07ba8f8174747d7eaa29c39f1432",
+      "name": "双腿越过头部",
+      "category": "action",
+      "prompt": "legs_over_head",
+      "description": "双腿向上或向后翻过头部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2a45c768d9ce79c5893dae9b24bf1af6",
+      "name": "高柔韧姿势",
+      "category": "action",
+      "prompt": "flexible",
+      "description": "身体呈现明显的大幅度柔韧或拉伸能力。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b00697247694867268c375a195e502d9",
+      "name": "直身分腿",
+      "category": "action",
+      "prompt": "upright_straddle",
+      "description": "上身较直立，双腿向左右大幅分开。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e70f03f1ff2dde5b6dad880de4a82fa1",
+      "name": "拉伸",
+      "category": "action",
+      "prompt": "stretching",
+      "description": "正在进行腿部或全身拉伸动作。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2eb5c406b3085548b400d5f2c67cbb25",
+      "name": "Watson交叉腿",
+      "category": "action",
+      "prompt": "watson_cross",
+      "description": "站立时双腿在小腿、膝或大腿处交叉。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ef615e3205c710bdbe31e9d2c6c616a3",
+      "name": "摩根船长姿势",
+      "category": "action",
+      "prompt": "captain_morgan_pose",
+      "description": "一脚站地，另一只脚踩在较高物体或平面上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "795182398b9ece43bd801f08ab52fa13",
+      "name": "内八字",
+      "category": "action",
+      "prompt": "pigeon-toed",
+      "description": "脚尖向内靠拢形成内八站姿。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a0d105b6f12d75fc10797d0154f72c64",
+      "name": "踮脚",
+      "category": "action",
+      "prompt": "tiptoes",
+      "description": "脚跟抬起，以前脚掌或脚趾支撑。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c311a65fd264d7dc6dbbc7682fb1e0b7",
+      "name": "绷脚背",
+      "category": "action",
+      "prompt": "plantar_flexion",
+      "description": "脚尖向下延伸，脚背与小腿方向拉长。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "386ced953a6f7b00c9a7752b2200df84",
+      "name": "勾脚",
+      "category": "action",
+      "prompt": "dorsiflexion",
+      "description": "脚背向小腿方向抬起。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "bd42412f7d606a1b33593d78682d7b9d",
+      "name": "双脚抬起",
+      "category": "action",
+      "prompt": "feet_up",
+      "description": "两只脚离开原本支撑面并抬高。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2e4580d9805d826505d217da6f254bdf",
+      "name": "脚跟抬起",
+      "category": "action",
+      "prompt": "heels_up",
+      "description": "脚跟明显离开地面或支撑面。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "971263683cbd74e0d008ee488966e22e",
+      "name": "双脚后翘",
+      "category": "action",
+      "prompt": "feet_up_heels_up",
+      "description": "屈膝后双脚和脚跟向后上方翘起。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4681f74a3bbb7df41908570f700b1a42",
+      "name": "绷脚尖",
+      "category": "action",
+      "prompt": "toe-point",
+      "description": "脚背下压、脚尖向外延伸，形成明显绷脚形态。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b76483d6dda8163d868655b2405ad875",
+      "name": "空气引号",
+      "category": "action",
+      "prompt": "air_quotes",
+      "description": "双手用手指做出引号动作。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "0366d45ab318e440b1879c148923e432",
+      "name": "圆圈手势",
+      "category": "action",
+      "prompt": "circle_hands",
+      "description": "双手围成圆形。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "0c754bb838a49697964227ded5e5b800",
+      "name": "双手紧握",
+      "category": "action",
+      "prompt": "clenched_hands",
+      "description": "双手彼此紧紧握在一起。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2f6df4f32e4c2269dced8f20374d687f",
+      "name": "双手捧起",
+      "category": "action",
+      "prompt": "cupping_hands",
+      "description": "双手并拢形成捧物状。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c2f8432c7d922cbfef84ae7553c7f679",
+      "name": "双手手枪",
+      "category": "action",
+      "prompt": "double_finger_gun",
+      "description": "两只手同时做手枪手势。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "0f4255f84ee8698cc4ef1bf96a145aba",
+      "name": "双手指心",
+      "category": "action",
+      "prompt": "double_finger_heart",
+      "description": "两只手分别做韩式指心。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3586de8a9bda913ec88baf5396c5e3b8",
+      "name": "双手倒赞",
+      "category": "action",
+      "prompt": "double_thumbs_down",
+      "description": "两只手同时竖起向下的大拇指。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4c117d33a7a3c68c2eb97e5e13a12748",
+      "name": "双手点赞",
+      "category": "action",
+      "prompt": "double_thumbs_up",
+      "description": "两只手同时竖起大拇指。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "28d28257694a87786ab46ade9e37dee8",
+      "name": "双V手势",
+      "category": "action",
+      "prompt": "double_v",
+      "description": "两只手同时做 V 字手势。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b36b6d0c44ef011f83880c9945432344",
+      "name": "双手爱心",
+      "category": "action",
+      "prompt": "heart_hands",
+      "description": "用双手共同组成爱心形。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ce399b63f213a663861e7e08a10732af",
+      "name": "双人爱心手",
+      "category": "action",
+      "prompt": "heart_hands_duo",
+      "description": "两个人各用一只手共同组成爱心。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ef59c7fe8965b2d9d9961c018b10917b",
+      "name": "星形手势",
+      "category": "action",
+      "prompt": "star_hands",
+      "description": "用手指组合出星形图案。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8547b8d946067da408dd3146904dc98f",
+      "name": "竖食指",
+      "category": "action",
+      "prompt": "index_finger_raised",
+      "description": "单独竖起食指。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1a4f1795ee95a7c8c93bb4c34a94d183",
+      "name": "竖中指",
+      "category": "action",
+      "prompt": "middle_finger",
+      "description": "单独竖起中指。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "402097105c0238c7407cffd281be0035",
+      "name": "翘小指",
+      "category": "action",
+      "prompt": "pinky_out",
+      "description": "小拇指单独向外伸出。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9ded8ce023509916100fbb75819323ce",
+      "name": "点赞",
+      "category": "action",
+      "prompt": "thumbs_up",
+      "description": "竖起大拇指表示赞同或很好。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "dec7215ab24b8ecc05fa4600a97b5c78",
+      "name": "倒赞",
+      "category": "action",
+      "prompt": "thumbs_down",
+      "description": "大拇指朝下表示否定或不满。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5b3679e409f2e7ee552abaa1b14a4319",
+      "name": "指向",
+      "category": "action",
+      "prompt": "pointing",
+      "description": "用手指指向某个方向或对象。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "76ebe9ba656a903fe5a0b3f0424b3c2a",
+      "name": "指自己",
+      "category": "action",
+      "prompt": "pointing_at_self",
+      "description": "用手指指向自己。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3903c93b4177b2533b5f5fbbe2237eb4",
+      "name": "指向观众",
+      "category": "action",
+      "prompt": "pointing_at_viewer",
+      "description": "手指直接指向画面观看者。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "286f7000092ce8fa81c16ab84f275f30",
+      "name": "向下指",
+      "category": "action",
+      "prompt": "pointing_down",
+      "description": "手指朝下方指。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b0cd15a8a81ab0255f636fcb262ba13a",
+      "name": "向前指",
+      "category": "action",
+      "prompt": "pointing_forward",
+      "description": "手指朝角色前方指。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e8e0c6c523bab9e037f32f3fb7d0f070",
+      "name": "向上指",
+      "category": "action",
+      "prompt": "pointing_up",
+      "description": "手指朝上方指。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ff4f389e3031af3b85f6e2ed5ab38c07",
+      "name": "交叉手指",
+      "category": "action",
+      "prompt": "crossed_fingers",
+      "description": "两根手指交叉，常表示祈愿或好运。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e3684eb0e1ed52d764c0f58f2f98027e",
+      "name": "手枪手势",
+      "category": "action",
+      "prompt": "finger_gun",
+      "description": "用手指模仿手枪形状。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "73cf5604524ff65bcaca579bb90d277a",
+      "name": "指心",
+      "category": "action",
+      "prompt": "finger_heart",
+      "description": "拇指和食指交叉形成小爱心。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8dcc0c614f3f1810411d54f9e2f9ec3d",
+      "name": "Shaka手势",
+      "category": "action",
+      "prompt": "shaka_sign",
+      "description": "伸出拇指和小指的手势。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "39305b578c504941c3ea9b14e6ec3297",
+      "name": "双指敬礼",
+      "category": "action",
+      "prompt": "two-finger_salute",
+      "description": "用两根手指做敬礼动作。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1001ff92f27bb866d477eeee3c8288eb",
+      "name": "V字手势",
+      "category": "action",
+      "prompt": "v",
+      "description": "食指和中指张开形成 V 字。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d709a76395a64fb68dd0d8e5dd327aea",
+      "name": "辣妹V手势",
+      "category": "action",
+      "prompt": "gyaru_v",
+      "description": "带明显辣妹风格的 V 字手势。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "dbef4f80a0377d03f80c442a5a552d30",
+      "name": "反向V手势",
+      "category": "action",
+      "prompt": "inward_v",
+      "description": "手背朝外或 V 字朝向脸部的手势。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "652635eba4311336bd614f1d1d5b2e7e",
+      "name": "V遮眼",
+      "category": "action",
+      "prompt": "v_over_eye",
+      "description": "用 V 字手势框住或遮住一只眼睛。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1f9c424c38640c37fb3cd29f348e81df",
+      "name": "V遮嘴",
+      "category": "action",
+      "prompt": "v_over_mouth",
+      "description": "用 V 字手势放在嘴边或嘴前。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "00ba28bcf19ae040bc48be2f3b85c664",
+      "name": "祝福手势",
+      "category": "action",
+      "prompt": "hand_of_benediction",
+      "description": "类似宗教祝福姿态的三指手势。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "bb5aada91d83c7d07325cc60efde48e4",
+      "name": "搓钱手势",
+      "category": "action",
+      "prompt": "money_gesture",
+      "description": "手指做出表示钱或索要钱的动作。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "40d0a0f89a20daabb63247cd8f4b87dc",
+      "name": "OK手势",
+      "category": "action",
+      "prompt": "ok_sign",
+      "description": "拇指和食指围成圆圈的 OK 手势。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ad43d5da92b01a9a0402e5861271b001",
+      "name": "捏取手势",
+      "category": "action",
+      "prompt": "pinching_gesture",
+      "description": "拇指与手指靠近形成捏取动作。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "440da8063a53b79b759ed7e13906f440",
+      "name": "W手势",
+      "category": "action",
+      "prompt": "w",
+      "description": "手指排列形成 W 形。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f23ec5e013cfb4f492dcf24432bd4225",
+      "name": "爪子手",
+      "category": "action",
+      "prompt": "claw_pose",
+      "description": "张开并弯曲手指，像爪子一样。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "cd108b3ab923d24be50080b4464d2617",
+      "name": "扶额",
+      "category": "action",
+      "prompt": "facepalm",
+      "description": "用手掌或手指捂住自己的脸或额头。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f3a057fb01391f7ae380747afade360d",
+      "name": "张开手掌",
+      "category": "action",
+      "prompt": "open_hand",
+      "description": "整只手完全张开。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "555cc26611cb3265266de1fb2150a0e9",
+      "name": "伸手",
+      "category": "action",
+      "prompt": "reaching",
+      "description": "张手向某个方向或对象伸过去。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "871be8a8f6ba26f85f888d9424baeda2",
+      "name": "敬礼",
+      "category": "action",
+      "prompt": "salute",
+      "description": "手抬到额头附近做敬礼动作。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "634529be97e0afc9b39216c1643c96ed",
+      "name": "五指张开",
+      "category": "action",
+      "prompt": "spread_fingers",
+      "description": "手掌张开并明显分开手指。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2c186f21c06ec5cae982ba6f395242ff",
+      "name": "停止手势",
+      "category": "action",
+      "prompt": "stop_(gesture)",
+      "description": "手掌朝外做“停”的动作。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f92404544c6428830f058f3beca059c2",
+      "name": "直臂礼",
+      "category": "action",
+      "prompt": "straight-arm_salute",
+      "description": "手臂伸直向前上方做礼式动作。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "082d4301e6ad6e5ec25284c3a78d74df",
+      "name": "瓦肯举手礼",
+      "category": "action",
+      "prompt": "vulcan_salute",
+      "description": "中间两指分开形成经典瓦肯手势。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9088dd3d65a2c81767e0a19dd96e8c7f",
+      "name": "挥手",
+      "category": "action",
+      "prompt": "waving",
+      "description": "张手挥动，常用于打招呼或告别。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ef223ed0dc2d3273ad684f63422e06d4",
+      "name": "噤声手势",
+      "category": "action",
+      "prompt": "shushing",
+      "description": "食指放在嘴唇前示意安静。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c9330622d15cf4da57288fa3cfa5aac3",
+      "name": "握拳",
+      "category": "action",
+      "prompt": "clenched_hand",
+      "description": "手掌完全握成拳头。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2bbd9f2e4c606b1c0428e20b06d96f70",
+      "name": "蜷曲手指",
+      "category": "action",
+      "prompt": "curled_fingers",
+      "description": "手指明显弯曲收拢。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "47c41bcaa761223302589a3debdd1f68",
+      "name": "冒失娘手势",
+      "category": "action",
+      "prompt": "dojikko_pose",
+      "description": "握拳靠近头部的经典冒失娘姿势。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "484133fbb6fc1daeeb1a19f78e7fccdb",
+      "name": "拇指夹拳手势",
+      "category": "action",
+      "prompt": "fig_sign",
+      "description": "拇指夹在手指之间的拳形手势。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "40346b4753c9ade046e26f19d2766946",
+      "name": "振臂握拳",
+      "category": "action",
+      "prompt": "fist_pump",
+      "description": "握拳向上或向前挥动表示兴奋。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ad2468a0e3cad27c4e1c0a651efbf556",
+      "name": "力量拳",
+      "category": "action",
+      "prompt": "power_fist",
+      "description": "高举紧握的拳头，常表现团结或力量。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "da8249258fc736457b6227c400f759a9",
+      "name": "举拳",
+      "category": "action",
+      "prompt": "raised_fist",
+      "description": "将握紧的拳头举起。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1e7f443c561e14f7a02632f3f647f007",
+      "name": "招手示意过来",
+      "category": "action",
+      "prompt": "beckoning",
+      "description": "用手指或手掌做“过来”的招呼动作。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b24f4715dd4c113d94dc924a762139ea",
+      "name": "鞠躬",
+      "category": "action",
+      "prompt": "bowing",
+      "description": "上身前倾表示礼貌、感谢或道歉。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2f6788fad964fcc0421fc30d080a3ead",
+      "name": "屈膝礼",
+      "category": "action",
+      "prompt": "curtsey",
+      "description": "女性式屈膝行礼动作。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5f7e37d4492dbbdeefa8fdf889071bd2",
+      "name": "耸肩",
+      "category": "action",
+      "prompt": "shrugging",
+      "description": "抬起肩膀，常配合摊手表示不知道或无奈。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "dd1e2c02e728a81304563f5cd796d3bf",
+      "name": "胜利姿势",
+      "category": "action",
+      "prompt": "victory_pose",
+      "description": "表现胜利、成功或庆祝的姿势。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "63c5914ac32fd876e51e961a84e95bd4",
+      "name": "否定手势",
+      "category": "action",
+      "prompt": "no_(gesture)",
+      "description": "用动作明确表示“不”或拒绝。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "df1013259d294a6b397989bdc763f229",
+      "name": "轻触帽檐致意",
+      "category": "action",
+      "prompt": "hat_tip",
+      "description": "用手碰帽檐做简短致意。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "10446fee99e3bec01ac4a58c48ed3303",
+      "name": "摸下巴",
+      "category": "action",
+      "prompt": "stroking_own_chin",
+      "description": "用手抚摸自己的下巴，常表示思考。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "93d9167ea251085b52a601ad9eb015bd",
+      "name": "求抱手势",
+      "category": "action",
+      "prompt": "carry_me",
+      "description": "张开手臂或伸手示意让别人抱起自己。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4741f6bd9748e6deb1fb246ea24a06ff",
+      "name": "手部小动作",
+      "category": "action",
+      "prompt": "fidgeting",
+      "description": "因紧张或不安反复摆弄手指或双手。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "0e4a9480b91283b4c163b748b5906091",
+      "name": "并肩",
+      "category": "action",
+      "prompt": "side-by-side",
+      "description": "两个或更多角色紧挨着并排。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e6099c77e3630d03bd5b6f419576b262",
+      "name": "背靠背",
+      "category": "action",
+      "prompt": "back-to-back",
+      "description": "两个角色背部相对或贴靠。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9161d7984e789da7c04d8d9d09d6c524",
+      "name": "面对面",
+      "category": "action",
+      "prompt": "face-to-face",
+      "description": "两个角色正面朝向彼此。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ff8919141491fd87a45905b1b57c9600",
+      "name": "前后贴靠",
+      "category": "action",
+      "prompt": "front-to-back",
+      "description": "一个角色的正面靠着另一个角色的背面。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "403bebfd06666cfe7af6a40d0199666b",
+      "name": "站在他人身后",
+      "category": "action",
+      "prompt": "behind_another",
+      "description": "一个角色位于另一个角色后方。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "81481c7d3316dcbe5c956d117c9b7382",
+      "name": "靠在别人身上",
+      "category": "action",
+      "prompt": "leaning_on_person",
+      "description": "把身体重量或身体一部分倚靠在另一角色身上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "95847d2253c96a45915040e3fe25b7b6",
+      "name": "头靠肩",
+      "category": "action",
+      "prompt": "head_on_another's_shoulder",
+      "description": "把头靠在另一角色肩膀上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6102b3203eda0b0c9663a04f0ad7a905",
+      "name": "头靠头顶",
+      "category": "action",
+      "prompt": "head_on_another's_head",
+      "description": "把头放在另一角色头部上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "06e1c58fd5aea75cecc929a0383c418c",
+      "name": "肩并肩",
+      "category": "action",
+      "prompt": "shoulder-to-shoulder",
+      "description": "两人的肩部彼此紧靠。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "45cf2576adc728b021484a89fa1e964f",
+      "name": "额头贴额头",
+      "category": "action",
+      "prompt": "forehead-to-forehead",
+      "description": "两人的额头彼此贴近或接触。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a11aa85a55b15517fba5262e0229c279",
+      "name": "鼻尖贴鼻尖",
+      "category": "action",
+      "prompt": "nose-to-nose",
+      "description": "两人的鼻子彼此靠近或接触。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e0bf486510f8bea84bf4ebef2930edcd",
+      "name": "脸颊贴脸颊",
+      "category": "action",
+      "prompt": "cheek-to-cheek",
+      "description": "两人的脸颊彼此贴近。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ab6fff325e34d1b9e763de5d7fe15eec",
+      "name": "牵手",
+      "category": "action",
+      "prompt": "holding_hands",
+      "description": "角色彼此握住对方的手。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8fd2d9b2488f0a8240e6493c3d1fc6e8",
+      "name": "十指相扣",
+      "category": "action",
+      "prompt": "interlocked_fingers",
+      "description": "两人的手指彼此交错扣住。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "50e0263f18890bcfa925563a4f82f7bf",
+      "name": "握手",
+      "category": "action",
+      "prompt": "handshake",
+      "description": "两人以握手方式互动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "176a7393de908a555aae26e87c5bf9f3",
+      "name": "击掌",
+      "category": "action",
+      "prompt": "high_five",
+      "description": "两人抬手互相击掌。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "cad2ac9a64aacf4f2388cfbe52cf794b",
+      "name": "碰拳",
+      "category": "action",
+      "prompt": "fist_bump",
+      "description": "两人用拳头互相轻碰。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b4018e150e7e3b6fa03dbefc0b614ccc",
+      "name": "拉钩",
+      "category": "action",
+      "prompt": "pinky_swear",
+      "description": "两人用小拇指勾在一起。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "567a93eeb4d6365f6d55bb7c077fbc10",
+      "name": "手放他人手臂",
+      "category": "action",
+      "prompt": "hand_on_another's_arm",
+      "description": "一只手放在另一角色的手臂上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7bb584bd2608566526305bba7b8b944f",
+      "name": "双手放他人单臂",
+      "category": "action",
+      "prompt": "hands_on_another's_arm",
+      "description": "双手都放在另一角色的一只手臂上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "80ecbd751697541f6f96732456a0c36a",
+      "name": "双手放他人双臂",
+      "category": "action",
+      "prompt": "hands_on_another's_arms",
+      "description": "双手分别接触另一角色的手臂。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "27025649e087df6a20a4dc6fd6047e22",
+      "name": "手搭他人肩",
+      "category": "action",
+      "prompt": "hand_on_another's_shoulder",
+      "description": "一只手放在另一角色肩膀上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6d2eedba4ac4be694c31fa79348132a2",
+      "name": "双手搭肩",
+      "category": "action",
+      "prompt": "hands_on_another's_shoulders",
+      "description": "双手放在另一角色双肩上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "531a5e872bc77ccaa25511ead4915f38",
+      "name": "抓/握他人手臂",
+      "category": "action",
+      "prompt": "holding_another's_arm",
+      "description": "用手握住另一角色的手臂。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4a5de11217371b594c0b331c29b93b57",
+      "name": "握住他人手腕",
+      "category": "action",
+      "prompt": "holding_another's_wrist",
+      "description": "用手握住另一角色的手腕。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e391839d41200981ce1de89c9c08954f",
+      "name": "握住他人的手",
+      "category": "action",
+      "prompt": "holding_another's_hand",
+      "description": "用手握住另一角色的一只手。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7b7b224e52bdb8b502bffbfac7b373e6",
+      "name": "搂肩",
+      "category": "action",
+      "prompt": "arm_around_shoulder",
+      "description": "用一只手臂环在另一角色肩膀周围。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "de43c8d48a1b253b969ef8261b4da60c",
+      "name": "搂住脖子",
+      "category": "action",
+      "prompt": "arm_around_neck",
+      "description": "用手臂环在另一角色颈部周围。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "19ab6874fac4400efa199d2eb973f258",
+      "name": "单臂搂腰",
+      "category": "action",
+      "prompt": "arm_around_another's_waist",
+      "description": "用一只手臂环住另一角色腰部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9cbe9b8fa812f13aec914c1c8d3ff2cb",
+      "name": "双臂搂腰",
+      "category": "action",
+      "prompt": "arms_around_another's_waist",
+      "description": "用双臂环住另一角色腰部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4618821fa82b16d3c7090f715cdfc751",
+      "name": "挽手臂",
+      "category": "action",
+      "prompt": "linking_arms",
+      "description": "两人把手臂互相挽在一起。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5d5cb1ed12c2cad67aa552ba9494d7d7",
+      "name": "伸手邀请",
+      "category": "action",
+      "prompt": "offering_hand",
+      "description": "向对方或观众伸出手，常用于牵手或扶起。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "0d69fbe00545c19b62186d91cf211208",
+      "name": "向他人伸手",
+      "category": "action",
+      "prompt": "offering_hand_to_another",
+      "description": "明确向另一个角色伸出手邀请互动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "50cb463d65dcd4a50615c522d525f77f",
+      "name": "拥抱",
+      "category": "action",
+      "prompt": "hug",
+      "description": "一个角色用手臂抱住另一个角色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "827163247d94184dfa988dfa38cf61ee",
+      "name": "相互拥抱",
+      "category": "action",
+      "prompt": "mutual_hug",
+      "description": "双方都用手臂抱住彼此。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2f5e456b78819563cc03476b83ea14ca",
+      "name": "背后拥抱",
+      "category": "action",
+      "prompt": "hug_from_behind",
+      "description": "从另一角色身后抱住对方。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "dd62f08c966fd9f7f41a520ed8a34c57",
+      "name": "侧面拥抱",
+      "category": "action",
+      "prompt": "hug_from_side",
+      "description": "从另一角色侧面抱住对方。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8407c8436fb8390120ac83ff97dfcf3d",
+      "name": "突然拥抱",
+      "category": "action",
+      "prompt": "surprise_hug",
+      "description": "在对方没有预料时突然抱住。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e48e3e385e0e3edb9cec0f4e196f0657",
+      "name": "强行拥抱",
+      "category": "action",
+      "prompt": "forced_hug",
+      "description": "一方在另一方不情愿时抱住对方。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "cc36386e93765704367114486d820666",
+      "name": "拒绝拥抱",
+      "category": "action",
+      "prompt": "rejected_hug",
+      "description": "一方试图拥抱但被另一方拒绝。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "429f26d18d3dc3de2444a94f50cffdf1",
+      "name": "即将拥抱",
+      "category": "action",
+      "prompt": "imminent_hug",
+      "description": "两人正处于马上要抱在一起的状态。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2a32e4fbcca1cd08462cc73e3fd3b1ad",
+      "name": "飞扑拥抱",
+      "category": "action",
+      "prompt": "glomp",
+      "description": "带扑跃感的猛烈拥抱。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "05d970a3fc92eca24d2ecad6664800bd",
+      "name": "依偎",
+      "category": "action",
+      "prompt": "cuddling",
+      "description": "角色亲密地抱在一起或贴靠取暖。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c0121d0dce9069cd3534cf07444b2b61",
+      "name": "抱住手臂",
+      "category": "action",
+      "prompt": "arm_hug",
+      "description": "抱住另一角色的一只手臂。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "948378c9ce996d7fa512249753cf4cf4",
+      "name": "抱他人手臂",
+      "category": "action",
+      "prompt": "hugging_another's_arm",
+      "description": "双手或手臂抱住另一角色的手臂。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "82ae43ca7c61b1a0689ff3769041304d",
+      "name": "抱他人单腿",
+      "category": "action",
+      "prompt": "hugging_another's_leg",
+      "description": "抱住另一角色的一条腿。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "447f8b41d3dbfa0e2a9aec37585a168a",
+      "name": "摸头",
+      "category": "action",
+      "prompt": "headpat",
+      "description": "用手轻拍或抚摸另一角色的头。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "263e6d1d0a39d3cc460238a05aea1ba3",
+      "name": "引导摸头",
+      "category": "action",
+      "prompt": "guided_headpat",
+      "description": "拉着对方的手引导其摸自己的头。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e29262934aacba1a9b7fbce1ad253979",
+      "name": "轻拍",
+      "category": "action",
+      "prompt": "patting",
+      "description": "用手轻轻拍另一角色或对象。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a48312ec0dcdda396e573d22c1f8ff5d",
+      "name": "捏脸颊",
+      "category": "action",
+      "prompt": "cheek_pinching",
+      "description": "用手指捏住另一角色的脸颊。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "36cabbe2cd4fbb503c39c94e445039ee",
+      "name": "戳脸颊",
+      "category": "action",
+      "prompt": "cheek_poking",
+      "description": "用手指戳另一角色的脸颊。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "53d181a902b05de415fa0d576d5fcce1",
+      "name": "戳鼻子",
+      "category": "action",
+      "prompt": "nose_poking",
+      "description": "用手指轻戳另一角色的鼻子。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8efd1e7c9f601104d7ea73cb98454c9a",
+      "name": "手放他人头上",
+      "category": "action",
+      "prompt": "hand_on_another's_head",
+      "description": "一只手放在另一角色头部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f19086516b7b3530bf7494d819bc27d0",
+      "name": "双手放他人头上",
+      "category": "action",
+      "prompt": "hands_on_another's_head",
+      "description": "双手放在另一角色头部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1b1fd750ba169027aea5800c21a9b0a2",
+      "name": "手碰他人脸",
+      "category": "action",
+      "prompt": "hand_on_another's_face",
+      "description": "一只手放在另一角色脸部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1ee98995d9d87627120bb9666fc94e87",
+      "name": "双手捧脸 · 头脸/身体触碰",
+      "category": "action",
+      "prompt": "hands_on_another's_face",
+      "description": "双手放在另一角色脸部两侧。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9a903ebd09f21ae62a141787c378a016",
+      "name": "手抚他人脸颊",
+      "category": "action",
+      "prompt": "hand_on_another's_cheek",
+      "description": "一只手放在另一角色脸颊。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3e0c0dabb40c92a727a9a98f4e592ece",
+      "name": "双手捧脸颊 · 头脸/身体触碰",
+      "category": "action",
+      "prompt": "hands_on_another's_cheeks",
+      "description": "双手分别放在另一角色两侧脸颊。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1816a355fe51c4f78c67b3950c0e137a",
+      "name": "手托他人下巴",
+      "category": "action",
+      "prompt": "hand_on_another's_chin",
+      "description": "一只手接触或托住另一角色下巴。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b84463b71e4f08bb6f1139279c5ab341",
+      "name": "手放他人颈部",
+      "category": "action",
+      "prompt": "hand_on_another's_neck",
+      "description": "一只手放在另一角色颈部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c56b3e1a0a7ce8a04e0a1f50dd015c67",
+      "name": "手放他人胸前",
+      "category": "action",
+      "prompt": "hand_on_another's_chest",
+      "description": "一只手放在另一角色胸部或胸前。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4478f91dd8d0e86312ed2099a5c47921",
+      "name": "手放他人背部",
+      "category": "action",
+      "prompt": "hand_on_another's_back",
+      "description": "一只手放在另一角色背部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7e3d17afd26d1884152b95f93c6ed399",
+      "name": "双手放他人背部",
+      "category": "action",
+      "prompt": "hands_on_another's_back",
+      "description": "双手都放在另一角色背部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b612bbb24efb924ec8304b9b5b1113f5",
+      "name": "手扶他人腰",
+      "category": "action",
+      "prompt": "hand_on_another's_waist",
+      "description": "一只手放在另一角色腰侧。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fc11d8964cbbcc34a0c4004babe28db2",
+      "name": "双手扶腰",
+      "category": "action",
+      "prompt": "hands_on_another's_waist",
+      "description": "双手放在另一角色腰部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "edd86ae7171cc19579a0d072b0f428df",
+      "name": "双手扶他人胯",
+      "category": "action",
+      "prompt": "hands_on_another's_hips",
+      "description": "双手放在另一角色髋部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3c708ca42341d54c561890f51475e212",
+      "name": "手放他人腿上",
+      "category": "action",
+      "prompt": "hand_on_another's_leg",
+      "description": "一只手放在另一角色腿部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "24d7b3350ecdb92bd7be9d7e187e8a9f",
+      "name": "双手放他人单腿",
+      "category": "action",
+      "prompt": "hands_on_another's_leg",
+      "description": "双手都放在另一角色的一条腿上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c655a948465e7bf387d66e1ec96f1022",
+      "name": "手放他人膝盖",
+      "category": "action",
+      "prompt": "hand_on_another's_knee",
+      "description": "一只手放在另一角色膝盖上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d62a4730b410a3388d0f4a5b11cfe3f2",
+      "name": "手放他人大腿",
+      "category": "action",
+      "prompt": "hand_on_another's_thigh",
+      "description": "一只手放在另一角色大腿上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "64a27383b7f404607ac35f8bfc501b02",
+      "name": "双手放他人大腿",
+      "category": "action",
+      "prompt": "hands_on_another's_thighs",
+      "description": "双手放在另一角色的大腿上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1ebd8b6bb9b760d0180f28aac8d32668",
+      "name": "握住他人双腿",
+      "category": "action",
+      "prompt": "holding_another's_legs",
+      "description": "用手握住另一角色的两条腿。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "82dcdb08c3c8faef0e9dcbd4c9b66e40",
+      "name": "抓住他人大腿",
+      "category": "action",
+      "prompt": "grabbing_another's_thighs",
+      "description": "用手抓住另一角色的大腿。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "698570497e38bc05b6ecba5abb14f03d",
+      "name": "抱/背着人",
+      "category": "action",
+      "prompt": "carrying_person",
+      "description": "一个角色正在支撑并搬运另一个角色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4b15607b011708cb7f82de0368f41c84",
+      "name": "同时搬多人",
+      "category": "action",
+      "prompt": "carrying_multiple_people",
+      "description": "一个角色同时背、抱或扛着多个人。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6fbd48ec6a0acc1926b8d4b637247178",
+      "name": "公主抱",
+      "category": "action",
+      "prompt": "princess_carry",
+      "description": "一只手托上身、一只手托腿横抱对方。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c0207794b3157fdfe59ce0c3dde9bc20",
+      "name": "背人",
+      "category": "action",
+      "prompt": "piggyback",
+      "description": "一个角色趴在另一个角色背上被背着。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7f0bd5c4ffd3828b90cd80b20bc6cb18",
+      "name": "消防员扛法",
+      "category": "action",
+      "prompt": "fireman's_carry",
+      "description": "把另一角色横扛在肩部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b2155aab0f2f65b9abdb19b2e35e355a",
+      "name": "肩扛",
+      "category": "action",
+      "prompt": "shoulder_carry",
+      "description": "把另一角色放在肩上搬运。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "bcc8205f2451440e573f441789a09842",
+      "name": "腋下提抱",
+      "category": "action",
+      "prompt": "armpit_carry",
+      "description": "从腋下托住或提起另一角色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "286d1385351f0208e97a68d4e7eac504",
+      "name": "抱婴儿",
+      "category": "action",
+      "prompt": "baby_carry",
+      "description": "以抱婴儿的方式抱住小孩或较小角色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "13a18c7caee0e52828ebecf6b2c69fdb",
+      "name": "抱小孩",
+      "category": "action",
+      "prompt": "child_carry",
+      "description": "把儿童角色抱起或携带。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ae7e2dec001616707e1aa55620671fb2",
+      "name": "拥抱式抱起",
+      "category": "action",
+      "prompt": "hug_carry",
+      "description": "抱住对方身体并同时将其抱起。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1a3d922c058ba980cc297dd8841d5917",
+      "name": "坐在肩上",
+      "category": "action",
+      "prompt": "sitting_on_shoulder",
+      "description": "一个角色坐在另一个角色肩膀上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4e17af28d6ec7585e2fe8ec70b5c1ab5",
+      "name": "支撑他人体重",
+      "category": "action",
+      "prompt": "supporting_another's_weight",
+      "description": "托住或扶住另一角色以防其倒下。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3c8743509994756c7b6e044c8ef8b0c3",
+      "name": "扶起",
+      "category": "action",
+      "prompt": "helping_up",
+      "description": "伸手或用身体帮助另一角色站起来。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8896022bdc4bd5b297cdb1a094f9fbe7",
+      "name": "坐在腿上",
+      "category": "action",
+      "prompt": "sitting_on_lap",
+      "description": "一个角色坐在另一个角色的大腿或膝上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d3e66797f91e68d07f9c74ede558e3bf",
+      "name": "膝枕",
+      "category": "action",
+      "prompt": "lap_pillow",
+      "description": "一个角色把头枕在另一角色的大腿上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4337aa593dc15483fcddb82c0fdb8b22",
+      "name": "头枕腿上",
+      "category": "action",
+      "prompt": "head_in_lap",
+      "description": "头部放在另一角色腿上休息。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b21f4f404e372e3d58c1762b84e1880d",
+      "name": "一起睡觉",
+      "category": "action",
+      "prompt": "sleeping_together",
+      "description": "多个角色靠在一起睡觉。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "0c80c65ae8a5a8a972770eff65d4d544",
+      "name": "挤在一起",
+      "category": "action",
+      "prompt": "huddling",
+      "description": "多个角色紧密聚拢在一起。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "779fc842685e46d5833057efaa2880c6",
+      "name": "多人拥抱",
+      "category": "action",
+      "prompt": "group_hug",
+      "description": "三人或更多角色共同拥抱。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "cf987d6c5f14793fb21a779531a68fbe",
+      "name": "群体抱在一起",
+      "category": "action",
+      "prompt": "group_hugging",
+      "description": "多个角色形成集体拥抱状态。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "bd993ce5e25794855b351edf2531c72a",
+      "name": "围成一圈",
+      "category": "action",
+      "prompt": "forming_a_circle",
+      "description": "多个角色共同围成圆圈。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "81c765c370c5f77ce91c96d41a719e9f",
+      "name": "叠罗汉",
+      "category": "action",
+      "prompt": "human_pyramid",
+      "description": "多人用身体堆叠成人体金字塔。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "25693bfbf88404c29d089850d2f0c0ef",
+      "name": "叠在一起",
+      "category": "action",
+      "prompt": "stacked_on_top_of_each_other",
+      "description": "多个角色上下堆叠或压在一起。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8a7f37bf1ca442ac53ecfb2a178dd125",
+      "name": "多人同乘",
+      "category": "action",
+      "prompt": "multiple_riders",
+      "description": "多个角色同时骑乘同一载具或动物。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2dff1c3fdecb4865af5e4e0e33126159",
+      "name": "亲吻",
+      "category": "action",
+      "prompt": "kiss",
+      "description": "角色之间发生亲吻。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ad605ccd40a5d9c219dfe673bd5ade24",
+      "name": "接吻",
+      "category": "action",
+      "prompt": "kissing",
+      "description": "两个角色正在亲吻彼此。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1506de5d182feefe4a42182c333ed40a",
+      "name": "亲脸颊",
+      "category": "action",
+      "prompt": "kiss_on_cheek",
+      "description": "亲吻另一角色的脸颊。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e0a5fbabfe22aaf03c7fcab823dcd688",
+      "name": "脸颊吻",
+      "category": "action",
+      "prompt": "cheek_kiss",
+      "description": "以脸颊为目标的亲吻互动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "74883acca6ad812a8b611f413bfd8a48",
+      "name": "亲额头",
+      "category": "action",
+      "prompt": "forehead_kiss",
+      "description": "亲吻另一角色的额头。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "cba9307503f775789cdcf693555d12e4",
+      "name": "吻手",
+      "category": "action",
+      "prompt": "hand_kiss",
+      "description": "亲吻另一角色的手。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "072708a6be1e45492b36248712b536c0",
+      "name": "间接接吻",
+      "category": "action",
+      "prompt": "indirect_kiss",
+      "description": "通过共同接触物品等形成间接亲吻。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4cd4eec55ec0d86eb8eb21ae76abeb6a",
+      "name": "即将接吻",
+      "category": "action",
+      "prompt": "imminent_kiss",
+      "description": "两人靠得很近，马上要亲吻。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ecd42e9782bea5bac464ec0904301508",
+      "name": "拒绝亲吻",
+      "category": "action",
+      "prompt": "rejected_kiss",
+      "description": "一方尝试亲吻但被另一方拒绝。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e6464b3bd19c1f573074eeb6e0cb0262",
+      "name": "飞吻",
+      "category": "action",
+      "prompt": "blowing_a_kiss",
+      "description": "用手和嘴做出把吻送出去的动作。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ce85c8230f2b0b387ba69822fbd89372",
+      "name": "蹭脸 / 依偎摩擦",
+      "category": "action",
+      "prompt": "nuzzling",
+      "description": "用脸或头部亲昵地蹭另一角色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "074f3be0d79af0030fe00439a7fe67d4",
+      "name": "舔脸颊",
+      "category": "action",
+      "prompt": "licking_another's_cheek",
+      "description": "舔另一角色的脸颊。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a9d56aaada61c6f6df940a2d3c393de4",
+      "name": "舔脸",
+      "category": "action",
+      "prompt": "licking_another's_face",
+      "description": "舔另一角色的脸部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "01a661ae5b801d201aa5e4a2ee52fc50",
+      "name": "耳边低语",
+      "category": "action",
+      "prompt": "whispering_in_ear",
+      "description": "靠近另一角色耳边小声说话。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "497072a3978fa48646b35091814e390a",
+      "name": "挠痒",
+      "category": "action",
+      "prompt": "tickling",
+      "description": "用手挠另一角色使其发痒。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c7f18f173c38bd0702543ea7fdf5e5ff",
+      "name": "拳揉头",
+      "category": "action",
+      "prompt": "noogie",
+      "description": "用拳头或手臂夹住对方头部嬉闹摩擦。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c7d5c751fb214a9bc401ec38e389ab63",
+      "name": "嬉闹打斗",
+      "category": "action",
+      "prompt": "play_fighting",
+      "description": "以玩闹性质进行打斗互动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "581bce62c30daa42641a9c641b3d31ce",
+      "name": "掰手腕",
+      "category": "action",
+      "prompt": "arm_wrestling",
+      "description": "两人进行手臂力量较量。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6a25c0f9e978a3d3ecde00390c0ae9aa",
+      "name": "摔跤",
+      "category": "action",
+      "prompt": "wrestling",
+      "description": "角色彼此进行摔跤或扭打。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "442877909b1192b079ead4a57dd4dd0e",
+      "name": "枕头大战",
+      "category": "action",
+      "prompt": "pillow_fight",
+      "description": "角色用枕头互相打闹。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7545218d575aecabd6533db059db0b7c",
+      "name": "追逐",
+      "category": "action",
+      "prompt": "chasing",
+      "description": "一个角色追赶另一个角色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "0e928f0286ec74db1d7b1e8fe47a4bbb",
+      "name": "推开",
+      "category": "action",
+      "prompt": "pushing_away",
+      "description": "用手把另一角色推离自己。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7a85cf19f3580866ed5af13de9b72f02",
+      "name": "制止 / 控制",
+      "category": "action",
+      "prompt": "restraining",
+      "description": "用身体或手臂限制另一角色行动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "99e2c7cd169ae7ce66240c3525cd1670",
+      "name": "抓住他人",
+      "category": "action",
+      "prompt": "grabbing_another",
+      "description": "用手抓住另一角色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "932f915e4f9f706c8cbdcf907e656218",
+      "name": "拉着他人",
+      "category": "action",
+      "prompt": "pulling_another",
+      "description": "拉动另一角色朝自己或某方向移动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ee394706044935daa552f8324eb7289c",
+      "name": "喂别人",
+      "category": "action",
+      "prompt": "feeding_another",
+      "description": "把食物送到另一角色嘴边。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4893319ecda3e5796e5c33ae3dce6cae",
+      "name": "分享食物",
+      "category": "action",
+      "prompt": "sharing_food",
+      "description": "多个角色共同分享同一份食物。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6089712203e71949584a51905b074ffb",
+      "name": "分享饮料",
+      "category": "action",
+      "prompt": "sharing_drink",
+      "description": "多个角色共同分享饮料。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c389fbfe9e5468fa6624bc419c9e95ce",
+      "name": "JOJO立",
+      "category": "action",
+      "prompt": "jojo_pose",
+      "description": "把身体扭成夸张、不自然但很有戏剧感的JOJO式站姿。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4236963a18547b05ae129ec6e4844ccc",
+      "name": "代表月亮惩罚你",
+      "category": "action",
+      "prompt": "tsuki_ni_kawatte_oshioki_yo",
+      "description": "摆出《美少女战士》“代表月亮惩罚你”的经典指人动作。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "89a96dffcaf3a914a7e02f85388372e5",
+      "name": "碇源堂Pose",
+      "category": "action",
+      "prompt": "gendou_pose",
+      "description": "坐着把十指交握挡在嘴前，摆出冷静沉思的碇源堂式姿势。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "94447847faf40816f893ca1c17757cb4",
+      "name": "Gunbuster / Gainax Pose",
+      "category": "action",
+      "prompt": "gunbuster_pose",
+      "description": "双臂抱胸、双脚大幅分开，直挺挺站出很有气势的主角姿势。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "89a9f4c884aaa9f823ac6af12aabc322",
+      "name": "星野爱双V Pose",
+      "category": "action",
+      "prompt": "hoshino_ai's_pose",
+      "description": "双手同时比V并向下指，手掌朝外，可配合吐舌。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "51d484a80ec5313dcb02a8f8b1f34a11",
+      "name": "大小姐Pose",
+      "category": "action",
+      "prompt": "ojou-sama_pose",
+      "description": "一手靠近嘴边或脸侧，摆出大小姐式优雅得意姿态。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7847113cfc8c34a57d1e93ea1948320b",
+      "name": "幽灵Pose",
+      "category": "action",
+      "prompt": "ghost_pose",
+      "description": "双臂向前抬起、手腕下垂，模仿幽灵飘荡。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b2dd3514bac20bb92c3e8c7cafe25c09",
+      "name": "僵尸Pose",
+      "category": "action",
+      "prompt": "zombie_pose",
+      "description": "双臂僵直向前伸，像僵尸走路。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a911a1f1a6783fce9d24edb890ad2a43",
+      "name": "兔子Pose",
+      "category": "action",
+      "prompt": "rabbit_pose",
+      "description": "双手举到头顶两侧当作兔耳朵。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "23b9ddd6d30d3759666791505f4a0d75",
+      "name": "角Pose",
+      "category": "action",
+      "prompt": "horns_pose",
+      "description": "双手放在头顶两侧，用手指摆出角。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a8a80e786d94982cfe42c105633fc8b4",
+      "name": "食指对碰",
+      "category": "action",
+      "prompt": "index_fingers_together",
+      "description": "两根食指在身前轻轻碰在一起，显得害羞或扭捏。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c38587b8dc05175b2befc35c5fb7118b",
+      "name": "双臂X",
+      "category": "action",
+      "prompt": "x_arms",
+      "description": "双臂在身前交叉成X，表示拒绝或“不行”。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6a3b13ea14300300fccec2be74d8da3a",
+      "name": "手指取景框",
+      "category": "action",
+      "prompt": "finger_frame",
+      "description": "用手指在脸前或眼前比出一个取景框。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2ac0a0b4beab741f6a034d00c9ea04fc",
+      "name": "手臂大爱心",
+      "category": "action",
+      "prompt": "heart_arms",
+      "description": "双臂举过头顶并弯成一个大爱心。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "797a3350059de628622961a9c4e27870",
+      "name": "Jack-O挑战",
+      "category": "action",
+      "prompt": "jack-o'_challenge",
+      "description": "身体压得很低，双腿大幅分开，臀部抬高的Jack-O挑战姿势。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7201e29aedfd22a8296125a4162bdb03",
+      "name": "周六夜狂热Pose",
+      "category": "action",
+      "prompt": "saturday_night_fever",
+      "description": "一只手斜向上指，摆出经典迪斯科海报式姿势。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a7031da06a5bd6a7a29201c7e1984019",
+      "name": "T Pose",
+      "category": "action",
+      "prompt": "t-pose",
+      "description": "站直并把双臂水平伸开，身体像字母T。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "51c4638909a02cef3bdaf7303451d89b",
+      "name": "雅木茶倒地梗",
+      "category": "action",
+      "prompt": "yamcha_pose_(meme)",
+      "description": "侧身蜷倒在地上，摆出“被一击放倒”的雅木茶经典阵亡姿势。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "adddd1e45ecbfd954507cb3c10e3dbb8",
+      "name": "病娇恍惚Pose",
+      "category": "action",
+      "prompt": "yandere_trance",
+      "description": "双手捧住脸颊，直盯镜头，摆出病娇式恍惚表情。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ca25e74a6b355b228d9269fd84d3ccdc",
+      "name": "Speaki趴地崩溃梗",
+      "category": "action",
+      "prompt": "speakiposting_(meme)",
+      "description": "四肢着地趴着，眼泪汪汪地摆出委屈崩溃的梗图姿势。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "cfd1f4ec9c9a71887d84ab9d309d6947",
+      "name": "隐形椅子",
+      "category": "action",
+      "prompt": "invisible_chair",
+      "description": "膝盖弯着半蹲，像坐在一把看不见的椅子上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c6939ded3d87bf71dfbe336369cc26c8",
+      "name": "胯下回看",
+      "category": "action",
+      "prompt": "looking_through_own_legs",
+      "description": "大幅向前弯腰，从自己两腿之间往后看。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "deadec09d099101297e27becf4ede550",
+      "name": "前屈",
+      "category": "action",
+      "prompt": "frontbend",
+      "description": "上半身尽量向前折，头靠近双腿。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8fb250a4e703f108c49ae34e685dcee3",
+      "name": "下犬式",
+      "category": "action",
+      "prompt": "downward_dog",
+      "description": "双手双脚撑地，臀部向上顶，身体形成倒V。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "37523669449f85637616f88d93fd129a",
+      "name": "The Pose（趴卧抬脚）",
+      "category": "action",
+      "prompt": "the_pose",
+      "description": "趴着，单脚或双脚向后抬起，脚也要露出来。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "edc2ace93f2e1206f94bbac5bdcaf75d",
+      "name": "吃东西",
+      "category": "action",
+      "prompt": "eating",
+      "description": "正在进食。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "634291e95084d002f7ff106da22bc11d",
+      "name": "喝东西",
+      "category": "action",
+      "prompt": "drinking",
+      "description": "正在饮用饮料或其他液体。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5ab46f56875a8962016484d06acb3165",
+      "name": "咀嚼",
+      "category": "action",
+      "prompt": "chewing",
+      "description": "正在用牙齿咀嚼食物。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "761555d946634c93767f36bb5e0e26fa",
+      "name": "吞咽",
+      "category": "action",
+      "prompt": "swallowing",
+      "description": "正在把食物或饮料咽下。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f0045e8c6abde5a6d532bcb1e50239ff",
+      "name": "品尝",
+      "category": "action",
+      "prompt": "tasting",
+      "description": "尝一小口食物或饮料判断味道。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "840da03236684e0e03e85fe41498f0ed",
+      "name": "做饭",
+      "category": "action",
+      "prompt": "cooking",
+      "description": "正在烹饪食物。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c21c661b493d2ba0cd84c15e6df41b59",
+      "name": "烘焙",
+      "category": "action",
+      "prompt": "baking",
+      "description": "用烤箱等方式制作面包或甜点。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9d960a6781140db6211d878d74a6158d",
+      "name": "烧烤",
+      "category": "action",
+      "prompt": "grilling",
+      "description": "正在烤制食物。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c74d56cc8167719cd1ba6726bf48dbd7",
+      "name": "烘烤",
+      "category": "action",
+      "prompt": "roasting",
+      "description": "通过火或高温烘烤食物。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "79e3a921bdf3549b49332207845729d2",
+      "name": "搅拌",
+      "category": "action",
+      "prompt": "stirring",
+      "description": "用工具搅动食物或液体。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d2d1684ea3bfe83e50378fb8acf8a301",
+      "name": "打发 / 搅打",
+      "category": "action",
+      "prompt": "whisking",
+      "description": "用打蛋器快速搅打食材。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "eb051bb82f50bf428e16fbdcd8bf7ae4",
+      "name": "倾倒液体",
+      "category": "action",
+      "prompt": "pouring",
+      "description": "把液体从一个容器倒向另一个容器。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e37e5a47e6b054a210d4070e0b5329f7",
+      "name": "洗碗",
+      "category": "action",
+      "prompt": "dishwashing",
+      "description": "正在清洗餐具。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4a54f21f95bef0535a9fbd2290861d8c",
+      "name": "削皮 / 剥皮",
+      "category": "action",
+      "prompt": "peeling",
+      "description": "去除食材外皮。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1bca2637bf086fe28a0bd4ccfb425fde",
+      "name": "翻动食物",
+      "category": "action",
+      "prompt": "flipping_food",
+      "description": "烹饪时把食物翻面或抛起。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c00de6cf7a86a0b59add97473bb297c2",
+      "name": "装饰烘焙食品",
+      "category": "action",
+      "prompt": "decorating_baked_goods",
+      "description": "给蛋糕、饼干等添加装饰。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3727a43d3c717a9077e6bc9f2d99077a",
+      "name": "揉面",
+      "category": "action",
+      "prompt": "kneading_dough",
+      "description": "用手揉压面团。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6388c4ccf5302191e910e54afd9474eb",
+      "name": "喂食",
+      "category": "action",
+      "prompt": "feeding",
+      "description": "把食物送到别人或动物嘴边。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "949193c7dd6f88c9626ce45d24e6229a",
+      "name": "洗澡 / 泡澡",
+      "category": "action",
+      "prompt": "bathing",
+      "description": "正在洗澡或泡澡。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "74be8876c05d327c1558e49d6f76cc61",
+      "name": "淋浴",
+      "category": "action",
+      "prompt": "showering",
+      "description": "站在花洒下冲洗身体。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c929b9b4956a1f1253b184d44d9e0d18",
+      "name": "清洗",
+      "category": "action",
+      "prompt": "washing",
+      "description": "用水清洗身体或物品。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3540e627d71d76387af33adc1641c121",
+      "name": "给身体打肥皂",
+      "category": "action",
+      "prompt": "body_soaping",
+      "description": "在身体上涂抹肥皂或沐浴泡沫。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8f8b93916363e5147c6c543ac4c7b20f",
+      "name": "擦干 / 晾干",
+      "category": "action",
+      "prompt": "drying",
+      "description": "正在去除水分或把东西弄干。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5f4f089a2b5488cd74ec007b55431686",
+      "name": "吹干头发",
+      "category": "action",
+      "prompt": "drying_hair",
+      "description": "正在把湿头发弄干。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "98c688495f2099a9181b3e521146de2b",
+      "name": "吹干自己头发",
+      "category": "action",
+      "prompt": "drying_own_hair",
+      "description": "角色正在擦干或吹干自己的头发。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a5baabe36ab6ec7c068b957c8d3cab2c",
+      "name": "刷牙",
+      "category": "action",
+      "prompt": "brushing_teeth",
+      "description": "正在使用牙刷清洁牙齿。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2fd8bfbd833eb0b332231c49ec9bea32",
+      "name": "剃毛 / 刮胡子",
+      "category": "action",
+      "prompt": "shaving",
+      "description": "使用剃刀等去除毛发。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a1cbc345a24270d0f0f78354ff82d785",
+      "name": "化妆",
+      "category": "action",
+      "prompt": "applying_makeup",
+      "description": "正在给自己或他人上妆。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "098c5769c754ccea8c82a94b011f552c",
+      "name": "给自己化妆",
+      "category": "action",
+      "prompt": "applying_own_makeup",
+      "description": "角色正在给自己上妆。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "bb02551df53becd2cb5830eb5d56d331",
+      "name": "整理发型",
+      "category": "action",
+      "prompt": "hairdressing",
+      "description": "正在打理、修剪或造型头发。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7327fdb54f220786950cda350f37a4a7",
+      "name": "梳头",
+      "category": "action",
+      "prompt": "brushing_hair",
+      "description": "用梳子或刷子梳理头发。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f3327ebe9737abf4381fa7baac618602",
+      "name": "自己梳头",
+      "category": "action",
+      "prompt": "brushing_own_hair",
+      "description": "角色正在梳理自己的头发。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "72a704903cb8822312eda11452bb451c",
+      "name": "扎头发",
+      "category": "action",
+      "prompt": "tying_hair",
+      "description": "把头发扎成马尾等发型。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "84dacdc8a5868aabc54c55ec9b9c9c6b",
+      "name": "剪头发",
+      "category": "action",
+      "prompt": "cutting_hair",
+      "description": "正在修剪头发。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "024747d3c89a51f3c84c920976e9d7ee",
+      "name": "自己剪头发",
+      "category": "action",
+      "prompt": "cutting_own_hair",
+      "description": "角色正在剪自己的头发。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a5985b59be5c86f7569cd3db129a52c8",
+      "name": "清理耳朵",
+      "category": "action",
+      "prompt": "ear_cleaning",
+      "description": "正在清洁耳朵或掏耳朵。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "bb558b911e8f134a65facbce5a371287",
+      "name": "挖鼻孔",
+      "category": "action",
+      "prompt": "nose_picking",
+      "description": "用手指挖鼻孔。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e285e21f8faa03499c032a96a1992a1a",
+      "name": "咬指甲",
+      "category": "action",
+      "prompt": "nail_biting",
+      "description": "用牙齿咬自己的指甲。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7ead6254b875ce3b614284230269a5ec",
+      "name": "穿衣服",
+      "category": "action",
+      "prompt": "dressing",
+      "description": "正在把衣物穿到身上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f17799dce90f8e877c827c968f56859f",
+      "name": "脱衣服",
+      "category": "action",
+      "prompt": "undressing",
+      "description": "正在脱下衣物。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "cf71e3d90a9d7c5cf7018afeb42c30ed",
+      "name": "换衣服",
+      "category": "action",
+      "prompt": "changing_clothes",
+      "description": "正在更换身上的衣物。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6f336b88dfbfbfa6e5ad6c088eaef427",
+      "name": "试穿衣服",
+      "category": "action",
+      "prompt": "trying_on_clothes",
+      "description": "正在试穿衣物查看效果。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5fa3e7b10ab419ef43b6567509e62b3a",
+      "name": "戴手套",
+      "category": "action",
+      "prompt": "putting_on_gloves",
+      "description": "正在把手套戴到手上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "452f5614d5b1655e729111f41579dcaa",
+      "name": "穿鞋",
+      "category": "action",
+      "prompt": "putting_on_footwear",
+      "description": "正在穿鞋、靴等鞋类。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "662bbdf7fca8b8b7bd18681a66435e8b",
+      "name": "戴帽子",
+      "category": "action",
+      "prompt": "putting_on_headwear",
+      "description": "正在把帽子或头部穿戴物戴上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8bc308061e5844a2b787a628fcd22afe",
+      "name": "穿腿部衣物",
+      "category": "action",
+      "prompt": "putting_on_legwear",
+      "description": "正在穿袜子、丝袜等腿部服饰。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f119357f4f2d25d0df89d7228a50cf2d",
+      "name": "穿外套",
+      "category": "action",
+      "prompt": "putting_on_jacket",
+      "description": "正在把夹克或外套穿上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4c5a7c45d07b2a1a16898059f1f08cf7",
+      "name": "系鞋带",
+      "category": "action",
+      "prompt": "tying_footwear",
+      "description": "正在系鞋或靴子的鞋带。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c852b734d4307318176b5583557a2b3d",
+      "name": "解开结",
+      "category": "action",
+      "prompt": "untying",
+      "description": "正在解开绳结、系带等。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "864713e05978cfdfde0747a8a08b83eb",
+      "name": "拉上拉链",
+      "category": "action",
+      "prompt": "zipping",
+      "description": "正在把拉链拉上。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "39536e48e2107a61509da1cb4afc6bb8",
+      "name": "拉开拉链",
+      "category": "action",
+      "prompt": "unzipping",
+      "description": "正在把拉链拉开。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c12720916d92be6ce8561033fe6a28cb",
+      "name": "系围巾",
+      "category": "action",
+      "prompt": "scarf_tying",
+      "description": "正在把围巾围好或打结。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "0a48cdd6fcee7eb552555d09d374465c",
+      "name": "整理衣服",
+      "category": "action",
+      "prompt": "adjusting_clothes",
+      "description": "正在调整身上的衣物位置。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b35fce954753514d2347d72c37c65eb8",
+      "name": "睡觉",
+      "category": "action",
+      "prompt": "sleeping",
+      "description": "角色处于睡眠状态。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "74812126b20eab88618ced803e0de74c",
+      "name": "做梦",
+      "category": "action",
+      "prompt": "dreaming",
+      "description": "画面表现角色正在梦境中或做梦。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f6630d22097ced9f3d172200a745dc9a",
+      "name": "打哈欠",
+      "category": "action",
+      "prompt": "yawning",
+      "description": "张嘴打哈欠，常表示困倦。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "71ead997058b341efa05f28e343ba48d",
+      "name": "休息",
+      "category": "action",
+      "prompt": "resting",
+      "description": "角色正在放松休息。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "999643783df09b8bc9e3b34d1f424f45",
+      "name": "晒太阳",
+      "category": "action",
+      "prompt": "sunbathing",
+      "description": "躺着或坐着享受阳光。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a1c01e8bdbf73a944b53d63fa431df1d",
+      "name": "说梦话",
+      "category": "action",
+      "prompt": "sleep_talking",
+      "description": "睡眠中开口说话。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b03c2cc7186ac168ba7916dafc742e0c",
+      "name": "等待",
+      "category": "action",
+      "prompt": "waiting",
+      "description": "角色正在等待某人或某件事。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "65bb728fac8e508907a387662ff8252d",
+      "name": "坐立不安",
+      "category": "action",
+      "prompt": "fidgeting",
+      "description": "因紧张或无聊做反复的小动作。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3e61af1abbb41f9dfdfedf2878da4480",
+      "name": "阅读",
+      "category": "action",
+      "prompt": "reading",
+      "description": "正在看书、纸张或文字内容。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f5e30124ca3a56e8ab7e6b3b0f2e9b1a",
+      "name": "书写",
+      "category": "action",
+      "prompt": "writing",
+      "description": "正在用笔等进行书写。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "da1f4cb445d8abe1c5406261f9b92707",
+      "name": "学习",
+      "category": "action",
+      "prompt": "studying",
+      "description": "正在学习、复习或做功课。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9da6908fb247774b2d4b07c17fb95dfe",
+      "name": "教学",
+      "category": "action",
+      "prompt": "teaching",
+      "description": "正在向别人讲解或教授内容。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d6696a1330ffeaee7ad2ce88e03ddc13",
+      "name": "工作",
+      "category": "action",
+      "prompt": "working",
+      "description": "角色正在进行工作。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4a32c37ed0f1824d11ff62ca5e7ed4cb",
+      "name": "编程",
+      "category": "action",
+      "prompt": "programming",
+      "description": "正在写代码或进行程序开发。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f27a46e994f5c460498200b8e7038f77",
+      "name": "打字",
+      "category": "action",
+      "prompt": "typing",
+      "description": "正在键盘等设备上输入文字。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e2ca145d680b49dad4ce6cc62167aaf4",
+      "name": "发消息",
+      "category": "action",
+      "prompt": "text_messaging",
+      "description": "正在用手机等设备发送文字消息。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b6ac05a5517d80b36729f5f1388855af",
+      "name": "说话",
+      "category": "action",
+      "prompt": "talking",
+      "description": "角色正在交谈或讲话。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3bbd5f6310c94521e8329fdd757ac32a",
+      "name": "耳语",
+      "category": "action",
+      "prompt": "whispering",
+      "description": "压低声音小声说话。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5ce951ed02eac70dbca52079ef2f7302",
+      "name": "专注",
+      "category": "action",
+      "prompt": "concentrating",
+      "description": "角色正在集中注意力做某件事。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "94af51dc6b86cc015445de3039cf9034",
+      "name": "寻找",
+      "category": "action",
+      "prompt": "searching",
+      "description": "正在寻找物品、人物或信息。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d0d974570c9eada98533ead7dfd5fd17",
+      "name": "录制",
+      "category": "action",
+      "prompt": "recording",
+      "description": "正在录音、录像或记录内容。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "354dcf9d4891e5ff334c3615a1eb53aa",
+      "name": "画画",
+      "category": "action",
+      "prompt": "drawing",
+      "description": "正在绘制图画。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2a54e9d3b6266b8f9a0c43b7d0218356",
+      "name": "素描 / 草绘",
+      "category": "action",
+      "prompt": "sketching",
+      "description": "正在快速画草图或素描。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7dac26ade13497a2621a345e9649c09a",
+      "name": "绘画",
+      "category": "action",
+      "prompt": "painting",
+      "description": "正在使用颜料作画。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "be70f0be3114376a091521657c29c88f",
+      "name": "测量",
+      "category": "action",
+      "prompt": "measuring",
+      "description": "正在测量尺寸或长度。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "970cfc11aa80b6147d11f4f92e71a666",
+      "name": "计算",
+      "category": "action",
+      "prompt": "calculating",
+      "description": "正在进行数学或数值计算。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c33f624f24ad49ca0e9f734b093120f6",
+      "name": "同时做多件事",
+      "category": "action",
+      "prompt": "multitasking",
+      "description": "角色同时进行多个任务。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "40cf99ce79e47d82fb259dead03480a2",
+      "name": "打扫",
+      "category": "action",
+      "prompt": "cleaning",
+      "description": "正在清洁环境或物品。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2dfd16dd9783d19dd26390e8c66dce04",
+      "name": "扫地",
+      "category": "action",
+      "prompt": "sweeping",
+      "description": "使用扫帚等清扫地面。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1d73bb5640b0f20c7dee56325c02b438",
+      "name": "园艺",
+      "category": "action",
+      "prompt": "gardening",
+      "description": "正在照料花草或进行园艺活动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "dc30c11b95d7fba401b35883012f4837",
+      "name": "浇水",
+      "category": "action",
+      "prompt": "watering",
+      "description": "正在给植物浇水。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6edc6842174ffb36e7785f99a4843821",
+      "name": "购物",
+      "category": "action",
+      "prompt": "shopping",
+      "description": "正在商店或市场选购商品。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "083e842915ccf6db60d5c072e87ad210",
+      "name": "修理",
+      "category": "action",
+      "prompt": "repairing",
+      "description": "正在修复损坏的物品。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "39c63da2baf499e938147abcc76a4499",
+      "name": "擦亮",
+      "category": "action",
+      "prompt": "polishing",
+      "description": "正在擦拭并抛光物品表面。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b8e6fd8a93c1ba9272aa2052cc51edf7",
+      "name": "拧干",
+      "category": "action",
+      "prompt": "wringing",
+      "description": "用手扭拧布料等挤出水分。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4599e12a4844b0371353cdbdf026eeb8",
+      "name": "堆叠",
+      "category": "action",
+      "prompt": "stacking",
+      "description": "把多个物品一个个叠起来。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "25b41bf34e1ae15d41f5ecd6b3bcb385",
+      "name": "打开",
+      "category": "action",
+      "prompt": "opening",
+      "description": "正在打开容器、门或其他物体。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "64b9090e43f885fc6f0ccfc7679e66e9",
+      "name": "挖掘",
+      "category": "action",
+      "prompt": "digging",
+      "description": "正在挖土或挖洞。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6314fdec48109628df557aced125a218",
+      "name": "缝纫",
+      "category": "action",
+      "prompt": "sewing",
+      "description": "使用针线或缝纫机缝制布料。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b587e208bca02d0970a0cd395a497624",
+      "name": "编织",
+      "category": "action",
+      "prompt": "knitting",
+      "description": "用毛线和针进行编织。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "24f2fbdcd8e94f555892c5f401e06c3f",
+      "name": "雕刻",
+      "category": "action",
+      "prompt": "carving",
+      "description": "正在切削材料制作形状或图案。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2c171e6f949e74d4956fdb45792b3f3b",
+      "name": "制作 / 建造",
+      "category": "action",
+      "prompt": "building",
+      "description": "正在组装或建造某种东西。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f64e6e2df93c3720a7e96542895cce97",
+      "name": "制作模型",
+      "category": "action",
+      "prompt": "model_building",
+      "description": "正在拼装或制作模型。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a5bf6cf23afcb3120817fa9317da032b",
+      "name": "玩耍",
+      "category": "action",
+      "prompt": "playing",
+      "description": "角色正在玩或参与娱乐活动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1b5cea61e550abe05a1e270ba2b135c2",
+      "name": "玩游戏",
+      "category": "action",
+      "prompt": "playing_games",
+      "description": "正在进行桌游、牌类等游戏。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "bde5060c16d6c36a6daa6fb09df35966",
+      "name": "玩电子游戏",
+      "category": "action",
+      "prompt": "playing_video_games",
+      "description": "正在使用游戏机或电脑玩电子游戏。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "573a95c8401850f83a49b485e5ccbb3f",
+      "name": "演奏乐器",
+      "category": "action",
+      "prompt": "playing_instrument",
+      "description": "正在演奏某种乐器。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1d57323da9c57e538ca6f516baff2b2a",
+      "name": "进行体育运动",
+      "category": "action",
+      "prompt": "playing_sports",
+      "description": "正在参加体育活动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b25fbd13252f7e06ad16ae6b8854c1d7",
+      "name": "观看",
+      "category": "action",
+      "prompt": "watching",
+      "description": "正在观看某个对象或事件。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ed97ad829966b3d3df529e6eb189e642",
+      "name": "看电视",
+      "category": "action",
+      "prompt": "watching_television",
+      "description": "正在观看电视节目。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "0d5b0cd9c84a9baff516bcfc3a4408b1",
+      "name": "唱歌",
+      "category": "action",
+      "prompt": "singing",
+      "description": "正在开口歌唱。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "659a976a6ce2c23a7128b8800889c399",
+      "name": "吹口哨",
+      "category": "action",
+      "prompt": "whistling",
+      "description": "用嘴吹出哨声。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4f7bccea61c0cdfb0066895dc612f015",
+      "name": "咯咯笑",
+      "category": "action",
+      "prompt": "giggling",
+      "description": "轻声、连续地笑。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3334da8a187b6d7beb7e611777cfa34d",
+      "name": "欢呼",
+      "category": "action",
+      "prompt": "cheering",
+      "description": "正在为某人或某事加油欢呼。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e6301b72539ae0d5cc16ff2ec2125c8b",
+      "name": "鼓掌",
+      "category": "action",
+      "prompt": "clapping",
+      "description": "双手反复拍击表示赞赏或庆祝。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8882f2deee42454aa96e446f5a502562",
+      "name": "杂耍抛接",
+      "category": "action",
+      "prompt": "juggling",
+      "description": "连续抛接多个物体。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d7d514929e85306e793c936604813384",
+      "name": "钓鱼",
+      "category": "action",
+      "prompt": "fishing",
+      "description": "使用鱼竿等进行钓鱼。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d001773fb057bb523fa80b38f0af34a6",
+      "name": "露营",
+      "category": "action",
+      "prompt": "camping",
+      "description": "正在进行露营活动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a394d0d8e1d546ccc66b00357f3b744d",
+      "name": "打保龄球",
+      "category": "action",
+      "prompt": "bowling",
+      "description": "正在进行保龄球运动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "696b821e9838bb9c72bf09f2a8d59bb8",
+      "name": "约会",
+      "category": "action",
+      "prompt": "dating",
+      "description": "角色处于约会场景或活动中。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "0eac55e03841fd76935d52b2df8c084b",
+      "name": "祈祷",
+      "category": "action",
+      "prompt": "praying",
+      "description": "双手合拢等进行祈祷。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "16601bf8d67101785455d767d2a286c7",
+      "name": "吸烟",
+      "category": "action",
+      "prompt": "smoking",
+      "description": "正在吸香烟、烟斗等。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    }
+  ],
+  "defaults": {
+    "nai4": "",
+    "nai5": ""
+  }
+}

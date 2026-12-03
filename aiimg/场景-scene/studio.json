@@ -1,0 +1,1232 @@
+{
+  "version": 1,
+  "presets": [],
+  "fragments": [
+    {
+      "id": "22ac174635164c4a3616c16a3820ef01",
+      "name": "浮空岛",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "floating_island",
+      "description": "以浮空岛为主要水域或滨水环境。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/22ac174635164c4a3616c16a3820ef01.png"
+    },
+    {
+      "id": "1929e1733bd2a053178cea2e410713dd",
+      "name": "浮空城市",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "floating_city",
+      "description": "场景包含或位于浮空城市。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/1929e1733bd2a053178cea2e410713dd.png"
+    },
+    {
+      "id": "62a151df58446adbf339db8963350a96",
+      "name": "巨型建筑",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "megastructure",
+      "description": "以巨型建筑为主要场所。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/62a151df58446adbf339db8963350a96.png"
+    },
+    {
+      "id": "bd7b6c5b3e837674938537575529af7b",
+      "name": "轨道空间",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "in_orbit",
+      "description": "天空或远景呈现位于轨道中。",
+      "aliases": [
+        "轨道中"
+      ],
+      "use_image": false,
+      "image": "images/bd7b6c5b3e837674938537575529af7b.png"
+    },
+    {
+      "id": "8b166ba8749d1dd4e0f1eb0e88b293c0",
+      "name": "太空",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "space",
+      "description": "天空或远景呈现太空。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/8b166ba8749d1dd4e0f1eb0e88b293c0.png"
+    },
+    {
+      "id": "31d5c56fe9ebd93ff333856fcc7ec479",
+      "name": "空间站",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "space_station",
+      "description": "天空或远景呈现空间站。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/31d5c56fe9ebd93ff333856fcc7ec479.png"
+    },
+    {
+      "id": "1357f93e0685a561b4797e70c12f0051",
+      "name": "航天器内部",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "spacecraft_interior",
+      "description": "视角位于航天器内部。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/1357f93e0685a561b4797e70c12f0051.png"
+    },
+    {
+      "id": "",
+      "name": "卧室地毯",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "温馨整洁的卧室，木地板上铺柔软浅色地毯，床侧有一面干净墙面或门框，床、床头柜和一张简洁矮凳作为背景，不遮挡人物。",
+      "description": "场景",
+      "aliases": [
+        "地毯卧室",
+        "床边地毯",
+        "卧室"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "卧室床铺熟睡",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "夜间安静整洁的卧室床铺，床头有一盏暖灯，窗外是夜色；柔软床单、枕头和薄被形成自然生活背景，床边只保留少量干净空间，不出现其他人物或拍摄设备。",
+      "description": "场景",
+      "aliases": [
+        "床上熟睡",
+        "卧室床铺",
+        "睡在床上",
+        "床铺卧室"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "明亮窗边",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "明亮整洁的室内窗边，柔和自然光进入房间，窗边有简洁坐凳，背景不出现杂乱家具或额外人物。",
+      "description": "场景",
+      "aliases": [
+        "卧室窗边",
+        "窗边",
+        "窗前",
+        "窗户旁"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "简洁摄影棚",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "简洁的室内人像摄影棚，浅灰或柔白无缝背景墙和一张无装饰矮凳，不出现摄影设备或额外人物。",
+      "description": "场景",
+      "aliases": [
+        "摄影棚",
+        "摄影室",
+        "影棚",
+        "棚拍",
+        "纯色背景"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "客厅地毯",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "整洁温暖的客厅一角，浅色地毯和沙发作为简洁背景，不遮挡人物主体。",
+      "description": "场景",
+      "aliases": [
+        "客厅",
+        "沙发旁",
+        "客厅里"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "庭院小径",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "安静整洁的庭院小径，少量绿植作为自然背景，人物仍是画面主体。",
+      "description": "场景",
+      "aliases": [
+        "庭院",
+        "花园",
+        "小径",
+        "庭院小路",
+        "树下"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "竹林石径",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "清晨的竹林石径，疏朗竹影和自然绿意形成纵深，光线清透，背景不出现其他人物。",
+      "description": "场景",
+      "aliases": [
+        "竹林",
+        "竹林小径",
+        "竹林里"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "樱花步道",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "春日樱花步道，少量花瓣随风飘落，远处花树形成柔和纵深，画面清新自然。",
+      "description": "场景",
+      "aliases": [
+        "樱花树下",
+        "樱花小径",
+        "樱花林"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "海边栈道",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "开阔海边木栈道，远处海平线和轻柔浪花作为背景，带自然海风感，不出现游客或船只主体。",
+      "description": "场景",
+      "aliases": [
+        "海边",
+        "海岸",
+        "海滨",
+        "沙滩"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "城市屋顶夕照",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "日落时分的城市屋顶露台，远处楼群被暖色夕光勾勒，栏杆和天际线保持简洁。",
+      "description": "场景",
+      "aliases": [
+        "屋顶夕阳",
+        "天台",
+        "城市屋顶",
+        "屋顶夜景"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "古街巷口",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "安静的古街石板巷口，木窗、灰瓦和浅色墙面构成有层次的环境人像背景，不出现招牌文字或路人。",
+      "description": "场景",
+      "aliases": [
+        "古街",
+        "老街",
+        "石板路",
+        "巷口",
+        "古镇街道"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "雨夜霓虹街",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "雨后的夜间街巷，地面映出克制的青蓝与玫红霓虹反光，背景虚化且无可读文字、车辆或路人。",
+      "description": "场景",
+      "aliases": [
+        "霓虹街道",
+        "雨夜街道",
+        "霓虹雨夜"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "木质阅览室",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "安静的木质阅览室，靠墙的整齐书架、阅读桌和木椅形成温暖纵深，书本不出现可辨识文字或其他人物。",
+      "description": "场景",
+      "aliases": [
+        "图书馆",
+        "阅览室",
+        "书架旁",
+        "木质书房"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "古典展廳",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "挑高的古典展厅，石柱、拱门与柔和天光形成庄重空间感，展品简洁且不出现文字或其他参观者。",
+      "description": "场景",
+      "aliases": [
+        "博物馆",
+        "美术馆",
+        "展厅",
+        "古典大厅"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "咖啡馆窗座",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "有大窗和木质桌椅的安静咖啡馆角落，窗外光线柔和，桌面干净，不出现餐饮道具、文字或其他顾客。",
+      "description": "场景",
+      "aliases": [
+        "咖啡馆",
+        "咖啡店",
+        "咖啡厅",
+        "餐厅窗边"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "灯会长廊",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "夜色中的传统灯会长廊，暖色灯笼层层延伸形成纵深，灯面不含文字，背景不出现人群。",
+      "description": "场景",
+      "aliases": [
+        "灯会",
+        "灯笼长廊",
+        "节庆灯笼",
+        "红灯笼街"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "石阶回廊",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "宽阔整洁的石阶回廊，台阶线条形成明显纵深，侧面有柔和自然光，不出现栏杆杂物或其他人物。",
+      "description": "场景",
+      "aliases": [
+        "石阶",
+        "楼梯转角",
+        "台阶"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "玻璃花房",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "通透的玻璃花房，层次分明的绿植、玻璃顶棚和一张简洁长椅引入自然光，植物只作背景，不遮挡人物。",
+      "description": "场景",
+      "aliases": [
+        "温室",
+        "植物温室",
+        "花房"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "雪后庭院",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "雪后安静庭院，薄雪覆在石路和枝头，冷冽天光与少量暖色窗光形成清晰对比，背景无其他人物。",
+      "description": "场景",
+      "aliases": [
+        "雪地",
+        "冬日庭院",
+        "雪景"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "和风墨花室内",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "简洁的和风室内，木格门、榻榻米或素色屏风形成安静背景，点缀一幅水墨花枝装饰，不出现文字或额外人物。",
+      "description": "场景",
+      "aliases": [
+        "和风室内",
+        "和室",
+        "日式房间",
+        "墨花",
+        "墨花屏风"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "旧楼群天台",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "城市高处的旧楼天台，远处密密层叠的老旧楼群清晰形成纵深，近处是朴素水泥栏杆，环境不出现路人或杂乱设备。",
+      "description": "场景",
+      "aliases": [
+        "老旧楼群天台",
+        "密集旧楼天台",
+        "水泥栏杆天台",
+        "城市高处天台"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "服装工作室试衣角",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "安静的服装工作室一角，浅色墙面旁有木质衣架、少量布料、一把木质试衣凳和一盏暖色试衣灯，形成有层次但不拥挤的背景；不出现其他人物、文字、摄影设备或杂乱堆物。",
+      "description": "场景",
+      "aliases": [
+        "服装工作室",
+        "试衣工作室",
+        "COS工作室",
+        "衣装工作室"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "神社内殿木格光",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "安静的传统神社内殿，深色木格门、红漆柱和一两盏纸灯笼形成纵深，地面整洁并保留稳定墙面或门框支撑；不出现游客、文字、神像特写或额外道具。",
+      "description": "场景",
+      "aliases": [
+        "神社内殿",
+        "神社室内",
+        "和风内殿",
+        "木格内殿"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "剧院后台换装间",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "老剧院后台的换装间，暗红幕布、木质门框、一把带靠背的化妆椅和一侧柔和化妆灯形成戏剧氛围；只保留少量衣架或梳妆台边缘，不出现镜面倒影、其他人物或摄影设备。",
+      "description": "场景",
+      "aliases": [
+        "舞台换装间",
+        "后台化妆间",
+        "剧院后台室内"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "室内柔和侧光",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "室内现有照明从上方偏侧形成宽柔主光，墙面与地面仅提供较弱的漫反射；肩背、腰侧与衣料保留柔和明暗层次。",
+      "description": "光线",
+      "aliases": [
+        "房间侧光"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "室内漫射环境光",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "室内现有环境照明柔和散射，上方受光略亮，身体侧面和衣料凹折处自然略暗，保留克制的体积感。",
+      "description": "光线",
+      "aliases": [
+        "室内漫射光",
+        "房间环境光"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "窗侧柔光",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "柔和天光从场景已有窗户所在的一侧照入，靠窗面自然较亮，背窗面保留柔和暗部，室内墙面漫反射仅轻微提亮阴影。",
+      "description": "光线",
+      "aliases": [
+        "窗边侧光",
+        "窗光"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "窗边漫射光",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "场景已有窗户引入宽而柔和的漫射天光，窗侧到室内深处有自然亮度衰减，人物与家具保持同一受光方向。",
+      "description": "光线",
+      "aliases": [
+        "漫射窗光"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "床头夜间暖光",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "夜间床头暖灯是主光，少量窗外冷色月光仅作较弱环境光；近灯处自然较亮，背光衣褶与床铺接触处保留安静暗部。",
+      "description": "光线",
+      "aliases": [
+        "床头暖灯"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "摄影棚柔和侧光",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "摄影棚采用一侧大面积柔光作为主光，对侧只有较弱环境反射；服装与身体保留柔和立体阴影，背景亮度克制，器材留在画外。",
+      "description": "光线",
+      "aliases": [
+        "棚拍侧光"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "户外漫射天光",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "自然天光形成宽柔主光，已有树木或建筑只提供场景本身的遮阴，受光面与暗面过渡自然，地面反射较弱。",
+      "description": "光线",
+      "aliases": [
+        "阴天天光",
+        "阴天漫射光"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "日光斜照",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "日光从场景上方一侧斜照，人物、衣料和已有建筑投影方向一致，天光保留暗部细节，亮处不过度冲白。",
+      "description": "光线",
+      "aliases": [
+        "斜照日光",
+        "斜阳侧光"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "海边自然天光",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "开阔海边的天光是主光，海面和栈道提供较弱环境反射；人物受光方向与场景一致，明亮海天不把服装边缘冲白。",
+      "description": "光线",
+      "aliases": [
+        "海边日光"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "夕阳侧逆光",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "低处夕阳从场景侧后方形成暖色主光与克制轮廓，天空和露台反射仅作较弱填充；背光侧自然偏暗，肤色与布料保留层次。",
+      "description": "光线",
+      "aliases": [
+        "落日侧逆光",
+        "夕阳逆光"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "夜间霓虹环境光",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "夜间已有青蓝与少量玫红环境光形成有主次的照明，湿地仅产生方向一致的弱反射；保留自然低照度暗部，不追加白天光或独立正面闪光。",
+      "description": "光线",
+      "aliases": [
+        "霓虹环境光"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "顶部漫射天光",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "场景已有高处采光引入柔和天光，上方受光较亮，衣褶与下方承托处自然稍暗，地面和墙面提供克制的反射。",
+      "description": "光线",
+      "aliases": [
+        "顶棚天光"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "纸灯笼暖光",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "当前场景已有纸灯笼形成柔和暖色照明，近灯一侧较亮，远离灯笼处自然衰减，环境反射较弱，不把人物整体染成纯红。",
+      "description": "光线",
+      "aliases": [
+        "灯笼暖光"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "雪地漫射天光",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "冷冽天光为主光，雪面提供柔和向上反射，已有暖色窗光仅作局部环境点缀；人物衣料保留暗部层次，雪面亮度不吞没主体。",
+      "description": "光线",
+      "aliases": [
+        "雪地天光"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "试衣灯侧光",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "已有暖色试衣灯从侧面形成主光，浅色墙面仅作柔和反射，服装剪裁与褶皱有自然明暗，背景不另加棚拍轮廓灯。",
+      "description": "光线",
+      "aliases": [
+        "试衣暖灯"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "后台化妆灯侧光",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "已有化妆灯从一侧提供柔和主光，暗红幕布和木质背景保留较暗层次；主体受光有主次，不追加舞台追光或对称面光。",
+      "description": "光线",
+      "aliases": [
+        "化妆灯侧光"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "床沿",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "夜深的卧室床沿，窗帘合拢，床单有自然坐压褶皱；床头柜边缘可见一盏低亮小灯、充电线和半杯水，床边地面仍留出当前姿势所需空间。环境像独处时随手拍下的日常片刻，物件只在边缘出现。",
+      "description": "场景",
+      "aliases": [
+        "床边",
+        "床边坐",
+        "床沿坐"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "床面",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "寝具保留柔软织纹、枕头压痕和略松乱的被角，床头有合起的书与随手放下的手机；暖灯光线从近处向房间深处自然变暗，床面保持宽阔整洁并清楚承托人物。",
+      "description": "场景",
+      "aliases": [
+        "床上",
+        "床上坐",
+        "撑床",
+        "床面支撑",
+        "床上支撑"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "卧室软凳",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "卧室床边的软凳靠近床头柜，凳面有轻微坐压痕，边上放着发圈、折好的薄外套和一杯水；暖灯只照亮凳面与人物附近，背景保留安静的居家暗部。",
+      "description": "场景",
+      "aliases": [
+        "床边凳",
+        "卧室凳"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "客厅沙发",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "深夜客厅的沙发布料和坐垫压痕自然，薄毯松松搭在相邻座位；画面边缘的茶几上可见遥控器、充电中的手机和喝了一半的饮料，窗帘合拢，单盏落地灯形成近暖远暗的生活光线。",
+      "description": "场景",
+      "aliases": [
+        "沙发"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "室内坐垫",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "卧室床边的软垫有细密织纹和自然接触阴影，附近可见卷起的薄毯、发圈或收纳篮，物件不进入人物与腿部轮廓；窗帘拉上大半，低位暖灯照出一小片独处休息的空间。",
+      "description": "场景",
+      "aliases": [
+        "坐垫",
+        "软垫"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "电竞椅",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "深夜卧室电脑角，电竞椅面料与地面质感自然；桌边有耳机、游戏手柄、水杯和收拢一半的线缆，显示器处于低亮待机状态，房间只留一盏小台灯。生活用品略随意但不堆满背景。",
+      "description": "场景",
+      "aliases": [
+        "游戏椅"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "书桌椅",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "安静的卧室书桌一角，桌上有摊开的笔记本、耳机、合到一半的笔电和水杯，台灯亮度较低；椅前地面保持整洁且无遮挡，桌面与杂物只从取景边缘露出，不抢人物主体。",
+      "description": "场景",
+      "aliases": [
+        "电脑椅"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "客厅单椅",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "客厅一角的普通单椅保留布料和地面纹理，椅背搭着薄外套，旁边有低矮落地灯和一本翻开的杂志；客厅其余部分安静变暗，物件松散真实，不像布景陈列。",
+      "description": "场景",
+      "aliases": [
+        "单椅",
+        "客厅椅"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "卧室地毯（2）",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "卧室床边地毯的细绒与接触阴影自然，边缘可见运动包、折起的擦汗毛巾和一瓶水；床沿与床头柜只露出局部，窗帘合拢，空间有刚回房间暂时休息的私密生活感。",
+      "description": "场景",
+      "aliases": [
+        "看看腿卧室地毯",
+        "地毯",
+        "撑地",
+        "地面支撑"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "客厅地毯（2）",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "客厅地毯保留低对比织纹和自然接触阴影，附近茶几边缘露出遥控器、喝了一半的玻璃杯和折起的薄毯；沙发只作为背景一角，单盏落地灯把人物所在区域照亮，房间其余部分保持安静。",
+      "description": "场景",
+      "aliases": [
+        "看看腿客厅地毯"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "落地镜前",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "卧室一角的落地镜靠墙放置，镜框和镜前地面清楚可辨，镜中同一人的穿搭与腿部姿势连贯呈现；镜边可见卷到一半的训练垫、运动毛巾、半瓶水或随手放下的运动包，最多出现少量几件。房间保留独处时未刻意整理的生活感，镜面与镜外光线方向一致，杂物不挡人物倒影。",
+      "description": "场景",
+      "aliases": [
+        "落地镜",
+        "穿衣镜",
+        "全身镜",
+        "镜子前"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "室内桌边",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "卧室内的书桌旁放置一把稳固办公椅，桌面有摊开的笔记本、耳机、合到一半的笔电和一只水杯，台灯微亮，屏幕只留低亮待机光；桌面位于取景边缘，脚下地面无遮挡，氛围像工作结束后独自在房间稍作停留。",
+      "description": "场景",
+      "aliases": [
+        "桌边",
+        "桌沿",
+        "书桌旁",
+        "桌子旁"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "室内柜边",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "卧室收纳矮柜旁摆放一张稳固软凳，柜面只留发夹、发圈、护手霜和一盏小灯中的少量物件，软凳前方空间自然；柜门和抽屉保持普通居家状态，不出现凌乱堆叠或额外镜面倒影。",
+      "description": "场景",
+      "aliases": [
+        "柜边",
+        "柜沿",
+        "矮柜旁",
+        "柜台边"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "落地窗前",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "室内人物位于落地窗前，柔和侧光由窗面透入，窗外只保留低对比的模糊轮廓；窗帘拉上大半，窗边软榻或地垫留有自然压痕，旁边可见合起的书和一杯温水，像独自在窗边休息时的生活快照。",
+      "description": "场景",
+      "aliases": [
+        "落地窗"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "卧室软榻",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "卧室一角的低矮宽长软榻，浅色织物保留自然压痕，只点缀一两只靠垫；旁边有合起的书、充电线或搭在另一端的薄毯，窗帘合拢，低亮暖灯让空间像睡前独处的私人角落。",
+      "description": "场景",
+      "aliases": [
+        "软榻",
+        "贵妃榻",
+        "卧室贵妃榻"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "单椅与低脚凳",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "室内有一把稳固的普通单椅，椅前紧邻一只低矮、宽度足够的软脚凳；椅边落地灯、薄毯和小边几上的水杯只作少量背景点缀。椅面、脚凳和地面层次清楚，周围留有自然拍摄空间。",
+      "description": "场景",
+      "aliases": [
+        "单椅脚凳",
+        "椅子脚凳",
+        "椅凳组合"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "沙发与软脚凳",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "深夜客厅的宽沙发前紧邻一只宽软脚凳，脚凳与沙发座面高度接近，软靠垫、座面与脚凳各自轮廓清楚；边缘茶几上有遥控器和半杯饮料，薄毯搭在另一侧沙发上，环境灯柔和而克制。",
+      "description": "场景",
+      "aliases": [
+        "沙发脚凳",
+        "沙发配脚凳"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "玄关自拍",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "公寓玄关的手机前置自拍，门框和鞋柜只作为普通背景；手臂自然伸向镜头，竖屏从头部拍到大腿上部，人物稍偏一侧，画框轻微歪斜。",
+      "description": "自拍",
+      "aliases": [
+        "公寓玄关的手机前置自拍"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "窗边自拍",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "家中窗边的手机前置自拍，保留一点窗光造成的局部偏亮；人物不完全居中，肩部自然靠近画面边缘，脸和当前穿搭仍清晰。",
+      "description": "自拍",
+      "aliases": [
+        "家中窗边的手机前置自拍"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "客厅沙发自拍",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "坐在客厅沙发上的手机前置自拍，靠垫和毯子留在背景；机位略高于坐姿眼平，头顶留白稍多，只有轻微手抖感，不模糊脸和衣服。",
+      "description": "自拍",
+      "aliases": [
+        "坐在客厅沙发上的手机前置自拍"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "书桌自拍",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "书桌旁的手机前置自拍，桌面只占少量画面下缘；室内白光让色温稍冷，构图不完全端正，保持头部到腰部以上的自然近景。",
+      "description": "自拍",
+      "aliases": [
+        "书桌旁的手机前置自拍"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "穿衣镜自拍",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "普通住宅穿衣镜前的全身镜面自拍，手机自然举起但不遮挡穿搭主体；镜中只有一个主角和一部手机，倒影结构一致，人物从头到鞋完整入镜，取景略偏而不倾斜变形。",
+      "description": "自拍",
+      "aliases": [
+        "普通住宅穿衣镜前的全身镜面自拍"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "卧室正面落地镜",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "安静整洁的卧室试衣角，唯一一面窄边全身镜正对人物并位于人物正前方，镜面中心与站位和视线纵向对齐，不放在人物旁侧；床沿与一盏暖色床头灯退到画面侧后方，只保留少量背景。镜中仅呈现这名主体与现实姿态、服装、视线和光线一致的一处正常倒影；倒影是同一人，不是第二人物，不产生重影或重复镜像。非明确要求持机拍摄时不自动出现手机或拍摄设备。",
+      "description": "场景",
+      "aliases": [
+        "镜前卧室",
+        "卧室镜前",
+        "全身镜前",
+        "镜前自拍",
+        "对着镜子自拍",
+        "镜子自拍",
+        "镜中自拍",
+        "对着镜子拍照",
+        "对着镜子拍摄",
+        "对镜拍照"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "灰色地毯半躺角落",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "简洁室内的一角铺有灰色粗织地毯，织物纹理清楚，地面留出足够宽且平整的承托区域；背景只保留少量干净墙面与家具边缘，不出现床品或额外人物。",
+      "description": "场景",
+      "aliases": [
+        "灰色地毯半躺",
+        "灰色地毯角落",
+        "灰色织物地毯",
+        "灰色地毯",
+        "浅灰地毯"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "深灰床面半躺",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "整洁室内的宽阔深灰色床面，床品为柔软不透明织物并带有自然褶皱，提供连续平整的坐靠承托区域；背景保持简洁，不出现其他人物或拍摄设备。",
+      "description": "场景",
+      "aliases": [
+        "深灰床面",
+        "深灰色床品",
+        "灰色床面",
+        "灰色床铺"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "白边照片布景",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "浅灰或柔白无缝背景前设置一张大型竖幅白边照片，四边矩形边缘清晰，照片画面与外部空间有明确的平面层次；照片大小足以容纳人物上身和双手支撑动作，边框周围留少量干净背景。场景中只出现这一张照片，不出现镜面、额外人物或摄影设备。",
+      "description": "场景",
+      "aliases": [
+        "白边照片影棚",
+        "照片边框影棚",
+        "照片破框影棚",
+        "白边照片",
+        "照片框"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "竹帘窗边茶室",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "安静的浅木色茶室窗边，竹帘过滤窗外柔和天光，窗前有简洁茶案与少量陶瓷茶具；茶案、竹帘和窗格作为可辨认的环境线索，留出人物站立空间，不堆叠装饰，不出现文字、额外人物或拍摄设备。",
+      "description": "场景",
+      "aliases": [
+        "竹帘茶室",
+        "窗边茶室",
+        "茶室窗前",
+        "茶室"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "日式缘侧扶手",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "安静的日式住宅缘侧，木质廊檐下有平整的木地板、木格拉门和稳固的腰高木扶手，外侧可见少量庭院绿植。扶手位于人物身侧，留出自然站立和搭手空间；白天柔和天光照入廊下，不出现路人、文字或拍摄设备。",
+      "description": "场景",
+      "aliases": [
+        "日式缘侧",
+        "缘侧廊檐",
+        "缘侧扶手",
+        "缘侧"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "蓝紫水纹泳池边",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "深灰色大块瓷砖围起的室内泳池边，深色石材池沿有宽阔、干燥且稳固的座面，一侧放着折叠白毛巾；前景是带细密波纹的蓝紫池水，池沿与水面形成清楚层次。人物停留在干燥池沿，不自动下水、打湿头发或使衣料透明，服装沿用本次COS。",
+      "description": "场景",
+      "aliases": [
+        "蓝紫泳池",
+        "水纹池边",
+        "泳池边",
+        "泳池"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "冷白洗手台",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "灰白色现代洗手间的洗手台区域，浅灰白色宽台面嵌入白色面盆，台上有简洁金属水龙头；后方为灰色隔断与窄金属边框，台面整洁且有可轻撑的连续台沿。镜面位于取景范围外，画内不出现人物镜像或拍摄设备。",
+      "description": "场景",
+      "aliases": [
+        "灰白洗手间",
+        "洗手台",
+        "洗手间"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "灰石卫浴",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "现代卫浴的灰米色石材墙面与同色地面形成统一背景，近处为带浅色纹理、可供轻撑的宽石材台沿；一侧保留玻璃淋浴隔断的窄金属框，另一侧是深色门板。镜面与反射人物的玻璃区域留在取景范围外，衣物与人物保持干燥，不出现手机或镜像人物。",
+      "description": "场景",
+      "aliases": [
+        "石材卫浴",
+        "灰石浴室",
+        "石材浴室",
+        "卫浴"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "车内后排逆光",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "白天乘用车后排靠窗座位，深灰色椅背、头枕、车门内饰与浅灰顶棚围成紧凑空间；侧窗外是较亮且虚化的街景，座椅、侧窗与车门位置清楚。画面仅保留这一名坐在后排的主体，后视镜与可读贴纸位于画外，不出现其他乘客、手机或镜像人物。",
+      "description": "场景",
+      "aliases": [
+        "车内后排",
+        "后排靠窗",
+        "网约车内",
+        "车内",
+        "后排"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "室内平整地面",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "卧室空旷一角的平整硬质地面直接承托人物，地面纹理连续平直、所有接触点高度一致；墙边只有低矮收纳柜和一盏柔和台灯，背景留白克制。",
+      "description": "场景",
+      "aliases": [
+        "室内地面",
+        "平地跪姿",
+        "硬质地面"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "室外泳池池沿",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "无人室外泳池的安静一角，宽阔稳固的防滑池沿可自然坐靠；池水只在画面侧边或上缘留下一小片蓝色反光，池边放折好的毛巾与水瓶中的少量物件，远处遮阳伞和绿植虚化成背景。只出现当前成年女性，腿部穿搭与姿势占据近中景主体，不拍泳池全景，不让水花遮住人物。",
+      "description": "场景",
+      "aliases": [
+        "泳池池沿",
+        "室外泳池边"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "泳池遮阳躺椅",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "室外度假泳池的遮阳休息区，一张宽而稳固的软垫躺椅完整承托人物；椅边可见搭好的毛巾、合上的杂志和一只水杯，最多少量几件。遮阳伞投下柔和阴影，池水蓝绿色亮点仅留在背景边缘，画面像午后手机近拍，不出现其他人物或杂乱用品。",
+      "description": "场景",
+      "aliases": [
+        "泳池躺椅",
+        "泳池边躺椅",
+        "遮阳躺椅"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "遮阳区沙滩垫",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "人少的海滩遮阳伞内侧铺着一张宽而平整的沙滩垫，垫下沙地已压实，可稳定承托当前姿势；浅金色沙面和远处海线只在背景边缘出现。旁边可见帆布包、防晒霜、折好的薄浴巾或水瓶中的少量物件，阳光经伞面过滤后柔和落在人物身上，背景无人且不被海风吹来的物品遮挡。",
+      "description": "场景",
+      "aliases": [
+        "沙滩垫",
+        "沙滩席",
+        "遮阳沙滩垫"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "海边帆布椅",
+      "category": "scene",
+      "category_ours": "scene",
+      "prompt": "海滩较安静的遮阳休息区，一把稳固帆布沙滩椅旁配低矮宽脚凳；椅背、座面、脚凳和沙地层次清楚。椅边放搭好的毛巾、草编包或墨镜盒中的少量物件，遮阳伞下形成柔和阴影，远处明亮沙滩只作低对比背景；人物腿部穿搭占近中景主要画幅，不出现游客、摄影设备或多余椅子。",
+      "description": "场景",
+      "aliases": [
+        "沙滩椅",
+        "帆布沙滩椅",
+        "海边躺椅"
+      ],
+      "image": "",
+      "use_image": false
+    }
+  ],
+  "defaults": {}
+}

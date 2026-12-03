@@ -1,0 +1,629 @@
+{
+  "presets": [],
+  "fragments": [
+    {
+      "id": "d59b32cdc28dd5a46111f6930945819e",
+      "name": "武器",
+      "category": "item",
+      "prompt": "weapon",
+      "description": "泛指能用来攻击或造成伤害的武器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "81afd6af3a19aabe9bffe563afcc8f75",
+      "name": "枪械",
+      "category": "item",
+      "prompt": "gun",
+      "description": "泛指通过枪管发射弹丸的枪",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "43c7babb7cf9732123dd3fe3eebf19c3",
+      "name": "炸弹",
+      "category": "item",
+      "prompt": "bomb",
+      "description": "会爆炸造成伤害的炸弹",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "755adea5f04a92fd519eb78e2292f76d",
+      "name": "大炮",
+      "category": "item",
+      "prompt": "cannon",
+      "description": "大型炮管式火炮",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e6ec38b47b42244132e5001f676161be",
+      "name": "臂炮",
+      "category": "item",
+      "prompt": "arm_cannon",
+      "description": "装在手臂上的炮",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3a99d9949657a0d629cebd7074a85a4d",
+      "name": "手榴弹",
+      "category": "item",
+      "prompt": "grenade",
+      "description": "手持投掷的爆炸物",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e0483fa719594e6c47cf50f3deff8823",
+      "name": "导弹",
+      "category": "item",
+      "prompt": "missile",
+      "description": "带动力飞行并打击目标的导弹",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "07f0ac73eb0c73b8350b29e147abb2d6",
+      "name": "榴弹发射器",
+      "category": "item",
+      "prompt": "grenade_launcher",
+      "description": "专门发射榴弹的武器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "27db1a1c46ef15ac3045c27f138b5443",
+      "name": "火箭筒",
+      "category": "item",
+      "prompt": "rocket_launcher",
+      "description": "肩扛或手持发射火箭弹的武器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1caea9837ec27e37084f3642150c436d",
+      "name": "火枪",
+      "category": "item",
+      "prompt": "musket",
+      "description": "长管前装式老式步枪",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9fdf7f69c2e7453d90424f1445bc2ad0",
+      "name": "手枪",
+      "category": "item",
+      "prompt": "handgun",
+      "description": "可以单手持握的短枪",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "52aafcfcd5f1a957a053e667e10819ed",
+      "name": "左轮手枪",
+      "category": "item",
+      "prompt": "revolver",
+      "description": "带旋转弹巢的手枪",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2022c435a1c611c5aaa1cd539a325ba1",
+      "name": "机枪",
+      "category": "item",
+      "prompt": "machine_gun",
+      "description": "可以持续自动射击的机枪",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f2b8ba7451c913e735c439772e439863",
+      "name": "加特林机枪",
+      "category": "item",
+      "prompt": "gatling_gun",
+      "description": "多根枪管旋转射击的机枪",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a8e479c53763e411e2ce1698f094257c",
+      "name": "步枪",
+      "category": "item",
+      "prompt": "rifle",
+      "description": "长枪管肩射枪械",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9ac0ae5a6040ab2e7cf132217b5f7694",
+      "name": "反器材步枪",
+      "category": "item",
+      "prompt": "anti-materiel_rifle",
+      "description": "用于打击设备或硬目标的大口径步枪",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e063e20305f9f646c2a4d64cc7133061",
+      "name": "突击步枪",
+      "category": "item",
+      "prompt": "assault_rifle",
+      "description": "可选择射击模式的现代军用步枪",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1173988ec3c5e894b44c9499f06a8bf1",
+      "name": "狙击步枪",
+      "category": "item",
+      "prompt": "sniper_rifle",
+      "description": "配合瞄准镜进行远距离射击的步枪",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7b340b908ef0f33e7136e07865ead422",
+      "name": "霰弹枪",
+      "category": "item",
+      "prompt": "shotgun",
+      "description": "主要发射霰弹的长枪",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "918c1c93ec4d31b5ecdf3ecc51acf467",
+      "name": "冲锋枪",
+      "category": "item",
+      "prompt": "submachine_gun",
+      "description": "使用手枪弹并能自动射击的短枪",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6dff4bfd0efc57e9156d6f56bd0b621a",
+      "name": "能量枪",
+      "category": "item",
+      "prompt": "energy_gun",
+      "description": "发射光束或能量弹的枪",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7883bb96de107e0b49bc42646ba57a3f",
+      "name": "光束步枪",
+      "category": "item",
+      "prompt": "beam_rifle",
+      "description": "发射光束的步枪",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "40438a13dd46ef70706b190583cb7ca9",
+      "name": "射线枪",
+      "category": "item",
+      "prompt": "ray_gun",
+      "description": "科幻风格发射射线的枪",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6b2218ec01bfe15f41abfb13ab0c50d3",
+      "name": "能量剑",
+      "category": "item",
+      "prompt": "energy_sword",
+      "description": "剑刃由光或能量构成的剑",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "77bad8200118b2a747d9bef7de7eaafc",
+      "name": "臂刃",
+      "category": "item",
+      "prompt": "arm_blade",
+      "description": "固定在手臂上的刀刃",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a9af9424598ec7149f250f9860c04685",
+      "name": "枪刃",
+      "category": "item",
+      "prompt": "gunblade",
+      "description": "枪和刀剑结合的武器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f50a6cd6dae93a1e7bf9f43c08c904c5",
+      "name": "剑",
+      "category": "item",
+      "prompt": "sword",
+      "description": "泛指各种刀剑形武器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4aae88861edc0c663c37c9a273e20989",
+      "name": "大剑",
+      "category": "item",
+      "prompt": "greatsword",
+      "description": "体型很大的双手剑",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "dfbce3359107a0d38b59efe9cddef826",
+      "name": "日本刀",
+      "category": "item",
+      "prompt": "katana",
+      "description": "典型弧形单刃日本刀",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5732827959bf370c0dd01902d87faaa5",
+      "name": "细剑",
+      "category": "item",
+      "prompt": "rapier",
+      "description": "细长、以刺击为主的剑",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "198983fa72851928e07e8c471957f642",
+      "name": "军刀",
+      "category": "item",
+      "prompt": "saber_(weapon)",
+      "description": "单刃弯曲的佩刀或军刀",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6c0d7d478b7a2560b8468f165bb54c6f",
+      "name": "竹刀",
+      "category": "item",
+      "prompt": "shinai",
+      "description": "剑道练习用竹制刀",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b7b4598db5af35670ee7edd6db36acc9",
+      "name": "长柄武器",
+      "category": "item",
+      "prompt": "polearm",
+      "description": "泛指长杆头部带刃或尖头的武器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d7c05da28293626d635f0cddb3a07559",
+      "name": "戟斧",
+      "category": "item",
+      "prompt": "halberd",
+      "description": "结合斧刃和枪尖的长柄武器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "22b486dcf14358f8d85515157a565777",
+      "name": "薙刀",
+      "category": "item",
+      "prompt": "naginata",
+      "description": "日本长柄弯刃武器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "647e1c1089b9ae86e3a0465e90a69b52",
+      "name": "镰刀",
+      "category": "item",
+      "prompt": "scythe",
+      "description": "长柄大镰刀形武器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "418e922a2063098b34c3e6d630521c0c",
+      "name": "长矛",
+      "category": "item",
+      "prompt": "spear",
+      "description": "长杆前端带尖头的刺击武器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "555fa00aca0ff61539372327acdf8617",
+      "name": "三叉戟",
+      "category": "item",
+      "prompt": "trident",
+      "description": "前端有三个尖齿的长柄武器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "734a87eb19c4d48cddc01d1e131f278c",
+      "name": "斧",
+      "category": "item",
+      "prompt": "axe",
+      "description": "带宽刃的砍击武器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a02f7bee65d7221f92bbf85ecf35916e",
+      "name": "链球武器",
+      "category": "item",
+      "prompt": "ball_and_chain_(weapon)",
+      "description": "用链子连接重球的武器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fa521530c5df9637229ba555d1bcee03",
+      "name": "长棍",
+      "category": "item",
+      "prompt": "bo_staff",
+      "description": "较长的直棍武器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ce47d97209aa0692bd9e061027d5cdab",
+      "name": "棍棒",
+      "category": "item",
+      "prompt": "club_(weapon)",
+      "description": "粗重的棒状打击武器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2e0092f9712ebcdc38f13b43b6896fbc",
+      "name": "金棒",
+      "category": "item",
+      "prompt": "kanabou",
+      "description": "带凸点或金属钉的日式重棍",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c52fcaecc840ad957f50a8c82892c6c8",
+      "name": "锤",
+      "category": "item",
+      "prompt": "hammer",
+      "description": "锤头式打击武器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1ee521e89521d30cf07df3785a014ff0",
+      "name": "钉头锤",
+      "category": "item",
+      "prompt": "mace",
+      "description": "头部较重的短柄打击武器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8945ce3815004c883df8bfa32d40a22e",
+      "name": "鞭子",
+      "category": "item",
+      "prompt": "whip",
+      "description": "柔软长条状抽打武器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6f3d619d931105aaf6a298827ae0c9b8",
+      "name": "拐棍",
+      "category": "item",
+      "prompt": "tonfa",
+      "description": "侧面带握把的短棍武器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3f5844154d8fc00f996cf04b36c85a92",
+      "name": "刀/匕首",
+      "category": "item",
+      "prompt": "knife",
+      "description": "泛指短小单刃或双刃刀具",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f8ae7bc9ef7f88fc7ec5babda931a393",
+      "name": "匕首",
+      "category": "item",
+      "prompt": "dagger",
+      "description": "短小、适合刺击的双刃短兵器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "14ddf0460ccfd8799c8812bd01b3ddac",
+      "name": "苦无",
+      "category": "item",
+      "prompt": "kunai",
+      "description": "忍者题材常见的尖锐投掷或近战工具",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "47e897f74115a5f8e3f26d87a7c1274d",
+      "name": "手镰",
+      "category": "item",
+      "prompt": "sickle",
+      "description": "短柄弯刃镰刀",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "aa612baae6ac9c47bbfc4dce57fbe5f0",
+      "name": "爪刃",
+      "category": "item",
+      "prompt": "claw_(weapon)",
+      "description": "像兽爪一样套在手上的刃器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6f277dc7f25b6f5fa5eb55ec4cac85b0",
+      "name": "弓",
+      "category": "item",
+      "prompt": "bow_(weapon)",
+      "description": "拉弦发射箭矢的武器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5a95ce386fbc5ed20b792ab5c9b41be4",
+      "name": "环刃",
+      "category": "item",
+      "prompt": "chakram",
+      "description": "圆环形投掷刃器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1ae3c47fb59fbaf79d2f5c24e7180e0d",
+      "name": "弩",
+      "category": "item",
+      "prompt": "crossbow",
+      "description": "用机械结构拉弦发射弩箭的武器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "bf32cb14e3006055a79f323fa29c95a2",
+      "name": "手里剑",
+      "category": "item",
+      "prompt": "shuriken",
+      "description": "忍者题材常见的星形投掷刃",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8051639c3323231ee953d78d6bf457b3",
+      "name": "棒球棒",
+      "category": "item",
+      "prompt": "baseball_bat",
+      "description": "棒球棒作为打击武器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "15978aedf293381369d88b85d29b5466",
+      "name": "指虎",
+      "category": "item",
+      "prompt": "brass_knuckles",
+      "description": "套在拳头上的金属打击武器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3d64ebbbc691eec15c08db623e28a664",
+      "name": "链锯",
+      "category": "item",
+      "prompt": "chainsaw",
+      "description": "带高速链条锯齿的工具或武器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b839ba5db81389ce0cbb08dd112b4951",
+      "name": "撬棍",
+      "category": "item",
+      "prompt": "crowbar",
+      "description": "金属撬棍作为近战武器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1954d9e6931d1d3806a324c6f011a7d0",
+      "name": "钻头/电钻",
+      "category": "item",
+      "prompt": "drill",
+      "description": "钻头或钻机作为攻击武器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8150dd91aa287a4d157dc57d96a05876",
+      "name": "火焰喷射器",
+      "category": "item",
+      "prompt": "flamethrower",
+      "description": "持续喷出火焰的武器",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    }
+  ],
+  "defaults": {
+    "nai4": "",
+    "nai5": ""
+  }
+}

@@ -1,0 +1,7049 @@
+{
+  "presets": [],
+  "fragments": [
+    {
+      "id": "7f8aed4102672ebeb29167221064570f",
+      "name": "水蓝色背景",
+      "category": "scene",
+      "prompt": "aqua_background",
+      "description": "以水蓝色为主背景。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "664c1897ddbc97edf5d2139cdbca8545",
+      "name": "黑色背景",
+      "category": "scene",
+      "prompt": "black_background",
+      "description": "以黑色为主背景。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3667b4f1c3c9d4337217b7ebe06ed0ff",
+      "name": "蓝色背景",
+      "category": "scene",
+      "prompt": "blue_background",
+      "description": "以蓝色为主背景。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "96523a89f23a1e6f6454305102653c1f",
+      "name": "棕色背景",
+      "category": "scene",
+      "prompt": "brown_background",
+      "description": "以棕色为主背景。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fb144b005d21cf3a0f93348e0c5bb690",
+      "name": "绿色背景",
+      "category": "scene",
+      "prompt": "green_background",
+      "description": "以绿色为主背景。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ac3cc911a67cd9c82d89fc9c88a9ab48",
+      "name": "灰色背景",
+      "category": "scene",
+      "prompt": "grey_background",
+      "description": "以灰色为主背景。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "876dc4ca78fe2f54bf0e5cd6daf080b9",
+      "name": "橙色背景",
+      "category": "scene",
+      "prompt": "orange_background",
+      "description": "以橙色为主背景。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f2bd7d5b0ad9eb8cbd69043901f8f5df",
+      "name": "粉色背景",
+      "category": "scene",
+      "prompt": "pink_background",
+      "description": "以粉色为主背景。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8e7a13ce3ed6f62c0a19ed329d216590",
+      "name": "紫色背景",
+      "category": "scene",
+      "prompt": "purple_background",
+      "description": "以紫色为主背景。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "117c658265ef9e5509da9b20f3b35a24",
+      "name": "红色背景",
+      "category": "scene",
+      "prompt": "red_background",
+      "description": "以红色为主背景。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c3094d13be79771b585f6a4f659ed94c",
+      "name": "简单背景",
+      "category": "scene",
+      "prompt": "simple_background",
+      "description": "以简洁背景为主。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "309d107c2821e80233e44959ee2213db",
+      "name": "透明背景",
+      "category": "scene",
+      "prompt": "transparent_background",
+      "description": "背景为透明效果。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ecb9f7956d64b3b86da3ec34264fe218",
+      "name": "白色背景",
+      "category": "scene",
+      "prompt": "white_background",
+      "description": "以白色为主背景。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "379b385fb5f8e13284237f169ec7e455",
+      "name": "黄色背景",
+      "category": "scene",
+      "prompt": "yellow_background",
+      "description": "以黄色为主背景。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "913dc57a215c6003d051ae1f5afa8d11",
+      "name": "菱格纹背景",
+      "category": "scene",
+      "prompt": "argyle_background",
+      "description": "以菱格纹作为背景配色或纹样。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2fedb92bb80f41c6fabfc526e0de5d6e",
+      "name": "棋盘格背景",
+      "category": "scene",
+      "prompt": "checkered_background",
+      "description": "以棋盘格作为背景配色或纹样。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "aa27122b6d7574e862d0b0fc4b508993",
+      "name": "多彩背景",
+      "category": "scene",
+      "prompt": "colorful_background",
+      "description": "以多彩作为背景配色或纹样。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "26dc0248a816bb2ed75bff0e96e62a4e",
+      "name": "斜条纹背景",
+      "category": "scene",
+      "prompt": "diagonal-striped_background",
+      "description": "以斜条纹作为背景配色或纹样。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "0d32a6e0cedb986b399a3099d7e8ebcd",
+      "name": "点状背景",
+      "category": "scene",
+      "prompt": "dotted_background",
+      "description": "以点状作为背景配色或纹样。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c339c7c73bba4709bd5ffb1f967ac4a9",
+      "name": "方格布纹背景",
+      "category": "scene",
+      "prompt": "gingham_background",
+      "description": "以方格布纹作为背景配色或纹样。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d06a2b3003a2701ff62bbda9cab2fa20",
+      "name": "渐变背景",
+      "category": "scene",
+      "prompt": "gradient_background",
+      "description": "以渐变作为背景配色或纹样。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "39d7f615d3d856f5d487640548637da9",
+      "name": "灰度主体配彩色背景",
+      "category": "scene",
+      "prompt": "greyscale_with_colored_background",
+      "description": "以灰度主体配彩色作为背景配色或纹样。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d1494dca1eef38b536fbdf54432e3e40",
+      "name": "网格背景",
+      "category": "scene",
+      "prompt": "grid_background",
+      "description": "以网格作为背景配色或纹样。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "afbd4496f80b7a2637f1a339b99e6ea8",
+      "name": "半色调网点背景",
+      "category": "scene",
+      "prompt": "halftone_background",
+      "description": "以半色调网点作为背景配色或纹样。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2dae711d8d86ca18c017e2e0ca7a8837",
+      "name": "蜂窝纹背景",
+      "category": "scene",
+      "prompt": "honeycomb_background",
+      "description": "以蜂窝纹作为背景配色或纹样。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "251b68bd037222965e8052e9ca10ef96",
+      "name": "蕾丝纹背景",
+      "category": "scene",
+      "prompt": "lace_background",
+      "description": "以蕾丝纹作为背景配色或纹样。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8347233d244b8ac70d7e1e073391a036",
+      "name": "单色调背景",
+      "category": "scene",
+      "prompt": "monochrome_background",
+      "description": "以单色调作为背景配色或纹样。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b128117704daba833226ed9f65d08bfb",
+      "name": "马赛克背景",
+      "category": "scene",
+      "prompt": "mosaic_background",
+      "description": "以马赛克作为背景配色或纹样。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "db8a81f189617ba4b470def468711330",
+      "name": "图案化背景",
+      "category": "scene",
+      "prompt": "patterned_background",
+      "description": "以图案化作为背景配色或纹样。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "45ff1954ed0500605f412310b519c850",
+      "name": "格纹背景",
+      "category": "scene",
+      "prompt": "plaid_background",
+      "description": "以格纹作为背景配色或纹样。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "07ea956415ea0447fe9bf40ab0c3fd21",
+      "name": "波点背景",
+      "category": "scene",
+      "prompt": "polka_dot_background",
+      "description": "以波点作为背景配色或纹样。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "beb375acd44dc00f01cf9b1c4ea5f3b8",
+      "name": "彩虹色背景",
+      "category": "scene",
+      "prompt": "rainbow_background",
+      "description": "以彩虹色作为背景配色或纹样。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3ea782a5621940df1ac7f4008764a7b5",
+      "name": "螺旋纹背景",
+      "category": "scene",
+      "prompt": "spiral_background",
+      "description": "以螺旋纹作为背景配色或纹样。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e48302f4a81070576577f248dbf66330",
+      "name": "泼溅纹背景",
+      "category": "scene",
+      "prompt": "splatter_background",
+      "description": "以泼溅纹作为背景配色或纹样。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9a6a53b4bbc0725939921626a1552f6c",
+      "name": "条纹背景",
+      "category": "scene",
+      "prompt": "striped_background",
+      "description": "以条纹作为背景配色或纹样。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f62fc81376f3a06e8d3720754d253169",
+      "name": "放射状背景",
+      "category": "scene",
+      "prompt": "sunburst_background",
+      "description": "以放射状作为背景配色或纹样。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c553c27ed31ae419331bf5eb5b742865",
+      "name": "三色背景",
+      "category": "scene",
+      "prompt": "three-toned_background",
+      "description": "以三色作为背景配色或纹样。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9c8e6adecfbc8b7697b08edda44671e0",
+      "name": "双色背景",
+      "category": "scene",
+      "prompt": "two-tone_background",
+      "description": "以双色作为背景配色或纹样。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "be19253c1116d2e088ff5b53c374a3b2",
+      "name": "竖条纹背景",
+      "category": "scene",
+      "prompt": "vertical-striped_background",
+      "description": "以竖条纹作为背景配色或纹样。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1378bd135f4ead0b64f901db4b7e4706",
+      "name": "3D背景",
+      "category": "scene",
+      "prompt": "3d_background",
+      "description": "背景呈现方式：3D背景。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "81b0b6a063834977170bf07931250b33",
+      "name": "抽象背景",
+      "category": "scene",
+      "prompt": "abstract_background",
+      "description": "背景呈现方式：抽象背景。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fffd9aace8f69aa8d200879ca2c98391",
+      "name": "AI生成背景",
+      "category": "scene",
+      "prompt": "ai-generated_background",
+      "description": "背景呈现方式：AI生成背景。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "67d1e3edfa1337f01283c8a3432e9786",
+      "name": "逆光",
+      "category": "scene",
+      "prompt": "backlighting",
+      "description": "背景呈现方式：逆光。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7286ee904b3295a16b383c77dd800439",
+      "name": "背景融合",
+      "category": "scene",
+      "prompt": "blending",
+      "description": "背景呈现方式：背景融合。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5c16182cbadbadd57e9839053f70bd30",
+      "name": "模糊背景",
+      "category": "scene",
+      "prompt": "blurry_background",
+      "description": "背景呈现方式：模糊背景。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "43d2e59a84df0d65ef10bb7a669d2349",
+      "name": "边框",
+      "category": "scene",
+      "prompt": "border",
+      "description": "背景呈现方式：边框。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1e67a011b86852fa67e272d1d753c213",
+      "name": "明亮背景",
+      "category": "scene",
+      "prompt": "bright_background",
+      "description": "背景呈现方式：明亮背景。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "98829452f4655877d3546622e826058c",
+      "name": "Q版插图嵌入",
+      "category": "scene",
+      "prompt": "chibi_inset",
+      "description": "背景呈现方式：Q版插图嵌入。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a8b4e6a13a740e50a5ed86bbee399164",
+      "name": "暗色背景",
+      "category": "scene",
+      "prompt": "dark_background",
+      "description": "背景呈现方式：暗色背景。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "550c71468a5ec5cd89beacb9599cb209",
+      "name": "游戏截图背景",
+      "category": "scene",
+      "prompt": "game_screenshot_background",
+      "description": "背景呈现方式：游戏截图背景。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "049b8dca1596e2a36d427dca1cd72d5e",
+      "name": "地平线",
+      "category": "scene",
+      "prompt": "horizon",
+      "description": "背景呈现方式：地平线。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "304d1dd4634d00e87c525ce27eaa1f60",
+      "name": "分格背景",
+      "category": "scene",
+      "prompt": "paneled_background",
+      "description": "背景呈现方式：分格背景。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b4c512ace7a1aff05de1264182112e9c",
+      "name": "纸张背景",
+      "category": "scene",
+      "prompt": "paper_background",
+      "description": "背景呈现方式：纸张背景。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "53082fe841c88d9ec952fdcf8beed09e",
+      "name": "照片背景",
+      "category": "scene",
+      "prompt": "photo_background",
+      "description": "背景呈现方式：照片背景。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e420600cf4c03f6f9c963d9ee973e376",
+      "name": "投影式嵌入画面",
+      "category": "scene",
+      "prompt": "projected_inset",
+      "description": "背景呈现方式：投影式嵌入画面。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "067a75d2ba35dd6eac5083a017ab1ab0",
+      "name": "截图背景",
+      "category": "scene",
+      "prompt": "screenshot_background",
+      "description": "背景呈现方式：截图背景。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3c7c20412033c622cfef5eb3d3e294d0",
+      "name": "素描背景",
+      "category": "scene",
+      "prompt": "sketch_background",
+      "description": "背景呈现方式：素描背景。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3a9954d6fef36932fa9795edacdc0198",
+      "name": "重复标志墙背景",
+      "category": "scene",
+      "prompt": "step_and_repeat",
+      "description": "背景呈现方式：重复标志墙背景。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "bbf0353f435dc392121731f58636849f",
+      "name": "水彩背景",
+      "category": "scene",
+      "prompt": "watercolor_background",
+      "description": "背景呈现方式：水彩背景。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f0cdf232eb4123fe890020a2def02dec",
+      "name": "局部放大层",
+      "category": "scene",
+      "prompt": "zoom_layer",
+      "description": "背景呈现方式：局部放大层。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b82ae9daebac08c8bf33fb4bfb5409d4",
+      "name": "动物主题背景",
+      "category": "scene",
+      "prompt": "animal_background",
+      "description": "背景大量或重复出现动物主题元素。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c617447745b91abc04a2cfd0e7615f14",
+      "name": "气泡背景",
+      "category": "scene",
+      "prompt": "bubble_background",
+      "description": "背景大量或重复出现气泡元素。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ffd645598e4a7ca1cdd37066db92ec2b",
+      "name": "蝴蝶背景",
+      "category": "scene",
+      "prompt": "butterfly_background",
+      "description": "背景大量或重复出现蝴蝶元素。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5f49444e988b968f41b3b37b7e7ee81e",
+      "name": "云朵背景",
+      "category": "scene",
+      "prompt": "cloud_background",
+      "description": "背景大量或重复出现云朵元素。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5a251412cce5827502bc9de4b304a765",
+      "name": "火焰背景",
+      "category": "scene",
+      "prompt": "fiery_background",
+      "description": "背景大量或重复出现火焰元素。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7e0bb9daf56155dd01c80478b616b4dc",
+      "name": "旗帜背景",
+      "category": "scene",
+      "prompt": "flag_background",
+      "description": "背景大量或重复出现旗帜元素。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2131b6065c37909b7116711e81283f41",
+      "name": "花卉背景",
+      "category": "scene",
+      "prompt": "floral_background",
+      "description": "背景大量或重复出现花卉元素。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f17fe62d7f6c5dd06b0499c30c9dfbf5",
+      "name": "食物主题背景",
+      "category": "scene",
+      "prompt": "food-themed_background",
+      "description": "背景大量或重复出现食物主题元素。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e00583b4f7c4ecc68c72a8024fca6119",
+      "name": "水果背景",
+      "category": "scene",
+      "prompt": "fruit_background",
+      "description": "背景大量或重复出现水果元素。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "159436b79a8a91482e920b840e6af0d1",
+      "name": "爱心背景",
+      "category": "scene",
+      "prompt": "heart_background",
+      "description": "背景大量或重复出现爱心元素。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "233c6870ceeba5ff0c47911e1b9b4751",
+      "name": "叶片背景",
+      "category": "scene",
+      "prompt": "leaf_background",
+      "description": "背景大量或重复出现叶片元素。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2b62666b953c797fb57861022407af44",
+      "name": "闪电背景",
+      "category": "scene",
+      "prompt": "lightning_background",
+      "description": "背景大量或重复出现闪电元素。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a5410492b8c3d8abcc7f20d7f734c90f",
+      "name": "爪印背景",
+      "category": "scene",
+      "prompt": "paw_print_background",
+      "description": "背景大量或重复出现爪印元素。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6d65a2b6f422a9c1adc7930307e3e78d",
+      "name": "兔子主题背景",
+      "category": "scene",
+      "prompt": "rabbit_background",
+      "description": "背景大量或重复出现兔子主题元素。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "be7c9fc1e0b5f860980e697781481ecd",
+      "name": "玫瑰背景",
+      "category": "scene",
+      "prompt": "rose_background",
+      "description": "背景大量或重复出现玫瑰元素。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ef396df91d88fd52815e81f228b321c3",
+      "name": "雪花背景",
+      "category": "scene",
+      "prompt": "snowflake_background",
+      "description": "背景大量或重复出现雪花元素。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b5a8b436f344566f537e19c2444f11fa",
+      "name": "Sofmap发布会式背景",
+      "category": "scene",
+      "prompt": "sofmap_background",
+      "description": "背景大量或重复出现Sofmap发布会式元素。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "41db1c48505ec134678ac2f7781246dd",
+      "name": "闪光背景",
+      "category": "scene",
+      "prompt": "sparkle_background",
+      "description": "背景大量或重复出现闪光元素。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a999227cdcd570d258d12e38142fe0fc",
+      "name": "星形符号背景",
+      "category": "scene",
+      "prompt": "star_symbol_background",
+      "description": "背景大量或重复出现星形符号元素。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5a7bf342190086275c7ffaff11165758",
+      "name": "星空图案背景",
+      "category": "scene",
+      "prompt": "starry_sky_background",
+      "description": "背景大量或重复出现星空图案元素。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "287ee06c058d529a95e04f73bb6619a5",
+      "name": "文字背景",
+      "category": "scene",
+      "prompt": "text_background",
+      "description": "背景大量或重复出现文字元素。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a102214458fc404c483cd0a0b262b1a7",
+      "name": "武器主题背景",
+      "category": "scene",
+      "prompt": "weapon_background",
+      "description": "背景大量或重复出现武器主题元素。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8d5779078d850498a4213e5e5f6b908e",
+      "name": "后台",
+      "category": "scene",
+      "prompt": "backstage",
+      "description": "场景位于后台。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8cf2a67ec323457c04344aeb685b709f",
+      "name": "舞厅",
+      "category": "scene",
+      "prompt": "ballroom",
+      "description": "场景位于舞厅。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "49456f31b51a5ccc4e2c3141bc0a178f",
+      "name": "浴室",
+      "category": "scene",
+      "prompt": "bathroom",
+      "description": "场景位于浴室。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "61696f5beca0a09ed595de6a73b182c9",
+      "name": "浴缸场景",
+      "category": "scene",
+      "prompt": "bathtub",
+      "description": "场景位于浴缸场景。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3bc5c1b70a8bda0d905c33636a8859ed",
+      "name": "卧室",
+      "category": "scene",
+      "prompt": "bedroom",
+      "description": "场景位于卧室。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ea5e63b010cd6dc26ca1cf6b88d4fabd",
+      "name": "拳击台",
+      "category": "scene",
+      "prompt": "boxing_ring",
+      "description": "场景位于拳击台。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1021721677bd241df1972bd11e511c38",
+      "name": "食堂",
+      "category": "scene",
+      "prompt": "cafeteria",
+      "description": "场景位于食堂。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3ee7146aaa81ce58f2bd1852a43118e6",
+      "name": "更衣室",
+      "category": "scene",
+      "prompt": "changing_room",
+      "description": "场景位于更衣室。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "cdc678e19f3a9fed58a3465905fb6f26",
+      "name": "教室",
+      "category": "scene",
+      "prompt": "classroom",
+      "description": "场景位于教室。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "27bb9b0a47968e09b09fda6964932a16",
+      "name": "壁橱/衣橱空间",
+      "category": "scene",
+      "prompt": "closet",
+      "description": "场景位于壁橱/衣橱空间。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "38b98840d178f50f8f89094c5bb10761",
+      "name": "社团活动室",
+      "category": "scene",
+      "prompt": "clubroom",
+      "description": "场景位于社团活动室。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "aa23043c8c284a37638d1195cf4f0eaf",
+      "name": "法庭",
+      "category": "scene",
+      "prompt": "courtroom",
+      "description": "场景位于法庭。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "eb0c24b4a9f572e4b1715072dcfdae13",
+      "name": "办公隔间",
+      "category": "scene",
+      "prompt": "cubicle",
+      "description": "场景位于办公隔间。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e68f00aadedffa0a627be3833415bcba",
+      "name": "餐厅/饭厅",
+      "category": "scene",
+      "prompt": "dining_room",
+      "description": "场景位于餐厅/饭厅。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2f3d29dba6ec5ccd52cd69170bf0c894",
+      "name": "化妆间/更衣化妆室",
+      "category": "scene",
+      "prompt": "dressing_room",
+      "description": "场景位于化妆间/更衣化妆室。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5aec7611e76c7ccfa775a5e3e8367c8a",
+      "name": "地牢",
+      "category": "scene",
+      "prompt": "dungeon",
+      "description": "场景位于地牢。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "93c4028dbd9fdc3def4a931c5cfcd3f3",
+      "name": "健身房",
+      "category": "scene",
+      "prompt": "fitness_gym",
+      "description": "场景位于健身房。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2b8d39f65dddf621aec54e8ab9dce258",
+      "name": "试衣间",
+      "category": "scene",
+      "prompt": "fitting_room",
+      "description": "场景位于试衣间。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ede2850c98e8dd58438c8dc7ededb0cc",
+      "name": "日式玄关",
+      "category": "scene",
+      "prompt": "genkan",
+      "description": "场景位于日式玄关。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4d0e36d29ec1a98dc53c59f930b6e928",
+      "name": "体育器材室",
+      "category": "scene",
+      "prompt": "gym_storeroom",
+      "description": "场景位于体育器材室。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6bb17bfeed844bf30ce47d615b117c86",
+      "name": "走廊",
+      "category": "scene",
+      "prompt": "hallway",
+      "description": "场景位于走廊。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "718082e18de22b1f7995824dfed536f3",
+      "name": "酒店客房",
+      "category": "scene",
+      "prompt": "hotel_room",
+      "description": "场景位于酒店客房。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d27481c5ff5fcc84668a86647d3c5831",
+      "name": "医务室",
+      "category": "scene",
+      "prompt": "infirmary",
+      "description": "场景位于医务室。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4d2608ee6ab49fdc6578fd0578e21ab6",
+      "name": "厨房",
+      "category": "scene",
+      "prompt": "kitchen",
+      "description": "场景位于厨房。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4fea798e2e81a297929e5437324e856a",
+      "name": "实验室",
+      "category": "scene",
+      "prompt": "laboratory",
+      "description": "场景位于实验室。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c6557bec5ae90b6da6592764c57aa10e",
+      "name": "图书馆",
+      "category": "scene",
+      "prompt": "library",
+      "description": "场景位于图书馆。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f761cddb64c6775d07275ffd4dcb3c5a",
+      "name": "客厅",
+      "category": "scene",
+      "prompt": "living_room",
+      "description": "场景位于客厅。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "0e35e13245301c4beef468b3c5c965d2",
+      "name": "更衣柜室",
+      "category": "scene",
+      "prompt": "locker_room",
+      "description": "场景位于更衣柜室。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "50fb7c2aa5adf61a960b0764ea4a8e31",
+      "name": "凌乱房间",
+      "category": "scene",
+      "prompt": "messy_room",
+      "description": "场景位于凌乱房间。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "cad0aeef7475807f246e401ddd3a0ece",
+      "name": "办公室",
+      "category": "scene",
+      "prompt": "office",
+      "description": "场景位于办公室。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c3240ad67cc0ecbc0bbbc4320be11d46",
+      "name": "御宅房间",
+      "category": "scene",
+      "prompt": "otaku_room",
+      "description": "场景位于御宅房间。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "0c154d73e596dac638d02e5c087caa8e",
+      "name": "泳池",
+      "category": "scene",
+      "prompt": "pool",
+      "description": "场景位于泳池。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "02904a1f0af3dea8ced5aabb931fd296",
+      "name": "泳池边",
+      "category": "scene",
+      "prompt": "poolside",
+      "description": "场景位于泳池边。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b4ac82f46b88be5b20f2bb246f305fbe",
+      "name": "牢房",
+      "category": "scene",
+      "prompt": "prison_cell",
+      "description": "场景位于牢房。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e27abcede2c97c1b94a337bb3e411fb1",
+      "name": "公共厕所",
+      "category": "scene",
+      "prompt": "public_restroom",
+      "description": "场景位于公共厕所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "57f1703b2722df0decf4107c7284ddf1",
+      "name": "桑拿房",
+      "category": "scene",
+      "prompt": "sauna",
+      "description": "场景位于桑拿房。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b867f15d776a755ce58435e2ab07f8a5",
+      "name": "学校体育馆",
+      "category": "scene",
+      "prompt": "school_gym",
+      "description": "场景位于学校体育馆。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "69e18cd7136f68e994a5e5efc8605335",
+      "name": "淋浴间",
+      "category": "scene",
+      "prompt": "shower_(place)",
+      "description": "场景位于淋浴间。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9d5897177347817b8c80c14ee49c62f8",
+      "name": "舞台",
+      "category": "scene",
+      "prompt": "stage",
+      "description": "场景位于舞台。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ffdee52c5638d24d89160e9f39093db6",
+      "name": "厕所隔间",
+      "category": "scene",
+      "prompt": "toilet_stall",
+      "description": "场景位于厕所隔间。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a0ffa28a1cce231e03eee9d1ba2db8f3",
+      "name": "摔角擂台",
+      "category": "scene",
+      "prompt": "wrestling_ring",
+      "description": "场景位于摔角擂台。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fe8dc2b8c249cf04e9a1565eac35a207",
+      "name": "竹林",
+      "category": "scene",
+      "prompt": "bamboo_forest",
+      "description": "以竹林为主要自然环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "78b251e4c5aed1d4082335a9693234a5",
+      "name": "峡谷",
+      "category": "scene",
+      "prompt": "canyon",
+      "description": "以峡谷为主要自然环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "79c31209282c339ff2d8f9b99b79a676",
+      "name": "洞穴",
+      "category": "scene",
+      "prompt": "cave",
+      "description": "以洞穴为主要自然环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5a305bb628e05b6f5b01874d6c9cc736",
+      "name": "悬崖",
+      "category": "scene",
+      "prompt": "cliff",
+      "description": "以悬崖为主要自然环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "22b0ad14f843904e9a36c5325979d13d",
+      "name": "沙漠",
+      "category": "scene",
+      "prompt": "desert",
+      "description": "以沙漠为主要自然环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d69e1d34d5ab3a8ba98c10a25c95cdb8",
+      "name": "森林",
+      "category": "scene",
+      "prompt": "forest",
+      "description": "以森林为主要自然环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4443302f8b550092ca9402e2567f0dea",
+      "name": "冰川",
+      "category": "scene",
+      "prompt": "glacier",
+      "description": "以冰川为主要自然环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7c02bbf480e9d671179fb0f560437a8d",
+      "name": "草原",
+      "category": "scene",
+      "prompt": "grasslands",
+      "description": "以草原为主要自然环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3005bb75409db68007b33eedd41c046b",
+      "name": "丘陵",
+      "category": "scene",
+      "prompt": "hill",
+      "description": "以丘陵为主要自然环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "78b8ec4ba68fa32849fcf00c0ab8f612",
+      "name": "丛林",
+      "category": "scene",
+      "prompt": "jungle",
+      "description": "以丛林为主要自然环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "87cdd0e18f9d24e79df27253960e5562",
+      "name": "草甸",
+      "category": "scene",
+      "prompt": "meadow",
+      "description": "以草甸为主要自然环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c685d3351dd72644a21a250c3ebc5482",
+      "name": "山地",
+      "category": "scene",
+      "prompt": "mountain",
+      "description": "以山地为主要自然环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "bea4c24c0851e8bbcb2064b9fda60ecd",
+      "name": "自然景观",
+      "category": "scene",
+      "prompt": "nature",
+      "description": "以自然景观为主要自然环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ff21f9e62c1f57749332dfb63e673e70",
+      "name": "平原",
+      "category": "scene",
+      "prompt": "plain",
+      "description": "以平原为主要自然环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "854f85f8feec335d95f7567f3c537478",
+      "name": "稀树草原",
+      "category": "scene",
+      "prompt": "savannah",
+      "description": "以稀树草原为主要自然环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e9ddfde7ac44d4f37cce8befa8cf4521",
+      "name": "火山",
+      "category": "scene",
+      "prompt": "volcano",
+      "description": "以火山为主要自然环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6ced670e46445c075b776ae7ef8612d9",
+      "name": "荒原",
+      "category": "scene",
+      "prompt": "wasteland",
+      "description": "以荒原为主要自然环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5ab2543a9f8b3160b27da1d142b0ee72",
+      "name": "湿地",
+      "category": "scene",
+      "prompt": "wetland",
+      "description": "以湿地为主要自然环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "75a9fab47ec52faea68aa5ac4a92ba59",
+      "name": "海滩",
+      "category": "scene",
+      "prompt": "beach",
+      "description": "以海滩为主要水域或滨水环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "22ac174635164c4a3616c16a3820ef01",
+      "name": "浮空岛",
+      "category": "scene",
+      "prompt": "floating_island",
+      "description": "以浮空岛为主要水域或滨水环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a066e4123339cff62c76858b997abf7a",
+      "name": "岛屿",
+      "category": "scene",
+      "prompt": "island",
+      "description": "以岛屿为主要水域或滨水环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e4a79ae66c8b0ed2266521b298189379",
+      "name": "湖泊",
+      "category": "scene",
+      "prompt": "lake",
+      "description": "以湖泊为主要水域或滨水环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b642aa6b310c1fb9ac5584cb9e1011a6",
+      "name": "海洋",
+      "category": "scene",
+      "prompt": "ocean",
+      "description": "以海洋为主要水域或滨水环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3eb59bc81f5c743778b1c1396502b448",
+      "name": "池塘",
+      "category": "scene",
+      "prompt": "pond",
+      "description": "以池塘为主要水域或滨水环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a8a47cf959f3c6dd29db9508278e6767",
+      "name": "河流",
+      "category": "scene",
+      "prompt": "river",
+      "description": "以河流为主要水域或滨水环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1223be58bffdb679d3bc1f73db1e2b94",
+      "name": "海床",
+      "category": "scene",
+      "prompt": "seafloor",
+      "description": "以海床为主要水域或滨水环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e659f420c67b77ca96af7c70dec00f27",
+      "name": "岸边",
+      "category": "scene",
+      "prompt": "shore",
+      "description": "以岸边为主要水域或滨水环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d975c0bcf91ba4ab3703fc5894a52ffe",
+      "name": "溪流",
+      "category": "scene",
+      "prompt": "stream",
+      "description": "以溪流为主要水域或滨水环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ff59611c6bd4b23a88bf5d9bbe3a60cd",
+      "name": "水下",
+      "category": "scene",
+      "prompt": "underwater",
+      "description": "以水下为主要水域或滨水环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fdad9f8d378662bac8245b15d2491b74",
+      "name": "水域/水体",
+      "category": "scene",
+      "prompt": "water",
+      "description": "以水域/水体为主要水域或滨水环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6db39bc6de92cc0ea4ff7edd045ed9a3",
+      "name": "瀑布",
+      "category": "scene",
+      "prompt": "waterfall",
+      "description": "以瀑布为主要水域或滨水环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "bf0d3b9d3e43359bf401485c6c094860",
+      "name": "小巷",
+      "category": "scene",
+      "prompt": "alley",
+      "description": "场景包含或位于小巷。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b55486f50e8a17e25bd394f00b285c8e",
+      "name": "游乐园",
+      "category": "scene",
+      "prompt": "amusement_park",
+      "description": "场景包含或位于游乐园。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7aa382b462c9089a65829c3c4307778d",
+      "name": "桥梁",
+      "category": "scene",
+      "prompt": "bridge",
+      "description": "场景包含或位于桥梁。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f5779b4c7141d5a2acb62074f80e1edd",
+      "name": "运河",
+      "category": "scene",
+      "prompt": "canal",
+      "description": "场景包含或位于运河。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "42d787b1368eb33f728fff22a78743c5",
+      "name": "旋转木马",
+      "category": "scene",
+      "prompt": "carousel",
+      "description": "场景包含或位于旋转木马。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6dbcd557e9d80c45cd0522ef920fa692",
+      "name": "城市",
+      "category": "scene",
+      "prompt": "city",
+      "description": "场景包含或位于城市。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "524a106f8336d89969ce74d0b98064f2",
+      "name": "土路",
+      "category": "scene",
+      "prompt": "dirt_road",
+      "description": "场景包含或位于土路。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9995b1cdb8dfaaaec168664b1b92a696",
+      "name": "码头",
+      "category": "scene",
+      "prompt": "dock",
+      "description": "场景包含或位于码头。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "170eecbba8060ffed8292e9410ea01ac",
+      "name": "农场",
+      "category": "scene",
+      "prompt": "farm",
+      "description": "场景包含或位于农场。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "027135c1e63cdcb3b020212ae18ba230",
+      "name": "摩天轮",
+      "category": "scene",
+      "prompt": "ferris_wheel",
+      "description": "场景包含或位于摩天轮。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "db9e1948c00ce11b598011157d6d938d",
+      "name": "田野",
+      "category": "scene",
+      "prompt": "field",
+      "description": "场景包含或位于田野。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1929e1733bd2a053178cea2e410713dd",
+      "name": "浮空城市",
+      "category": "scene",
+      "prompt": "floating_city",
+      "description": "场景包含或位于浮空城市。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "19f602dc03ad33557330bb9ecdf1a3d9",
+      "name": "花田",
+      "category": "scene",
+      "prompt": "flower_field",
+      "description": "场景包含或位于花田。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "676221bb5cce9bd73efff2117a80cacd",
+      "name": "喷泉",
+      "category": "scene",
+      "prompt": "fountain",
+      "description": "场景包含或位于喷泉。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "56723bdfbd35fa72934a7a47fc851eaf",
+      "name": "花园",
+      "category": "scene",
+      "prompt": "garden",
+      "description": "场景包含或位于花园。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "518ecf0a0066b870540f533333c9c0cb",
+      "name": "墓地",
+      "category": "scene",
+      "prompt": "graveyard",
+      "description": "场景包含或位于墓地。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "84eec4385d52c128fa498fb714247696",
+      "name": "港湾",
+      "category": "scene",
+      "prompt": "harbor",
+      "description": "场景包含或位于港湾。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "bb49a768d97f9554320b8cde45e5f7f3",
+      "name": "高速公路",
+      "category": "scene",
+      "prompt": "highway",
+      "description": "场景包含或位于高速公路。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9315ddf35ac6ec7db2f4d06de749960a",
+      "name": "赛马场",
+      "category": "scene",
+      "prompt": "horse_racing_track",
+      "description": "场景包含或位于赛马场。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "07e066e19616faa3074e362fadcf6a63",
+      "name": "废品场",
+      "category": "scene",
+      "prompt": "junkyard",
+      "description": "场景包含或位于废品场。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "69bb0e2b4781290c5ada7e63def65817",
+      "name": "市场",
+      "category": "scene",
+      "prompt": "market",
+      "description": "场景包含或位于市场。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6bc6e587bca1e918aeb920e434712fa2",
+      "name": "市场摊位",
+      "category": "scene",
+      "prompt": "market_stall",
+      "description": "场景包含或位于市场摊位。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "97a50097731a2c50b115a9a622016fd6",
+      "name": "公园",
+      "category": "scene",
+      "prompt": "park",
+      "description": "场景包含或位于公园。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8b25fd919f635e2f837cdaee9efa1946",
+      "name": "停车场",
+      "category": "scene",
+      "prompt": "parking_lot",
+      "description": "场景包含或位于停车场。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "669a5dc102c2b9280e991e4f3bca7ca7",
+      "name": "小径",
+      "category": "scene",
+      "prompt": "path",
+      "description": "场景包含或位于小径。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "679b56dd5faa42b61fece0acfe948faf",
+      "name": "电话亭",
+      "category": "scene",
+      "prompt": "phone_booth",
+      "description": "场景包含或位于电话亭。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "55896664afde6efd9dcaa3636d34d4b9",
+      "name": "栈桥/码头",
+      "category": "scene",
+      "prompt": "pier",
+      "description": "场景包含或位于栈桥/码头。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e345e38efd5e5b156f9be015da10ddca",
+      "name": "游乐场",
+      "category": "scene",
+      "prompt": "playground",
+      "description": "场景包含或位于游乐场。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5f036239c01c3d4b861cd2235eb28b6c",
+      "name": "赛道",
+      "category": "scene",
+      "prompt": "racetrack",
+      "description": "场景包含或位于赛道。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8c12c17f509fe977a506ecc408675e2a",
+      "name": "铁路道口",
+      "category": "scene",
+      "prompt": "railroad_crossing",
+      "description": "场景包含或位于铁路道口。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "49f3d614f44d093a1a7f05dc7dd088da",
+      "name": "铁轨",
+      "category": "scene",
+      "prompt": "railroad_tracks",
+      "description": "场景包含或位于铁轨。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "069077d033a3468c0f9d717bd7c70a70",
+      "name": "稻田",
+      "category": "scene",
+      "prompt": "rice_paddy",
+      "description": "场景包含或位于稻田。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ff8ee0f66242e9c8bb11e1f0618a70e4",
+      "name": "道路",
+      "category": "scene",
+      "prompt": "road",
+      "description": "场景包含或位于道路。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5e19259f1aeb522c47bc0a45b7123bfe",
+      "name": "过山车",
+      "category": "scene",
+      "prompt": "roller_coaster",
+      "description": "场景包含或位于过山车。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "50b2083489986be3614be627c48e34c6",
+      "name": "跑道",
+      "category": "scene",
+      "prompt": "running_track",
+      "description": "场景包含或位于跑道。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b106634dd79a53fcb7658063a7e9450c",
+      "name": "机场跑道",
+      "category": "scene",
+      "prompt": "runway",
+      "description": "场景包含或位于机场跑道。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1624a02e6aaf179977ce4fa759da3801",
+      "name": "乡村环境",
+      "category": "scene",
+      "prompt": "rural",
+      "description": "场景包含或位于乡村环境。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9b8f104217c7bd29e6e1b29c0a8f8fcc",
+      "name": "人行道",
+      "category": "scene",
+      "prompt": "sidewalk",
+      "description": "场景包含或位于人行道。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "25f5ba879aeba64769e4ba21d1e6f1c5",
+      "name": "足球场",
+      "category": "scene",
+      "prompt": "soccer_field",
+      "description": "场景包含或位于足球场。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f748cc4fcdf8aec0273b08975247854d",
+      "name": "石板路",
+      "category": "scene",
+      "prompt": "stone_walkway",
+      "description": "场景包含或位于石板路。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5e1193f601c7b6ea8f3befe8c8b22fdd",
+      "name": "街道",
+      "category": "scene",
+      "prompt": "street",
+      "description": "场景包含或位于街道。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d4702ea44f6e87d0119c7c38f32041de",
+      "name": "城镇",
+      "category": "scene",
+      "prompt": "town",
+      "description": "场景包含或位于城镇。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "99bb5b2311b0523f5326ba330bbfd000",
+      "name": "壕沟",
+      "category": "scene",
+      "prompt": "trench",
+      "description": "场景包含或位于壕沟。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3000efc7f05080454c26d6fad32ba9e3",
+      "name": "隧道",
+      "category": "scene",
+      "prompt": "tunnel",
+      "description": "场景包含或位于隧道。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2131fd0198e534e2d71c80cff5782b42",
+      "name": "村庄",
+      "category": "scene",
+      "prompt": "village",
+      "description": "场景包含或位于村庄。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9d04516f85fe4a92b34661edd5161765",
+      "name": "水上乐园",
+      "category": "scene",
+      "prompt": "waterpark",
+      "description": "场景包含或位于水上乐园。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9a03eeb8a090bf281950c225456cff0c",
+      "name": "水井",
+      "category": "scene",
+      "prompt": "well",
+      "description": "场景包含或位于水井。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2d0b351e70fee8764cd08efef97dbfcc",
+      "name": "麦田",
+      "category": "scene",
+      "prompt": "wheat_field",
+      "description": "场景包含或位于麦田。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "78bd9af85088dd9615a33a4496bef380",
+      "name": "木桥",
+      "category": "scene",
+      "prompt": "wooden_bridge",
+      "description": "场景包含或位于木桥。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1148933cef56753c5bef9ea0bcbac6e9",
+      "name": "机场",
+      "category": "scene",
+      "prompt": "airport",
+      "description": "以机场为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "596d0509a7dccf6add8551363c9acb8b",
+      "name": "公寓楼",
+      "category": "scene",
+      "prompt": "apartment",
+      "description": "以公寓楼为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b47c348538ec75cfc883bd61852d8346",
+      "name": "水族馆",
+      "category": "scene",
+      "prompt": "aquarium",
+      "description": "以水族馆为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e6c19949ef80e35288570ff3fb7f6a2a",
+      "name": "游戏厅",
+      "category": "scene",
+      "prompt": "arcade",
+      "description": "以游戏厅为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "eea01694b32c094c420599e9f53f07d8",
+      "name": "竞技场",
+      "category": "scene",
+      "prompt": "arena",
+      "description": "以竞技场为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5f86395436fc20fa2b8a4bff0ba627de",
+      "name": "足汤设施",
+      "category": "scene",
+      "prompt": "ashiyu",
+      "description": "以足汤设施为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "61cd10a57415b25194ab7e30875257df",
+      "name": "面包店",
+      "category": "scene",
+      "prompt": "bakery",
+      "description": "以面包店为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7dc875d00b002cf1a899b9330445ee57",
+      "name": "酒吧场所",
+      "category": "scene",
+      "prompt": "bar_(place)",
+      "description": "以酒吧场所为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6023f431cea4bb6c751b3214ed25eb2b",
+      "name": "谷仓",
+      "category": "scene",
+      "prompt": "barn",
+      "description": "以谷仓为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2f2133ea981b1b2eae2b8e7878677732",
+      "name": "棒球场",
+      "category": "scene",
+      "prompt": "baseball_stadium",
+      "description": "以棒球场为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f090fcbff805100132b6f9cc0bdb9d35",
+      "name": "钟楼（钟塔）",
+      "category": "scene",
+      "prompt": "bell_tower",
+      "description": "以钟楼（钟塔）为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "adb1bc32e164524726bd843305bae2da",
+      "name": "书店",
+      "category": "scene",
+      "prompt": "bookstore",
+      "description": "以书店为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f895a753bb83e3914b26db70bfc79b7e",
+      "name": "公交站",
+      "category": "scene",
+      "prompt": "bus_stop",
+      "description": "以公交站为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1296fbf852978b2eb898fd41a8c2cdfb",
+      "name": "咖啡馆",
+      "category": "scene",
+      "prompt": "cafe",
+      "description": "以咖啡馆为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e8a53166e76f3cb8681c6e7961341061",
+      "name": "赌场",
+      "category": "scene",
+      "prompt": "casino",
+      "description": "以赌场为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "dd80758380f497b76c7cbda21fe327c6",
+      "name": "钟表塔",
+      "category": "scene",
+      "prompt": "clock_tower",
+      "description": "以钟表塔为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "12a55c8627c36f5196d3c61108f3edc1",
+      "name": "服装店",
+      "category": "scene",
+      "prompt": "clothes_shop",
+      "description": "以服装店为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2b1f8bedda6f517c0d37f657fd0c65ef",
+      "name": "施工现场",
+      "category": "scene",
+      "prompt": "construction_site",
+      "description": "以施工现场为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a37c51268bf622068a8f147e26f7bcc3",
+      "name": "便利店",
+      "category": "scene",
+      "prompt": "convenience_store",
+      "description": "以便利店为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2b173a2011ff0764ed050f0a9c37ce52",
+      "name": "会展/展会场地",
+      "category": "scene",
+      "prompt": "convention",
+      "description": "以会展/展会场地为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "46e454f37c80508a58a0547009bb2e84",
+      "name": "舞蹈室",
+      "category": "scene",
+      "prompt": "dance_studio",
+      "description": "以舞蹈室为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e597119b236ea5eb182884f19503acfd",
+      "name": "工厂",
+      "category": "scene",
+      "prompt": "factory",
+      "description": "以工厂为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7834c8b41899090a64c81b1f9c7a2ad7",
+      "name": "花店",
+      "category": "scene",
+      "prompt": "flower_shop",
+      "description": "以花店为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "dfc9573cb6c99a68177b689aaef05615",
+      "name": "车库",
+      "category": "scene",
+      "prompt": "garage",
+      "description": "以车库为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "35cc690314b3dd48a4062f4dc14c5a00",
+      "name": "加油站",
+      "category": "scene",
+      "prompt": "gas_station",
+      "description": "以加油站为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7e9249890d86c89d319e1fe766686b4a",
+      "name": "凉亭",
+      "category": "scene",
+      "prompt": "gazebo",
+      "description": "以凉亭为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c6ee6b2c20f73cf7561013daaa908e57",
+      "name": "温室",
+      "category": "scene",
+      "prompt": "greenhouse",
+      "description": "以温室为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c10ea4c2d3fb36e2b9a15be9f67717df",
+      "name": "机库",
+      "category": "scene",
+      "prompt": "hangar",
+      "description": "以机库为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5a70b120ceec0129210195d8d5aa0f16",
+      "name": "医院",
+      "category": "scene",
+      "prompt": "hospital",
+      "description": "以医院为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "05cbc7dcf3bc7fbe337b9d1ea4683dc9",
+      "name": "酒店",
+      "category": "scene",
+      "prompt": "hotel",
+      "description": "以酒店为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c33c371ddd12746491863eb04c6d58b1",
+      "name": "住宅",
+      "category": "scene",
+      "prompt": "house",
+      "description": "以住宅为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "012b7797a537c8a9e2228d86ccba3c13",
+      "name": "小屋",
+      "category": "scene",
+      "prompt": "hut",
+      "description": "以小屋为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d3bc2e65926e736189daebb4f9fc2108",
+      "name": "工业设施/工业场景",
+      "category": "scene",
+      "prompt": "industrial",
+      "description": "以工业设施/工业场景为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "62b078ef05fc4b5b2811ab04fd32d306",
+      "name": "居酒屋",
+      "category": "scene",
+      "prompt": "izakaya",
+      "description": "以居酒屋为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "10e9b3afdd0b302c726da9653ae75380",
+      "name": "灯塔",
+      "category": "scene",
+      "prompt": "lighthouse",
+      "description": "以灯塔为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1a54ee6d9d301ec496ba20a9e90884f9",
+      "name": "情趣酒店",
+      "category": "scene",
+      "prompt": "love_hotel",
+      "description": "以情趣酒店为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f8330d211cc77372ae281020b19d30a6",
+      "name": "女仆咖啡馆",
+      "category": "scene",
+      "prompt": "maid_cafe",
+      "description": "以女仆咖啡馆为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "be6910cfc2ba79addcb8a12176f11a9b",
+      "name": "购物中心",
+      "category": "scene",
+      "prompt": "mall",
+      "description": "以购物中心为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "62a151df58446adbf339db8963350a96",
+      "name": "巨型建筑",
+      "category": "scene",
+      "prompt": "megastructure",
+      "description": "以巨型建筑为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4c3ddec1aeaa5a4535b54c33d7c76725",
+      "name": "电影院",
+      "category": "scene",
+      "prompt": "movie_theater",
+      "description": "以电影院为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8c0babab50d01e9ba11cd4d1d6b2359e",
+      "name": "博物馆",
+      "category": "scene",
+      "prompt": "museum",
+      "description": "以博物馆为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "dcf0b9e60c3f780ff324e956b103eea1",
+      "name": "夜总会",
+      "category": "scene",
+      "prompt": "nightclub",
+      "description": "以夜总会为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8b4ef9f9e5e939c3c12082e4cd6cf8fb",
+      "name": "在屋顶上",
+      "category": "scene",
+      "prompt": "on_roof",
+      "description": "以在屋顶上为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1431ad0ba41e63254e86fe3839e1a9a7",
+      "name": "温泉设施",
+      "category": "scene",
+      "prompt": "onsen",
+      "description": "以温泉设施为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "53dd6d6ab909e39eb8aaf486143f0ff1",
+      "name": "监狱",
+      "category": "scene",
+      "prompt": "prison",
+      "description": "以监狱为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5ec062d6c260ab4d1f2271c4aed26aac",
+      "name": "餐馆",
+      "category": "scene",
+      "prompt": "restaurant",
+      "description": "以餐馆为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "506f277ce1809cf4230d88ac283f9a7b",
+      "name": "屋顶/天台",
+      "category": "scene",
+      "prompt": "rooftop",
+      "description": "以屋顶/天台为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8f74c654f1f13bb7b92185f5f7cda06b",
+      "name": "学校",
+      "category": "scene",
+      "prompt": "school",
+      "description": "以学校为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fb705540fad854da4e6e210acaeb050a",
+      "name": "学校大门",
+      "category": "scene",
+      "prompt": "school_gateway",
+      "description": "以学校大门为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3fab19d8e07d98404df361f1b08b9636",
+      "name": "下水道",
+      "category": "scene",
+      "prompt": "sewer",
+      "description": "以下水道为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "647099ffb48fa24c4e7a611a40246f66",
+      "name": "棚屋",
+      "category": "scene",
+      "prompt": "shed",
+      "description": "以棚屋为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "30ea4df0419f68bd7d5f97c956229ed1",
+      "name": "商店",
+      "category": "scene",
+      "prompt": "shop",
+      "description": "以商店为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e132d84147d6de6d679924849ea82f0f",
+      "name": "滑冰场",
+      "category": "scene",
+      "prompt": "skating_rink",
+      "description": "以滑冰场为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e96a70f85294884cf6a7d07fe107b1c5",
+      "name": "摩天大楼",
+      "category": "scene",
+      "prompt": "skyscraper",
+      "description": "以摩天大楼为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a69375b9ab8ec05e52a320340bbb633e",
+      "name": "马厩",
+      "category": "scene",
+      "prompt": "stable",
+      "description": "以马厩为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e4c5bbc918b5d425836e3705e080bf67",
+      "name": "体育场",
+      "category": "scene",
+      "prompt": "stadium",
+      "description": "以体育场为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "748772020d7a9924de082fe8397505e6",
+      "name": "地铁系统/地铁场景",
+      "category": "scene",
+      "prompt": "subway",
+      "description": "以地铁系统/地铁场景为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "aea2cc66e700385e6f5fda28ac2369e9",
+      "name": "地铁站",
+      "category": "scene",
+      "prompt": "subway_station",
+      "description": "以地铁站为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d6274cb4a2fbbb216e7a2ef1456aac69",
+      "name": "超市",
+      "category": "scene",
+      "prompt": "supermarket",
+      "description": "以超市为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7db498727c1fdc28713c9b81983c5426",
+      "name": "酒馆",
+      "category": "scene",
+      "prompt": "tavern",
+      "description": "以酒馆为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8bfd4509108d6c70ba73cc7ff7d840d1",
+      "name": "剧院",
+      "category": "scene",
+      "prompt": "theater",
+      "description": "以剧院为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "70ca195bb0564803b06b1f818d4e0190",
+      "name": "塔楼",
+      "category": "scene",
+      "prompt": "tower",
+      "description": "以塔楼为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3a0b08aa3a4a3f9b942a7f23afee6964",
+      "name": "火车站",
+      "category": "scene",
+      "prompt": "train_station",
+      "description": "以火车站为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "11f82bfca1c1f812e3064b97db60c073",
+      "name": "火车站站台",
+      "category": "scene",
+      "prompt": "train_station_platform",
+      "description": "以火车站站台为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3c95ba9cdf1a389d7cd141f27c570cf6",
+      "name": "树屋",
+      "category": "scene",
+      "prompt": "treehouse",
+      "description": "以树屋为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c43770b60f6c3dcaeb2a902d2bd78fc2",
+      "name": "仓库",
+      "category": "scene",
+      "prompt": "warehouse",
+      "description": "以仓库为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d721ffefb4e362d4e192bee5a28e0aee",
+      "name": "风车建筑",
+      "category": "scene",
+      "prompt": "windmill",
+      "description": "以风车建筑为主要场所。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "567623943295e112e6b4defb608da399",
+      "name": "建筑景观",
+      "category": "scene",
+      "prompt": "architecture",
+      "description": "以建筑景观为主要景观。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "afdf0173875660647a92e03abf201b71",
+      "name": "战场",
+      "category": "scene",
+      "prompt": "battlefield",
+      "description": "以战场为主要景观。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "39bea30c07be68132bce2c8bb7852b7f",
+      "name": "城堡",
+      "category": "scene",
+      "prompt": "castle",
+      "description": "以城堡为主要景观。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "753df7eb7368a490fca7e40dca68f692",
+      "name": "大教堂",
+      "category": "scene",
+      "prompt": "cathedral",
+      "description": "以大教堂为主要景观。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "075f2137062eef050e9ec9b263cca523",
+      "name": "教堂",
+      "category": "scene",
+      "prompt": "church",
+      "description": "以教堂为主要景观。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "730abb2e9bdffc0ac1254559a1e7affc",
+      "name": "城市风景",
+      "category": "scene",
+      "prompt": "cityscape",
+      "description": "以城市风景为主要景观。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "10eb4bcbacf6ed014569b40b610e4abb",
+      "name": "风景/地景",
+      "category": "scene",
+      "prompt": "landscape",
+      "description": "以风景/地景为主要景观。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "04f15680206f906ffc1ccb28b63ee4c9",
+      "name": "宝塔",
+      "category": "scene",
+      "prompt": "pagoda",
+      "description": "以宝塔为主要景观。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c0409f4aa480940d5ded50b5114f0dab",
+      "name": "遗迹",
+      "category": "scene",
+      "prompt": "ruins",
+      "description": "以遗迹为主要景观。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "28370498f21bfb3a4d63a23c6bc93e29",
+      "name": "神社",
+      "category": "scene",
+      "prompt": "shrine",
+      "description": "以神社为主要景观。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "87d88369d57512cd214de73d35319850",
+      "name": "寺庙",
+      "category": "scene",
+      "prompt": "temple",
+      "description": "以寺庙为主要景观。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2c03deaae477603acf690ac3fdd1f3d4",
+      "name": "小行星",
+      "category": "scene",
+      "prompt": "asteroid",
+      "description": "天空或远景呈现小行星。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "12897bdb8afe8d2f174ced5693b6d8c1",
+      "name": "蓝天",
+      "category": "scene",
+      "prompt": "blue_sky",
+      "description": "天空或远景呈现蓝天。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "02d8ca47281711364b3473e5f8d5e169",
+      "name": "晴朗无云天空",
+      "category": "scene",
+      "prompt": "clear_sky",
+      "description": "天空或远景呈现晴朗无云天空。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "02be2292be7650461f147f0313c76270",
+      "name": "云",
+      "category": "scene",
+      "prompt": "cloud",
+      "description": "天空或远景呈现云。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9450441da8e4c89663e9854b61676c93",
+      "name": "多云天空",
+      "category": "scene",
+      "prompt": "cloudy_sky",
+      "description": "天空或远景呈现多云天空。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2ea1ac026e38bd97964d30d4ecf9530a",
+      "name": "新月/弯月",
+      "category": "scene",
+      "prompt": "crescent_moon",
+      "description": "天空或远景呈现新月/弯月。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e4f81189e7642ba1f37d28ca1a52ac26",
+      "name": "满月",
+      "category": "scene",
+      "prompt": "full_moon",
+      "description": "天空或远景呈现满月。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "86d92653c930f5fceca6d94d97909e13",
+      "name": "星系",
+      "category": "scene",
+      "prompt": "galaxy",
+      "description": "天空或远景呈现星系。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ef1d4e9b7c220e47c48e9bf5af98cf77",
+      "name": "灰色天空",
+      "category": "scene",
+      "prompt": "grey_sky",
+      "description": "天空或远景呈现灰色天空。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "bd7b6c5b3e837674938537575529af7b",
+      "name": "位于轨道中",
+      "category": "scene",
+      "prompt": "in_orbit",
+      "description": "天空或远景呈现位于轨道中。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "585d83bdcdfab34a3b8038956e999d3e",
+      "name": "银河",
+      "category": "scene",
+      "prompt": "milky_way",
+      "description": "天空或远景呈现银河。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2b1b1d64a03339b387e1a849540b78ab",
+      "name": "月亮",
+      "category": "scene",
+      "prompt": "moon",
+      "description": "天空或远景呈现月亮。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "310ff31eaa0eeb325ac33a5dec8c7239",
+      "name": "星云",
+      "category": "scene",
+      "prompt": "nebula",
+      "description": "天空或远景呈现星云。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9c8e4b00c248dc976d4b509f995af4e4",
+      "name": "行星",
+      "category": "scene",
+      "prompt": "planet",
+      "description": "天空或远景呈现行星。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f56e350763061330c1804d7a746129af",
+      "name": "流星",
+      "category": "scene",
+      "prompt": "shooting_star",
+      "description": "天空或远景呈现流星。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d1be183836247864cb028cb0a10b2878",
+      "name": "天空",
+      "category": "scene",
+      "prompt": "sky",
+      "description": "天空或远景呈现天空。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8b166ba8749d1dd4e0f1eb0e88b293c0",
+      "name": "太空",
+      "category": "scene",
+      "prompt": "space",
+      "description": "天空或远景呈现太空。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "31d5c56fe9ebd93ff333856fcc7ec479",
+      "name": "空间站",
+      "category": "scene",
+      "prompt": "space_station",
+      "description": "天空或远景呈现空间站。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9de974a292df80adfccdc8c09cc539a3",
+      "name": "天空中的星星",
+      "category": "scene",
+      "prompt": "star_(sky)",
+      "description": "天空或远景呈现天空中的星星。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "86e8bb5e9ae7b371b29772271828bf8c",
+      "name": "星空",
+      "category": "scene",
+      "prompt": "starry_sky",
+      "description": "天空或远景呈现星空。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b3293936a8f5c3c5aa28eba1e713f3d5",
+      "name": "太阳",
+      "category": "scene",
+      "prompt": "sun",
+      "description": "天空或远景呈现太阳。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1d572c93c61a2520a665a629b575e7f7",
+      "name": "极光",
+      "category": "scene",
+      "prompt": "aurora",
+      "description": "天气/时间氛围：极光。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "70e869709383f1d4000f7157c6b07d19",
+      "name": "暴风雪",
+      "category": "scene",
+      "prompt": "blizzard",
+      "description": "天气/时间氛围：暴风雪。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "391d42c9391c7e18ef52d9ce24aecab5",
+      "name": "白天",
+      "category": "scene",
+      "prompt": "day",
+      "description": "天气/时间氛围：白天。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "aa5d7878bc6756a4395defb4914627f4",
+      "name": "黄昏",
+      "category": "scene",
+      "prompt": "dusk",
+      "description": "天气/时间氛围：黄昏。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "119077d803ed1998a5fc2b7dc1557fd5",
+      "name": "傍晚",
+      "category": "scene",
+      "prompt": "evening",
+      "description": "天气/时间氛围：傍晚。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "59be72cd8983310dcdbfb6418fd5f289",
+      "name": "雾",
+      "category": "scene",
+      "prompt": "fog",
+      "description": "天气/时间氛围：雾。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b58ded1b6772ccf8b9e5a8fb3c39f09f",
+      "name": "闪电",
+      "category": "scene",
+      "prompt": "lightning",
+      "description": "天气/时间氛围：闪电。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a5bfba95cb1d5b1ddbcb22d767bc5aa0",
+      "name": "流星雨",
+      "category": "scene",
+      "prompt": "meteor_shower",
+      "description": "天气/时间氛围：流星雨。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7ff8a9a49450b38b7d2c549e1397a86d",
+      "name": "早晨",
+      "category": "scene",
+      "prompt": "morning",
+      "description": "天气/时间氛围：早晨。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8413a8f5cdc5596246c16ffc67e60cd8",
+      "name": "夜晚",
+      "category": "scene",
+      "prompt": "night",
+      "description": "天气/时间氛围：夜晚。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e6309c431064e87587136cb0dde27490",
+      "name": "阴天/完全云覆盖",
+      "category": "scene",
+      "prompt": "overcast",
+      "description": "天气/时间氛围：阴天/完全云覆盖。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "cadc8587e0be5e19faa4c03f095a0e66",
+      "name": "下雨",
+      "category": "scene",
+      "prompt": "rain",
+      "description": "天气/时间氛围：下雨。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "592023c3d9119a2c00f0c013010df317",
+      "name": "彩虹",
+      "category": "scene",
+      "prompt": "rainbow",
+      "description": "天气/时间氛围：彩虹。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9d33c2e235c1018e212560db8cbbb6b0",
+      "name": "积雪/雪",
+      "category": "scene",
+      "prompt": "snow",
+      "description": "天气/时间氛围：积雪/雪。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "af33af985b702f203cd0513214f7f020",
+      "name": "正在下雪",
+      "category": "scene",
+      "prompt": "snowing",
+      "description": "天气/时间氛围：正在下雪。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "061e5250f3ddafc6009beef03734422a",
+      "name": "风暴",
+      "category": "scene",
+      "prompt": "storm",
+      "description": "天气/时间氛围：风暴。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5bf655b1b2852f0e9e8cb6e53d0fe54b",
+      "name": "太阳雨",
+      "category": "scene",
+      "prompt": "sun_shower",
+      "description": "天气/时间氛围：太阳雨。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "0fc0aaad3e2a9f5fe07a7c9d6659eb7f",
+      "name": "日出",
+      "category": "scene",
+      "prompt": "sunrise",
+      "description": "天气/时间氛围：日出。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6781e98cc580fd07e6c3288b286d0b5e",
+      "name": "日落",
+      "category": "scene",
+      "prompt": "sunset",
+      "description": "天气/时间氛围：日落。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b1f5bb829ea73c0c6842ced432d31bc3",
+      "name": "龙卷风",
+      "category": "scene",
+      "prompt": "tornado",
+      "description": "天气/时间氛围：龙卷风。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e474da653a2268df4a0dcf26f906c87c",
+      "name": "暮光/晨昏",
+      "category": "scene",
+      "prompt": "twilight",
+      "description": "天气/时间氛围：暮光/晨昏。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "660253af4fce877902dc59d6280e40cc",
+      "name": "从室内向外看",
+      "category": "scene",
+      "prompt": "from_inside",
+      "description": "场景/视角：从室内向外看。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "693350744f1d3c3e1e96a928c9dc0644",
+      "name": "从室外向内看",
+      "category": "scene",
+      "prompt": "from_outside",
+      "description": "场景/视角：从室外向内看。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d617c522584ea7f643080d8f229f5b00",
+      "name": "室内",
+      "category": "scene",
+      "prompt": "indoors",
+      "description": "场景/视角：室内。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "cab94c6f89e47d101cc5ef89788ff726",
+      "name": "室外",
+      "category": "scene",
+      "prompt": "outdoors",
+      "description": "场景/视角：室外。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "bf56679402cdaf7e7a42718e3c9ea130",
+      "name": "风景主导画面",
+      "category": "scene",
+      "prompt": "scenery",
+      "description": "场景/视角：风景主导画面。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "699faf7d08b5dc9ddd8c36b8c4221545",
+      "name": "飞机内部",
+      "category": "scene",
+      "prompt": "airplane_interior",
+      "description": "视角位于飞机内部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "cd9c18440da4b3be438628c3b97f95da",
+      "name": "公交车内部",
+      "category": "scene",
+      "prompt": "bus_interior",
+      "description": "视角位于公交车内部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "551f3ca50c2e0e193ef05ed61c9280cb",
+      "name": "汽车内部",
+      "category": "scene",
+      "prompt": "car_interior",
+      "description": "视角位于汽车内部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c7e18ba77be0b775b951365c5d5ed6ca",
+      "name": "驾驶舱",
+      "category": "scene",
+      "prompt": "cockpit",
+      "description": "视角位于驾驶舱。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1357f93e0685a561b4797e70c12f0051",
+      "name": "航天器内部",
+      "category": "scene",
+      "prompt": "spacecraft_interior",
+      "description": "视角位于航天器内部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9c5dd2a838087b66f12e9e69acaca2e0",
+      "name": "坦克内部",
+      "category": "scene",
+      "prompt": "tank_interior",
+      "description": "视角位于坦克内部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "974e04dbb29ae19cdc90559f9f4cd0da",
+      "name": "列车内部",
+      "category": "scene",
+      "prompt": "train_interior",
+      "description": "视角位于列车内部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d57015c149f62ed2aa4ffdad7d12234d",
+      "name": "交通工具内部",
+      "category": "scene",
+      "prompt": "vehicle_interior",
+      "description": "视角位于交通工具内部。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6d09b0c630515b033ee0c58df0953227",
+      "name": "持物",
+      "category": "scene",
+      "prompt": "holding",
+      "description": "角色用手拿着可携带物体。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7325bc3eec5c885ff3e53ec80df1b6a0",
+      "name": "双手握持",
+      "category": "scene",
+      "prompt": "two-handed",
+      "description": "用双手握持同一个物体。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f157915f9177b9a1fdb26fee74b32042",
+      "name": "夹在手指间",
+      "category": "scene",
+      "prompt": "between_fingers",
+      "description": "把小物体夹在手指之间。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7b8177c27e498cdfc6d071a36dd306a5",
+      "name": "抓取",
+      "category": "scene",
+      "prompt": "grabbing",
+      "description": "主动伸手抓住物体。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2037a69f615625450ab2d93631a2074f",
+      "name": "携带",
+      "category": "scene",
+      "prompt": "carrying",
+      "description": "角色正在携带物体。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3a278597d05adf38f889143b69752618",
+      "name": "扛在肩上",
+      "category": "scene",
+      "prompt": "carrying_over_shoulder",
+      "description": "把物体扛在肩膀上携带。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "88fc6a6323b041ae71e26e290b5210ec",
+      "name": "夹在腋下",
+      "category": "scene",
+      "prompt": "carrying_under_arm",
+      "description": "把物体夹在腋下携带。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "22149c14a80124fd15b32cec9fee8ebd",
+      "name": "伸手去拿",
+      "category": "scene",
+      "prompt": "reaching_for",
+      "description": "伸手朝某个物体去拿。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4677feaf5519afbd454ffd56cc813782",
+      "name": "捡起",
+      "category": "scene",
+      "prompt": "picking_up",
+      "description": "把物体从表面或地面拿起来。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "dc3d833f87bd5103738c5ba7861d44b2",
+      "name": "放下",
+      "category": "scene",
+      "prompt": "putting_down",
+      "description": "把手中的物体放下。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4c35c72e5dec31af44e790edec203157",
+      "name": "递交",
+      "category": "scene",
+      "prompt": "passing",
+      "description": "把物体递给另一方。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3ed81e5b1b4cf8616d30d564f931d215",
+      "name": "递出 / 提供",
+      "category": "scene",
+      "prompt": "offering",
+      "description": "把物体向别人递出或展示。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fd52af4534f06d9bca55151a9b24724a",
+      "name": "手持书",
+      "category": "scene",
+      "prompt": "holding_book",
+      "description": "角色用手拿着书。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ef3aa6357ff090f5dc2c7740950f6856",
+      "name": "手持杂志",
+      "category": "scene",
+      "prompt": "holding_magazine",
+      "description": "角色用手拿着杂志。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "de19e3d45e64ce4354119190544ee618",
+      "name": "手持报纸",
+      "category": "scene",
+      "prompt": "holding_newspaper",
+      "description": "角色用手拿着报纸。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "83cf4a15d8aadda4815a95b9900a83ff",
+      "name": "手持笔记本",
+      "category": "scene",
+      "prompt": "holding_notebook",
+      "description": "角色用手拿着笔记本。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5ffea1e93addf80f2a1fa88654205f36",
+      "name": "手持便笺本",
+      "category": "scene",
+      "prompt": "holding_notepad",
+      "description": "角色用手拿着便笺本。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2e0dab35dadbf2e37c5cfd1a5f8f1d93",
+      "name": "手持纸",
+      "category": "scene",
+      "prompt": "holding_paper",
+      "description": "角色用手拿着纸。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5f35d171949f0c0c26f581118d529d0c",
+      "name": "手持信",
+      "category": "scene",
+      "prompt": "holding_letter",
+      "description": "角色用手拿着信。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a9664e69c67ae70d7dc619ed59e0f490",
+      "name": "手持信封",
+      "category": "scene",
+      "prompt": "holding_envelope",
+      "description": "角色用手拿着信封。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "983abdff6963b0e40b354e4b33e39014",
+      "name": "手持卷轴",
+      "category": "scene",
+      "prompt": "holding_scroll",
+      "description": "角色用手拿着卷轴。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8c3f323e6c61dec733452fccd2aac6d7",
+      "name": "手持地图",
+      "category": "scene",
+      "prompt": "holding_map",
+      "description": "角色用手拿着地图。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "890d0e95785c5d36ef741a8038ab11b6",
+      "name": "手持照片",
+      "category": "scene",
+      "prompt": "holding_photo",
+      "description": "角色用手拿着照片。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8f6f7a283a0e33042f9655accd57c614",
+      "name": "手持相框",
+      "category": "scene",
+      "prompt": "holding_picture_frame",
+      "description": "角色用手拿着相框。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4a4487a836a38a30bb0ff38332ffac57",
+      "name": "手持画作",
+      "category": "scene",
+      "prompt": "holding_drawing",
+      "description": "角色用手拿着画作。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a8af9d749023f0fbd6814e2f3edb7577",
+      "name": "手持速写本",
+      "category": "scene",
+      "prompt": "holding_sketchbook",
+      "description": "角色用手拿着速写本。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "baaed12a568371e715e11a1a1944e891",
+      "name": "手持写字板",
+      "category": "scene",
+      "prompt": "holding_clipboard",
+      "description": "角色用手拿着写字板。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5cec7a86015182679bcb011cb4073abe",
+      "name": "手持卡片",
+      "category": "scene",
+      "prompt": "holding_card",
+      "description": "角色用手拿着卡片。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "755143d9d27a673bbef7a7dce1ab9c87",
+      "name": "手持票",
+      "category": "scene",
+      "prompt": "holding_ticket",
+      "description": "角色用手拿着票。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a1b6b17a2afe26ecdc5521443bba63f9",
+      "name": "手持证件",
+      "category": "scene",
+      "prompt": "holding_id_card",
+      "description": "角色用手拿着证件。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5f66e921c54f72cfec278756b3dacdf3",
+      "name": "手持笔",
+      "category": "scene",
+      "prompt": "holding_pen",
+      "description": "角色用手拿着笔。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fbdc3084afae248cf94a472d78318680",
+      "name": "手持铅笔",
+      "category": "scene",
+      "prompt": "holding_pencil",
+      "description": "角色用手拿着铅笔。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fc18ba12abe5b03c3e29f390a4b517ab",
+      "name": "手持马克笔",
+      "category": "scene",
+      "prompt": "holding_marker",
+      "description": "角色用手拿着马克笔。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "84237b25fd25e541c5724407f004039e",
+      "name": "手持粉笔",
+      "category": "scene",
+      "prompt": "holding_chalk",
+      "description": "角色用手拿着粉笔。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4ba35353178c6d44e259469783b2adac",
+      "name": "手持羽毛笔",
+      "category": "scene",
+      "prompt": "holding_quill",
+      "description": "角色用手拿着羽毛笔。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8434308beb796c40f9c5ead5de14ef1d",
+      "name": "手持手机",
+      "category": "scene",
+      "prompt": "holding_phone",
+      "description": "角色用手拿着手机。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4f26d8fe4c753f3a2ab7c7c87905eba6",
+      "name": "手持平板电脑",
+      "category": "scene",
+      "prompt": "holding_tablet_pc",
+      "description": "角色用手拿着平板电脑。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6fc9b07665970d800cc08da5a3feb686",
+      "name": "手持笔记本电脑",
+      "category": "scene",
+      "prompt": "holding_laptop",
+      "description": "角色用手拿着笔记本电脑。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "66b71d2b075151d186efeae3e0de707e",
+      "name": "手持游戏手柄",
+      "category": "scene",
+      "prompt": "holding_controller",
+      "description": "角色用手拿着游戏手柄。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a1ce30850469dfc4faa48c100d2fd561",
+      "name": "手持掌机",
+      "category": "scene",
+      "prompt": "holding_handheld_game_console",
+      "description": "角色用手拿着掌机。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e7aefbf1fc33987737a11370379327fb",
+      "name": "手持相机",
+      "category": "scene",
+      "prompt": "holding_camera",
+      "description": "角色用手拿着相机。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3c443faef240f816ad5d5fe8c655cce1",
+      "name": "手持望远镜",
+      "category": "scene",
+      "prompt": "holding_binoculars",
+      "description": "角色用手拿着望远镜。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "980703c737e28d8fcbe5e20de2d4c37d",
+      "name": "手持手电筒",
+      "category": "scene",
+      "prompt": "holding_flashlight",
+      "description": "角色用手拿着手电筒。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "cdf813294a5c15ba623310aa9d357d6a",
+      "name": "手持麦克风",
+      "category": "scene",
+      "prompt": "holding_microphone",
+      "description": "角色用手拿着麦克风。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8663d93be8b106bc6529901ce2d7cc4b",
+      "name": "手持扩音器",
+      "category": "scene",
+      "prompt": "holding_megaphone",
+      "description": "角色用手拿着扩音器。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2b2c1167d9c4ee7e27b9f41acc144fe8",
+      "name": "手持食物",
+      "category": "scene",
+      "prompt": "holding_food",
+      "description": "角色用手拿着食物。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "76443ad077b56aed5a82c2912c6cc451",
+      "name": "手持饮料",
+      "category": "scene",
+      "prompt": "holding_drink",
+      "description": "角色用手拿着饮料。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b347e51a543ec9fcdba83a03adb577fb",
+      "name": "手持杯子",
+      "category": "scene",
+      "prompt": "holding_cup",
+      "description": "角色用手拿着杯子。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fa34c48b60a04ff41316b754d012e65b",
+      "name": "手持瓶子",
+      "category": "scene",
+      "prompt": "holding_bottle",
+      "description": "角色用手拿着瓶子。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "01b3149962bcce774bce443cbb9a7979",
+      "name": "手持罐子",
+      "category": "scene",
+      "prompt": "holding_can",
+      "description": "角色用手拿着罐子。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e3a499fe4e3be3978491cc2533139fef",
+      "name": "手持碗",
+      "category": "scene",
+      "prompt": "holding_bowl",
+      "description": "角色用手拿着碗。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "da9dc7413add8064e11e58ccbc3f9081",
+      "name": "手持盘子",
+      "category": "scene",
+      "prompt": "holding_plate",
+      "description": "角色用手拿着盘子。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "66428550e372ba1945f3a27ed19f6075",
+      "name": "手持茶托",
+      "category": "scene",
+      "prompt": "holding_saucer",
+      "description": "角色用手拿着茶托。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "19c7a9aaf90249c48ef48f0001ceea86",
+      "name": "手持托盘",
+      "category": "scene",
+      "prompt": "holding_tray",
+      "description": "角色用手拿着托盘。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d9c85d715d3e31a5f369046e47904ba9",
+      "name": "手持筷子",
+      "category": "scene",
+      "prompt": "holding_chopsticks",
+      "description": "角色用手拿着筷子。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b9dc8915e329dddba8981aa956ebe475",
+      "name": "手持叉子",
+      "category": "scene",
+      "prompt": "holding_fork",
+      "description": "角色用手拿着叉子。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "aaf79d8c05a6a4dd8dbc55e3225b7c3b",
+      "name": "手持勺子",
+      "category": "scene",
+      "prompt": "holding_spoon",
+      "description": "角色用手拿着勺子。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "46346e44992f3336aba95f7748eccdae",
+      "name": "手持叉勺",
+      "category": "scene",
+      "prompt": "holding_spork",
+      "description": "角色用手拿着叉勺。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6d7eb23fb60f5cd6d7cdf9316cfc03b5",
+      "name": "手持吸管",
+      "category": "scene",
+      "prompt": "holding_drinking_straw",
+      "description": "角色用手拿着吸管。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "cf8653ce63e800dd0224a5a72d46dc2e",
+      "name": "手持冰淇淋甜筒",
+      "category": "scene",
+      "prompt": "holding_ice_cream_cone",
+      "description": "角色用手拿着冰淇淋甜筒。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "284e87e9f450c20774557bd10f2f8c7b",
+      "name": "手持蛋",
+      "category": "scene",
+      "prompt": "holding_egg",
+      "description": "角色用手拿着蛋。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "820ec8cb8af56e8c9374f26a025d935e",
+      "name": "手持便当",
+      "category": "scene",
+      "prompt": "holding_bento",
+      "description": "角色用手拿着便当。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6a351cf83a3a459dcab7e974cdbf1282",
+      "name": "手持果汁盒",
+      "category": "scene",
+      "prompt": "holding_juice_box",
+      "description": "角色用手拿着果汁盒。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "92ccdd09451110daf2fe9149ac58eada",
+      "name": "手持牛奶盒",
+      "category": "scene",
+      "prompt": "holding_milk_carton",
+      "description": "角色用手拿着牛奶盒。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fd893b1066827504466bc41b14e59739",
+      "name": "手持茶壶",
+      "category": "scene",
+      "prompt": "holding_teapot",
+      "description": "角色用手拿着茶壶。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "50e0d62f4719898331c6ef1a22f3857e",
+      "name": "手持锅",
+      "category": "scene",
+      "prompt": "holding_cooking_pot",
+      "description": "角色用手拿着锅。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fe64f0ed85892b3d7361d6de9d0e1dab",
+      "name": "手持平底锅",
+      "category": "scene",
+      "prompt": "holding_frying_pan",
+      "description": "角色用手拿着平底锅。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a3a582784b73fd142ccf3ee637f86e7b",
+      "name": "手持锅铲",
+      "category": "scene",
+      "prompt": "holding_spatula",
+      "description": "角色用手拿着锅铲。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b7899efd46874899c81a829d3c4c819f",
+      "name": "手持汤勺",
+      "category": "scene",
+      "prompt": "holding_ladle",
+      "description": "角色用手拿着汤勺。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "aff3cad1d21a25e69c919833399e6ac9",
+      "name": "手持打蛋器",
+      "category": "scene",
+      "prompt": "holding_whisk",
+      "description": "角色用手拿着打蛋器。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "0cfc1cd381815e388a498dd5fd98b860",
+      "name": "手持夹子",
+      "category": "scene",
+      "prompt": "holding_tongs",
+      "description": "角色用手拿着夹子。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d49e88a5eaeffc7ad095f2bd5fb9a9ff",
+      "name": "手持包",
+      "category": "scene",
+      "prompt": "holding_bag",
+      "description": "角色用手拿着包。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4e716453ea6fa0f58b08ddddfe2a42c9",
+      "name": "手持篮子",
+      "category": "scene",
+      "prompt": "holding_basket",
+      "description": "角色用手拿着篮子。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "cbd7b217caf9e64095f7715b11ab212a",
+      "name": "手持盒子",
+      "category": "scene",
+      "prompt": "holding_box",
+      "description": "角色用手拿着盒子。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "cf722cf5d4769063228950010f0dae3a",
+      "name": "手持桶",
+      "category": "scene",
+      "prompt": "holding_bucket",
+      "description": "角色用手拿着桶。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "87345c2afd80d9fa7783ad9be52c745c",
+      "name": "手持扫帚",
+      "category": "scene",
+      "prompt": "holding_broom",
+      "description": "角色用手拿着扫帚。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fd02bd1c806772609facd34f5aa487ae",
+      "name": "手持刷子",
+      "category": "scene",
+      "prompt": "holding_brush",
+      "description": "角色用手拿着刷子。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "98cd33f8a7dfa705219017f8cfb3b7d6",
+      "name": "手持梳子",
+      "category": "scene",
+      "prompt": "holding_comb",
+      "description": "角色用手拿着梳子。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7b46fbb1de8bf9ec173202ef76607270",
+      "name": "手持发刷",
+      "category": "scene",
+      "prompt": "holding_hair_brush",
+      "description": "角色用手拿着发刷。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "908197eabbd9958e42efaa1cb5e53841",
+      "name": "手持吹风机",
+      "category": "scene",
+      "prompt": "holding_hair_dryer",
+      "description": "角色用手拿着吹风机。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "0d5dcb6a86fff3b860c2ab3487a4f5eb",
+      "name": "手持毛巾",
+      "category": "scene",
+      "prompt": "holding_towel",
+      "description": "角色用手拿着毛巾。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c20da33b75d4d1e96837db43f0b067c6",
+      "name": "手持毯子",
+      "category": "scene",
+      "prompt": "holding_blanket",
+      "description": "角色用手拿着毯子。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e684ba7b6f1c542063c500c45521e286",
+      "name": "手持枕头",
+      "category": "scene",
+      "prompt": "holding_pillow",
+      "description": "角色用手拿着枕头。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "929198bb52c3b80b4a3267b2bc1d0f64",
+      "name": "手持伞",
+      "category": "scene",
+      "prompt": "holding_umbrella",
+      "description": "角色用手拿着伞。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f1d86c35e0aa8e5c6e944cf27ef752ab",
+      "name": "手持扇子",
+      "category": "scene",
+      "prompt": "holding_fan",
+      "description": "角色用手拿着扇子。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c8bf54d6f7aaa412ed0a6e4244f9a565",
+      "name": "手持面具",
+      "category": "scene",
+      "prompt": "holding_mask",
+      "description": "角色用手拿着面具。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2d74180969fdc6c36441c5f920d5c1ad",
+      "name": "手持镜子",
+      "category": "scene",
+      "prompt": "holding_mirror",
+      "description": "角色用手拿着镜子。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "517ed17e2c63dbcb8894836401e8d814",
+      "name": "手持钥匙",
+      "category": "scene",
+      "prompt": "holding_key",
+      "description": "角色用手拿着钥匙。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d79d0116d586ac8580785d54d64c5efd",
+      "name": "手持钱包",
+      "category": "scene",
+      "prompt": "holding_wallet",
+      "description": "角色用手拿着钱包。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1c3cee4da850411f660e7dca33e13051",
+      "name": "手持钱",
+      "category": "scene",
+      "prompt": "holding_money",
+      "description": "角色用手拿着钱。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "19fc2efdce10f06a9812af0736bfc9c9",
+      "name": "手持硬币",
+      "category": "scene",
+      "prompt": "holding_coin",
+      "description": "角色用手拿着硬币。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "873f11b5521a16fd00ebe4759cbf24e3",
+      "name": "手持礼物",
+      "category": "scene",
+      "prompt": "holding_gift",
+      "description": "角色用手拿着礼物。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fc3c71cd86b19d6e1c553821768875f1",
+      "name": "手持气球",
+      "category": "scene",
+      "prompt": "holding_balloon",
+      "description": "角色用手拿着气球。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "86915f387e22d6cdc3d5e26e91b1dce4",
+      "name": "手持花",
+      "category": "scene",
+      "prompt": "holding_flower",
+      "description": "角色用手拿着花。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f20df15b4ee085ea8802877fbd7dc147",
+      "name": "手持花束",
+      "category": "scene",
+      "prompt": "holding_bouquet",
+      "description": "角色用手拿着花束。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fdcb56a8d3881ca65eba2f0e166cba25",
+      "name": "手持植物",
+      "category": "scene",
+      "prompt": "holding_plant",
+      "description": "角色用手拿着植物。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fef2a36befcd0dd027ee0411b0e61c9e",
+      "name": "手持花盆",
+      "category": "scene",
+      "prompt": "holding_flower_pot",
+      "description": "角色用手拿着花盆。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "82d161bba3795c3989e7a223d983c606",
+      "name": "手持叶子",
+      "category": "scene",
+      "prompt": "holding_leaf",
+      "description": "角色用手拿着叶子。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4979d04519036a89c25ab69b1a9e7145",
+      "name": "手持羽毛",
+      "category": "scene",
+      "prompt": "holding_feather",
+      "description": "角色用手拿着羽毛。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "45665cca479af49e5d8a929eff4b8fd6",
+      "name": "手持丝带",
+      "category": "scene",
+      "prompt": "holding_ribbon",
+      "description": "角色用手拿着丝带。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ca34487bdeb3e1b94416a7e4e88511d9",
+      "name": "手持首饰",
+      "category": "scene",
+      "prompt": "holding_jewelry",
+      "description": "角色用手拿着首饰。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "885b1219debded8e018ba876c0a6508a",
+      "name": "手持未穿衣物",
+      "category": "scene",
+      "prompt": "holding_unworn_clothes",
+      "description": "角色用手拿着未穿衣物。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "539b2142b67ca9e8abe98efc25249e85",
+      "name": "手持衣架",
+      "category": "scene",
+      "prompt": "holding_clothes_hanger",
+      "description": "角色用手拿着衣架。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2cd4eee0bf5d00c026339e825e37ee5e",
+      "name": "手持摘下的眼镜",
+      "category": "scene",
+      "prompt": "holding_removed_eyewear",
+      "description": "角色用手拿着摘下的眼镜。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d3b34a3b52ed9941178f1825892d0c5f",
+      "name": "手持耳机",
+      "category": "scene",
+      "prompt": "holding_headphones",
+      "description": "角色用手拿着耳机。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d08a08236646fc375bc697bd4f360cf3",
+      "name": "手持入耳式耳机",
+      "category": "scene",
+      "prompt": "holding_earphones",
+      "description": "角色用手拿着入耳式耳机。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1015705e3c19ee77b6449509b06f92ba",
+      "name": "手持锤子",
+      "category": "scene",
+      "prompt": "holding_hammer",
+      "description": "角色用手拿着锤子。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "46812629a991347ed2db363dbd01c069",
+      "name": "手持螺丝刀",
+      "category": "scene",
+      "prompt": "holding_screwdriver",
+      "description": "角色用手拿着螺丝刀。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9d09c95a04d755ea18ae876a5dfdc3a4",
+      "name": "手持扳手",
+      "category": "scene",
+      "prompt": "holding_wrench",
+      "description": "角色用手拿着扳手。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b97c531dabe56de4274ed4c601987530",
+      "name": "手持剪刀",
+      "category": "scene",
+      "prompt": "holding_scissors",
+      "description": "角色用手拿着剪刀。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ba7534db49240fd8f37e5c2bf87b0a73",
+      "name": "手持针",
+      "category": "scene",
+      "prompt": "holding_needle",
+      "description": "角色用手拿着针。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9b658095caa91b569efb19cdbc8e516d",
+      "name": "手持铲子",
+      "category": "scene",
+      "prompt": "holding_shovel",
+      "description": "角色用手拿着铲子。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2e914f7e779722e355ddb7bbf8766ad7",
+      "name": "手持镐",
+      "category": "scene",
+      "prompt": "holding_pickaxe",
+      "description": "角色用手拿着镐。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "882eba5ad7321e2c251a9aaace4dafaf",
+      "name": "手持长柄镰刀",
+      "category": "scene",
+      "prompt": "holding_scythe",
+      "description": "角色用手拿着长柄镰刀。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "353f17c2fce61e79c01deccf6020ad50",
+      "name": "手持斧头",
+      "category": "scene",
+      "prompt": "holding_axe",
+      "description": "角色用手拿着斧头。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "cdb17940436945c7eaa0be02e6a6c1e7",
+      "name": "手持电锯",
+      "category": "scene",
+      "prompt": "holding_chainsaw",
+      "description": "角色用手拿着电锯。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e4f73b0626d3788dbbef8c108e770727",
+      "name": "手持拖把",
+      "category": "scene",
+      "prompt": "holding_mop",
+      "description": "角色用手拿着拖把。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5d535ca4ecfde0affc9965f8394b8033",
+      "name": "手持掸子",
+      "category": "scene",
+      "prompt": "holding_duster",
+      "description": "角色用手拿着掸子。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c2ac74422a708d3ce1808a43cf4978c7",
+      "name": "手持浇水壶",
+      "category": "scene",
+      "prompt": "holding_watering_can",
+      "description": "角色用手拿着浇水壶。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "615ebf6529722614eae46fea0c30e4dc",
+      "name": "手持水管",
+      "category": "scene",
+      "prompt": "holding_hose",
+      "description": "角色用手拿着水管。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4c8cf59f0f79e9cdf21f47f6e03841f6",
+      "name": "手持鱼竿",
+      "category": "scene",
+      "prompt": "holding_fishing_rod",
+      "description": "角色用手拿着鱼竿。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d0996b207c8641a57d541bab92f1e8f1",
+      "name": "手持捕虫网",
+      "category": "scene",
+      "prompt": "holding_butterfly_net",
+      "description": "角色用手拿着捕虫网。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f1dbf71fe3f5938bd25af34a50fd2760",
+      "name": "手持绳子",
+      "category": "scene",
+      "prompt": "holding_rope",
+      "description": "角色用手拿着绳子。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "45862f50bdeb223670f42117d085b661",
+      "name": "手持链条",
+      "category": "scene",
+      "prompt": "holding_chain",
+      "description": "角色用手拿着链条。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b5084651bdf61a8fa316fca963519ca9",
+      "name": "手持牵引绳",
+      "category": "scene",
+      "prompt": "holding_leash",
+      "description": "角色用手拿着牵引绳。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "000fe65da021f931659cbf0201bab44c",
+      "name": "手持缰绳",
+      "category": "scene",
+      "prompt": "holding_reins",
+      "description": "角色用手拿着缰绳。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "71ab8f0e7f0ee84abd59e9870fc5220d",
+      "name": "手持船桨",
+      "category": "scene",
+      "prompt": "holding_oar",
+      "description": "角色用手拿着船桨。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "28eb9253c47a541c785205a480c6c002",
+      "name": "手持桨",
+      "category": "scene",
+      "prompt": "holding_paddle",
+      "description": "角色用手拿着桨。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "98e88262a9ee4bd7c4f4244cceb28488",
+      "name": "手持球拍",
+      "category": "scene",
+      "prompt": "holding_racket",
+      "description": "角色用手拿着球拍。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ee16e9bff93a117b937af3058b51d7b0",
+      "name": "手持网球拍",
+      "category": "scene",
+      "prompt": "holding_tennis_racket",
+      "description": "角色用手拿着网球拍。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a4ee43a3956fc1cf3e952d32913bc110",
+      "name": "手持高尔夫球杆",
+      "category": "scene",
+      "prompt": "holding_golf_club",
+      "description": "角色用手拿着高尔夫球杆。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "85af5fa2ebb3deb8fff3d55fdc6effd1",
+      "name": "手持棒球棒",
+      "category": "scene",
+      "prompt": "holding_baseball_bat",
+      "description": "角色用手拿着棒球棒。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3eccebeca2aa2539b56ccd37c4c0e756",
+      "name": "手持滑板",
+      "category": "scene",
+      "prompt": "holding_skateboard",
+      "description": "角色用手拿着滑板。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "16622434deb3c8ce3b1d02f67de9d279",
+      "name": "手持冲浪板",
+      "category": "scene",
+      "prompt": "holding_surfboard",
+      "description": "角色用手拿着冲浪板。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b8d9b2babc6f15334934f74b0514c843",
+      "name": "手持哑铃",
+      "category": "scene",
+      "prompt": "holding_dumbbell",
+      "description": "角色用手拿着哑铃。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d5e412dae7179da8775b1d85cf7580ce",
+      "name": "手持武器",
+      "category": "scene",
+      "prompt": "holding_weapon",
+      "description": "角色用手拿着武器。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4d701d5a498ba2bd0e356b54ed5f93bf",
+      "name": "手持剑",
+      "category": "scene",
+      "prompt": "holding_sword",
+      "description": "角色用手拿着剑。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "751b6b447a04d55549c34d7ad858ebad",
+      "name": "手持刀",
+      "category": "scene",
+      "prompt": "holding_knife",
+      "description": "角色用手拿着刀。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "664448a64851e8a4a9ecce22ea141ee9",
+      "name": "手持弓",
+      "category": "scene",
+      "prompt": "holding_bow_(weapon)",
+      "description": "角色用手拿着弓。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9ccf3038a1b0be07ce2e0f0238a6adb6",
+      "name": "手持箭",
+      "category": "scene",
+      "prompt": "holding_arrow",
+      "description": "角色用手拿着箭。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "49bc1dc83571716fdc58448ab90ff7f2",
+      "name": "手持盾牌",
+      "category": "scene",
+      "prompt": "holding_shield",
+      "description": "角色用手拿着盾牌。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "81cbe40e5d07d1f3ec2e97f10e4e967c",
+      "name": "手持法杖 / 长杖",
+      "category": "scene",
+      "prompt": "holding_staff",
+      "description": "角色用手拿着法杖 / 长杖。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d721f9e37efdc701ed99d3f27c5e4f6b",
+      "name": "手持魔杖",
+      "category": "scene",
+      "prompt": "holding_wand",
+      "description": "角色用手拿着魔杖。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "63df4b28ff101e4acc1eba45a6246baa",
+      "name": "手持长枪",
+      "category": "scene",
+      "prompt": "holding_spear",
+      "description": "角色用手拿着长枪。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "31e535f2e9f93ffc45026bd15bd8092c",
+      "name": "手持枪械",
+      "category": "scene",
+      "prompt": "holding_gun",
+      "description": "角色用手拿着枪械。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5a57c7b0c559545f83f49e61d54e15f8",
+      "name": "手持步枪",
+      "category": "scene",
+      "prompt": "holding_rifle",
+      "description": "角色用手拿着步枪。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a78d08cafd1d23d71251e54abbff43a4",
+      "name": "手持手枪",
+      "category": "scene",
+      "prompt": "holding_pistol",
+      "description": "角色用手拿着手枪。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fb7876c18d155479d98dedda51295aaf",
+      "name": "手持水枪",
+      "category": "scene",
+      "prompt": "holding_water_gun",
+      "description": "角色用手拿着水枪。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "14172e87c77b5996af20e4323944158a",
+      "name": "手持鞭子",
+      "category": "scene",
+      "prompt": "holding_whip",
+      "description": "角色用手拿着鞭子。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "398cd08b662d522633f7445ce80cf2b3",
+      "name": "双持",
+      "category": "scene",
+      "prompt": "dual_wielding",
+      "description": "左右手分别持有武器或物体。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c2de4976f6799b1d8e750f9a0ac03fdb",
+      "name": "挥持武器",
+      "category": "scene",
+      "prompt": "wielding",
+      "description": "以可使用、攻击的姿态握持武器。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f1e101cb9757f9bcd188eb72c13bd3e6",
+      "name": "挥舞 / 炫示武器",
+      "category": "scene",
+      "prompt": "brandishing",
+      "description": "明显挥舞或展示手中的武器。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7c1539415dff0c2c27843dfab93f027e",
+      "name": "瞄准",
+      "category": "scene",
+      "prompt": "aiming",
+      "description": "用武器或器具对准目标。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "af8e07f88979aada249fd1691fda0cde",
+      "name": "拔出武器",
+      "category": "scene",
+      "prompt": "drawing_weapon",
+      "description": "正在把武器从收纳位置拔出。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "bcfc29cac44e89fb9abbf88fcdbfcb0a",
+      "name": "收刀入鞘",
+      "category": "scene",
+      "prompt": "sheathing",
+      "description": "正在把刀剑等收入鞘中。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3a665a02dd2858916af354f1d419bab4",
+      "name": "拔刀出鞘",
+      "category": "scene",
+      "prompt": "unsheathing",
+      "description": "正在从鞘中拔出刀剑等武器。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1e9ed693c325a19c00bb5d7ce7c2a5fe",
+      "name": "手持动物",
+      "category": "scene",
+      "prompt": "holding_animal",
+      "description": "角色用手拿着动物。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "25e66e04c3db5672974e6f430c3fd911",
+      "name": "手持生物",
+      "category": "scene",
+      "prompt": "holding_creature",
+      "description": "角色用手拿着生物。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3e3cd124f4d025b9f9e91ffa641a0fbb",
+      "name": "手持宝可梦",
+      "category": "scene",
+      "prompt": "holding_pokemon",
+      "description": "角色用手拿着宝可梦。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4ace914e5f6bd24d6fc12d2a0f947582",
+      "name": "手持人偶",
+      "category": "scene",
+      "prompt": "holding_doll",
+      "description": "角色用手拿着人偶。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8b0a5fb37f43d983e0e842589a1d1908",
+      "name": "手持毛绒玩具",
+      "category": "scene",
+      "prompt": "holding_stuffed_toy",
+      "description": "角色用手拿着毛绒玩具。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "28dbf2ebc258c187c02ee0b45a423c75",
+      "name": "手持玩具",
+      "category": "scene",
+      "prompt": "holding_toy",
+      "description": "角色用手拿着玩具。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "0a4577033d6c4ab3d410b7044bc48c5a",
+      "name": "手持头骨",
+      "category": "scene",
+      "prompt": "holding_skull",
+      "description": "角色用手拿着头骨。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "eb6b7851271c573f1d841827ec5de091",
+      "name": "手持骨头",
+      "category": "scene",
+      "prompt": "holding_bone",
+      "description": "角色用手拿着骨头。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3c0a387728bf4a8ade20d6d37b603363",
+      "name": "手持心形物",
+      "category": "scene",
+      "prompt": "holding_heart",
+      "description": "角色用手拿着心形物。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7c979b6ad181f5f5e8af3635d98f4aee",
+      "name": "手持球体 / 宝珠",
+      "category": "scene",
+      "prompt": "holding_orb",
+      "description": "角色用手拿着球体 / 宝珠。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3318089a2879dc6635cb3ad093015d9c",
+      "name": "手持宝石",
+      "category": "scene",
+      "prompt": "holding_gem",
+      "description": "角色用手拿着宝石。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "0a9aa5d079f2d6487352b4dd6ff938e5",
+      "name": "手持星形物",
+      "category": "scene",
+      "prompt": "holding_star",
+      "description": "角色用手拿着星形物。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1dbb2a68ee3d98e1405b366e55406a51",
+      "name": "手持蜡烛",
+      "category": "scene",
+      "prompt": "holding_candle",
+      "description": "角色用手拿着蜡烛。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "49a56bc30fcd1485d5923cf896ac5ba5",
+      "name": "手持灯笼",
+      "category": "scene",
+      "prompt": "holding_lantern",
+      "description": "角色用手拿着灯笼。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "17487f50a4524b22e6b3d3e452709846",
+      "name": "手持荧光棒",
+      "category": "scene",
+      "prompt": "holding_glowstick",
+      "description": "角色用手拿着荧光棒。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5ced18b0af701660a90836a790de0891",
+      "name": "手持旗帜",
+      "category": "scene",
+      "prompt": "holding_flag",
+      "description": "角色用手拿着旗帜。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9f7ab02b356392b7f291d22aedda289a",
+      "name": "手持标牌",
+      "category": "scene",
+      "prompt": "holding_sign",
+      "description": "角色用手拿着标牌。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "58e4b6f1199482ee275dc6386aef56df",
+      "name": "手持奖杯",
+      "category": "scene",
+      "prompt": "holding_trophy",
+      "description": "角色用手拿着奖杯。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ce42f458a8bb7656c65bea1101e16d06",
+      "name": "手持王冠",
+      "category": "scene",
+      "prompt": "holding_crown",
+      "description": "角色用手拿着王冠。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "892c4b14ca7d5562ca7c6684065eaa75",
+      "name": "手持权杖",
+      "category": "scene",
+      "prompt": "holding_scepter",
+      "description": "角色用手拿着权杖。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "244f43aa1c69a5a2369fbd07f1a16b8f",
+      "name": "手持十字架",
+      "category": "scene",
+      "prompt": "holding_cross",
+      "description": "角色用手拿着十字架。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4eb3167cd628f2b63b436ea7ea2f83b8",
+      "name": "手持御札",
+      "category": "scene",
+      "prompt": "holding_ofuda",
+      "description": "角色用手拿着御札。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2799c5fd3ae824774261eb6a05c32a05",
+      "name": "手持精灵球",
+      "category": "scene",
+      "prompt": "holding_poke_ball",
+      "description": "角色用手拿着精灵球。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9ce332de2024273c4cf28ece5d4c1cde",
+      "name": "投掷",
+      "category": "scene",
+      "prompt": "throwing",
+      "description": "把物体从手中投出去。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "90c97f163c124f7c52a912bc8b22c5ae",
+      "name": "接住",
+      "category": "scene",
+      "prompt": "catching",
+      "description": "用手接住飞来或落下的物体。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "bb1bc38d596775c558dca2852685e9d0",
+      "name": "抛起",
+      "category": "scene",
+      "prompt": "tossing",
+      "description": "轻抛或向上抛动物体。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f27e588b5a119755eb0fbd6bb986b3c2",
+      "name": "拉",
+      "category": "scene",
+      "prompt": "pulling",
+      "description": "拉动物体使其朝自己移动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "362c3498026f2098459efeb8e3defdf7",
+      "name": "推",
+      "category": "scene",
+      "prompt": "pushing",
+      "description": "推物体使其远离自己。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4ec5df6f657c5349f6e741edb86c9afc",
+      "name": "拖拽",
+      "category": "scene",
+      "prompt": "dragging",
+      "description": "拖着物体沿地面移动。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d79d09d92df827c9b10a308a87a5f444",
+      "name": "抬起",
+      "category": "scene",
+      "prompt": "lifting",
+      "description": "把物体向上抬起。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "53a8a15d9fce4dcb24ded6d71a83e75f",
+      "name": "放低",
+      "category": "scene",
+      "prompt": "lowering",
+      "description": "把物体向下放低。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "47730b1a63b9763dc414690a853dfbcd",
+      "name": "举起",
+      "category": "scene",
+      "prompt": "raising",
+      "description": "把物体举高。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7d773ea43f9cc9a4ab3d2ca27e2f0e69",
+      "name": "关闭",
+      "category": "scene",
+      "prompt": "closing",
+      "description": "正在把物体关闭。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "94e8a85cc5a3963091c989f187cf7323",
+      "name": "转动",
+      "category": "scene",
+      "prompt": "turning",
+      "description": "正在旋转或转动物体。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ebf8ee2a404302870a6ae6d7342490b5",
+      "name": "按压",
+      "category": "scene",
+      "prompt": "pressing",
+      "description": "用手对物体施加按压力。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ce5dc5f38d8327001a19772de8f223b1",
+      "name": "戳",
+      "category": "scene",
+      "prompt": "poking",
+      "description": "用手指或细长物体戳碰目标。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2bba9900226a185b1d1e93856600ba2f",
+      "name": "轻敲",
+      "category": "scene",
+      "prompt": "tapping",
+      "description": "用手指轻轻敲击物体。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "669c4586bf4967d382d6be7094720f34",
+      "name": "触碰",
+      "category": "scene",
+      "prompt": "touching",
+      "description": "用手接触物体表面。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7e76a377d2ff9c4ac17d1bd77b67a39e",
+      "name": "挤压",
+      "category": "scene",
+      "prompt": "squeezing",
+      "description": "用手挤压物体。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "26eaf3a66b74f29e71ae77a555ea3824",
+      "name": "捏",
+      "category": "scene",
+      "prompt": "pinching",
+      "description": "用手指捏住物体。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "abc9244d29dce9ea32fe116d1d25ad16",
+      "name": "粉色主题",
+      "category": "scene",
+      "prompt": "pink_theme",
+      "description": "画面整体以粉色为主色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8bb023f7dc5231b6fe2a5711fa2b3dc8",
+      "name": "红色主题",
+      "category": "scene",
+      "prompt": "red_theme",
+      "description": "画面整体以红色为主色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9f5604ef91d6a43d6de7b100bd46f85b",
+      "name": "橙色主题",
+      "category": "scene",
+      "prompt": "orange_theme",
+      "description": "画面整体以橙色为主色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "96e849f0a17a6e2a949a5c9ea240c7d4",
+      "name": "棕色主题",
+      "category": "scene",
+      "prompt": "brown_theme",
+      "description": "画面整体以棕色为主色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "303444137c0fd83ddff0a66e830aa48d",
+      "name": "黄色主题",
+      "category": "scene",
+      "prompt": "yellow_theme",
+      "description": "画面整体以黄色为主色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e933d65745a9a9b5db5ae8b6b0783e53",
+      "name": "绿色主题",
+      "category": "scene",
+      "prompt": "green_theme",
+      "description": "画面整体以绿色为主色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6db1883ada7a498bc0f362bfa19f5992",
+      "name": "水青色主题",
+      "category": "scene",
+      "prompt": "aqua_theme",
+      "description": "画面整体以青蓝或水青色为主色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "250918a6684735d961e8464bca2f3e38",
+      "name": "蓝色主题",
+      "category": "scene",
+      "prompt": "blue_theme",
+      "description": "画面整体以蓝色为主色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "752ccc91a5113f022d149969890d57aa",
+      "name": "紫色主题",
+      "category": "scene",
+      "prompt": "purple_theme",
+      "description": "画面整体以紫色为主色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c9f1486f741abe25f177dff2a2738aa9",
+      "name": "黑色主题",
+      "category": "scene",
+      "prompt": "black_theme",
+      "description": "画面整体以黑色为主色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7003d2007689b7c534cdc8d25c652023",
+      "name": "灰色主题",
+      "category": "scene",
+      "prompt": "grey_theme",
+      "description": "画面整体以灰色为主色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3be99708a380144deda2ddcd632f0677",
+      "name": "白色主题",
+      "category": "scene",
+      "prompt": "white_theme",
+      "description": "画面整体以白色为主色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "70ef6113adf8131523713bd62389f906",
+      "name": "单色画",
+      "category": "scene",
+      "prompt": "monochrome",
+      "description": "主要用一种色相及其明暗变化。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b9cbe12ad46f84a5cd8167ac8bc4c0e2",
+      "name": "灰度 / 黑白灰",
+      "category": "scene",
+      "prompt": "greyscale",
+      "description": "只有黑白灰，没有彩色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "dc0d6abc56dd94ca2b75dda7ba5eabb8",
+      "name": "彩色背景灰度主体",
+      "category": "scene",
+      "prompt": "greyscale_with_colored_background",
+      "description": "主体是灰度，背景保留彩色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e4608ef60c5ab78e55d9a8b6204bd2c0",
+      "name": "单色背景",
+      "category": "scene",
+      "prompt": "monochrome_background",
+      "description": "背景用单一色调，主体可以正常上色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "dccba1fd1b3c32955aa58747055f48be",
+      "name": "强调色 / 点色",
+      "category": "scene",
+      "prompt": "spot_color",
+      "description": "大部分低彩或无彩，只用少量颜色突出重点。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "288ba16a9725892b85124e7347169cf0",
+      "name": "多重单色",
+      "category": "scene",
+      "prompt": "multiple_monochrome",
+      "description": "多个区域或人物各自使用不同的单色色调。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d7e1f23dfbf925c992d91c124ddcaf67",
+      "name": "低饱和柔和色",
+      "category": "scene",
+      "prompt": "muted_colors",
+      "description": "颜色压灰、不鲜艳。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2254824bda6f4d791d3c44ffddabacd6",
+      "name": "淡色调",
+      "category": "scene",
+      "prompt": "pale_colors",
+      "description": "颜色很浅，整体接近白色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "57c094be35f79911cee07e591a1c4aec",
+      "name": "高饱和背景",
+      "category": "scene",
+      "prompt": "saturated_background",
+      "description": "背景颜色特别鲜艳浓烈。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "eb79d2b8fbf4193fab87e584df242d23",
+      "name": "分割配色",
+      "category": "scene",
+      "prompt": "split_theme",
+      "description": "画面明显分成两种或多种不同色调区域。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9de26f1651f63f14492a18f810cba332",
+      "name": "图站配色",
+      "category": "scene",
+      "prompt": "imageboard_colors",
+      "description": "用图站页面色做背景，常做出融进网页或假透明的感觉。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d08650f7900921f05b20819aa9295af0",
+      "name": "色相偏移",
+      "category": "scene",
+      "prompt": "hue_shifting",
+      "description": "同一物体的明暗区域会往不同色相偏移，而不只是变亮变暗。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "bd58b33c66ad33088311268af4f7ff1b",
+      "name": "多主题色",
+      "category": "scene",
+      "prompt": "multiple_theme_colors",
+      "description": "画面同时明确使用多种主题色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a69ac50537e2d8d4693da0b574bd7a4c",
+      "name": "类似色配色",
+      "category": "scene",
+      "prompt": "analogous_colors",
+      "description": "主要使用色轮上相邻的颜色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "0e80b0fc0f51e1a3297ccd0777ff9597",
+      "name": "色板 / 配色条",
+      "category": "scene",
+      "prompt": "color_guide",
+      "description": "画面里直接放出本图使用的颜色色块或色条。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f7cb1750f2d136888ccb9d1d6f64c369",
+      "name": "色彩流失",
+      "category": "scene",
+      "prompt": "color_drain",
+      "description": "人物或分镜突然变成黑白灰来表现强烈情绪反应。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b537c0be4703e9458b0042076dcf24ca",
+      "name": "同色关联",
+      "category": "scene",
+      "prompt": "color_connection",
+      "description": "用相同主题色把人物或物体联系、分组起来。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fb6723d223299117c20fd2207e7387ac",
+      "name": "色彩呼应",
+      "category": "scene",
+      "prompt": "color_coordination",
+      "description": "人物或物体的颜色相互匹配，形成配套或对称感。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "87b4aa7c69f96096cb32d09380944eae",
+      "name": "颜色编码",
+      "category": "scene",
+      "prompt": "color-coded",
+      "description": "一组角色或对象分别用自己的代表色来区分。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "61004e0fc13d8aef118c935a6f41946f",
+      "name": "调色盘替换",
+      "category": "scene",
+      "prompt": "palette_swap",
+      "description": "同一角色或物体造型不变，只把整体配色换掉。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ed8d4cb249f8c781a3abc7f9dfcb90be",
+      "name": "配色互换",
+      "category": "scene",
+      "prompt": "color_switch",
+      "description": "角色服装样式不变，但把彼此的颜色方案交换。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "35e3572f6d71247e7f1e0e078451de68",
+      "name": "彩虹顺序",
+      "category": "scene",
+      "prompt": "rainbow_order",
+      "description": "颜色按红橙黄绿青蓝紫等彩虹顺序排列。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "465b8ba783105d78a1e4dc31c9ff02cf",
+      "name": "渐变滤镜",
+      "category": "scene",
+      "prompt": "gradient_filter",
+      "description": "整张图叠一层随位置渐变的颜色或明暗滤镜。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "112d98585c215156e4f85e3f8e09642f",
+      "name": "反相色",
+      "category": "scene",
+      "prompt": "inverted_colors",
+      "description": "把颜色像底片一样反转成反相效果。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "83c55bd98125bf436588ee6083921589",
+      "name": "色差 / 彩边",
+      "category": "scene",
+      "prompt": "chromatic_aberration",
+      "description": "物体边缘出现红蓝等颜色错位。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "40431364f871018fa1419ab388eb7b99",
+      "name": "强烈色差",
+      "category": "scene",
+      "prompt": "heavy_chromatic_aberration",
+      "description": "色差错位很重，红蓝或彩边非常明显。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1646361156a9fd037bd727f0ec3970b8",
+      "name": "虹彩",
+      "category": "scene",
+      "prompt": "iridescent",
+      "description": "表面出现随角度或光线变化的彩虹色泽。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "69195e5556fd9ce8875058b9e18df688",
+      "name": "彩线勾边",
+      "category": "scene",
+      "prompt": "color_trace",
+      "description": "线稿颜色贴近相邻色块，让线条融进上色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fb4a488c3c62accbd1e82a5b588c566a",
+      "name": "渐混 / 柔和混色",
+      "category": "scene",
+      "prompt": "blending",
+      "description": "颜色或明暗之间平滑过渡，没有明显硬边。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "30f489b7b17b905ec074d75c15c83809",
+      "name": "顶光",
+      "category": "scene",
+      "prompt": "overlighting",
+      "description": "光从上方照下，脸和身体下侧更容易变暗。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "320422eaa3ccf012b7f2ead10a28aa4e",
+      "name": "侧光",
+      "category": "scene",
+      "prompt": "sidelighting",
+      "description": "光从左或右侧照来，一侧亮一侧暗。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b5b2396f2b3b6b88bab8f50b25da8e83",
+      "name": "底光",
+      "category": "scene",
+      "prompt": "underlighting",
+      "description": "光从下方向上照，常有诡异或戏剧感。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "622e14f497eebfb2fc10889e14087458",
+      "name": "聚光灯",
+      "category": "scene",
+      "prompt": "spotlight",
+      "description": "一束集中的光只照亮目标区域。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5c8f5a72d4f3e6fd551b6d900aad82ee",
+      "name": "光束 / 光线",
+      "category": "scene",
+      "prompt": "light_rays",
+      "description": "能明显看到一束束传播中的光。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f3932bdead1b4a700dc4c5afecd49ea0",
+      "name": "阳光束",
+      "category": "scene",
+      "prompt": "sunbeam",
+      "description": "从太阳方向射入、清晰可见的光束。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d32e79967d7a564394d4900e5d4e35fb",
+      "name": "昏暗照明",
+      "category": "scene",
+      "prompt": "dim_lighting",
+      "description": "有光但很弱，场景没有完全黑掉。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "747a3cd6d17a8c4989dd8739574c3203",
+      "name": "月光",
+      "category": "scene",
+      "prompt": "moonlight",
+      "description": "场景主要由月亮的冷光照亮。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5525966d21c89d300e0a4746cdf63c2b",
+      "name": "阳光",
+      "category": "scene",
+      "prompt": "sunlight",
+      "description": "场景明显被太阳光照亮。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1e86a0d58c7cbd7b51e9847d7085a5c4",
+      "name": "缝隙光",
+      "category": "scene",
+      "prompt": "crack_of_light",
+      "description": "黑暗环境里从门缝等小缝隙透进一条光。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "32d6faef3b698c448ac86e97f65ef46f",
+      "name": "斑驳阳光",
+      "category": "scene",
+      "prompt": "dappled_sunlight",
+      "description": "阳光被树叶等遮挡后形成碎片状明暗光斑。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5dbbfc3718e1f70c985450eb5bd15328",
+      "name": "折射",
+      "category": "scene",
+      "prompt": "refraction",
+      "description": "光穿过玻璃、水等后方向改变，产生折弯或镜片感。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7eb80908ad72c568fd6f47f13d011200",
+      "name": "明暗对照",
+      "category": "scene",
+      "prompt": "chiaroscuro",
+      "description": "用很强的亮暗反差塑造戏剧化体积和氛围。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7e15b9bad3a3a1c48342b256d0d25c2f",
+      "name": "枪口火光",
+      "category": "scene",
+      "prompt": "muzzle_flash",
+      "description": "开火瞬间枪口爆出的短暂强光。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4f87f7013e7f80d14d285d2ccb4c24f5",
+      "name": "次表面散射",
+      "category": "scene",
+      "prompt": "subsurface_scattering",
+      "description": "光进入皮肤等半透明材质后在内部散开，让薄处和边缘透出柔和的亮色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4052d80e2d14a0f645a3cf849da4370b",
+      "name": "紫外线光",
+      "category": "scene",
+      "prompt": "ultraviolet_light",
+      "description": "画面表现紫外线照明，常带紫蓝色或荧光发亮的感觉。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1b24efefd7617a52bcc1704607042544",
+      "name": "早晨光线",
+      "category": "scene",
+      "prompt": "morning",
+      "description": "早晨的自然光氛围。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "cb7f8e2aeedef9a6f812e3d7d4a2bcee",
+      "name": "黎明",
+      "category": "scene",
+      "prompt": "dawn",
+      "description": "太阳升起前后、天刚亮时的光线。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "612bdf55d96cc5f0d7fae9d60f608059",
+      "name": "暮光 / 曙暮光",
+      "category": "scene",
+      "prompt": "twilight",
+      "description": "日出前或日落后的柔暗过渡光。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "79c1af31badcb61f662c0618a0c5b78f",
+      "name": "火焰",
+      "category": "scene",
+      "prompt": "fire",
+      "description": "火焰提供橙红色、跳动的局部光。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "bd7e69fdd2221bc023552c823793672d",
+      "name": "余烬 / 火星",
+      "category": "scene",
+      "prompt": "embers",
+      "description": "燃烧后的红亮小火点提供微光。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9841947120d5c69811224bb2df4f2f5f",
+      "name": "星星",
+      "category": "scene",
+      "prompt": "star_(sky)",
+      "description": "天空中的星体作为夜景亮点或弱光源。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "268025abb4d40350802e6064e3edc609",
+      "name": "舞台灯",
+      "category": "scene",
+      "prompt": "stage_lights",
+      "description": "舞台上的多束强光或彩灯。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f8289ef2c75c02df9842b4a2521fbf16",
+      "name": "顶灯",
+      "category": "scene",
+      "prompt": "ceiling_light",
+      "description": "安装在天花板上的室内灯。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5d51cfe57c0017d40288a732b76d7850",
+      "name": "吊灯 / 枝形吊灯",
+      "category": "scene",
+      "prompt": "chandelier",
+      "description": "悬挂在顶部的装饰性灯具。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "0f16e72b18137c084ff0b82ae89439b0",
+      "name": "路灯柱",
+      "category": "scene",
+      "prompt": "lamppost",
+      "description": "街道上的立式路灯。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "eb29507b3f58c2ddb6cad0401dc2b43f",
+      "name": "烛光",
+      "category": "scene",
+      "prompt": "candlelight",
+      "description": "蜡烛发出的暖色弱光。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "db02de5a7a44abd79a2f8767ee066c17",
+      "name": "荧光棒",
+      "category": "scene",
+      "prompt": "glowstick",
+      "description": "荧光棒发出的彩色自发光。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ab6e981bdfde03fd4777fd424c2161a3",
+      "name": "火把",
+      "category": "scene",
+      "prompt": "torch",
+      "description": "手持火把发出的火焰光。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "57a326f02b5aeee4adc01e862875494d",
+      "name": "手电筒",
+      "category": "scene",
+      "prompt": "flashlight",
+      "description": "手电形成方向明确的小范围光束。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "36cfaeb5caa1a90b29b489bcfccd2da1",
+      "name": "灯笼 / 提灯",
+      "category": "scene",
+      "prompt": "lantern",
+      "description": "可携带或悬挂的灯笼光源。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d3483c1393436eb474823ead92b1fe44",
+      "name": "木制灯笼",
+      "category": "scene",
+      "prompt": "wooden_lantern",
+      "description": "木框灯笼发出的柔和灯光。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9012aab3829ebb6297cbf20455692060",
+      "name": "灯",
+      "category": "scene",
+      "prompt": "lamp",
+      "description": "普通室内灯具作为光源。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a13386796d80e24445244ae48e13b70d",
+      "name": "壁灯",
+      "category": "scene",
+      "prompt": "wall_lamp",
+      "description": "安装在墙上的灯。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "453de6600e26d7f621ba55be3fc57609",
+      "name": "台灯",
+      "category": "scene",
+      "prompt": "desk_lamp",
+      "description": "桌面台灯形成局部照明。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d372adb153460dc61a47cffe5ccb1662",
+      "name": "油灯",
+      "category": "scene",
+      "prompt": "oil_lamp",
+      "description": "燃油灯发出的暖色火光。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "be79134a542f3d041f52b944c8dae6c1",
+      "name": "落地灯",
+      "category": "scene",
+      "prompt": "floor_lamp",
+      "description": "立在地面上的高脚灯具，用来提供室内局部照明。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d00995314170e641feeeee89da3effa1",
+      "name": "泛光灯",
+      "category": "scene",
+      "prompt": "floodlights",
+      "description": "用强光大范围照亮场景的灯，常见于舞台、场馆或户外。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e5139073fc00140d44d698349782650e",
+      "name": "发光头饰",
+      "category": "scene",
+      "prompt": "glowing_headgear",
+      "description": "帽子、头盔或头饰本身会发光，形成明显的局部亮光。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9111d5dbb6a722059fe7b6c29d730bba",
+      "name": "阴凉 / 遮光",
+      "category": "scene",
+      "prompt": "shade",
+      "description": "主体处在被挡住直射光的阴影区域。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9b7139a71ca7450de16757b6c8be7e33",
+      "name": "树荫",
+      "category": "scene",
+      "prompt": "tree_shade",
+      "description": "树冠遮光形成的大块阴影。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "96f0534c9a0bb3ae4e4f0aa75fd5c043",
+      "name": "阴影",
+      "category": "scene",
+      "prompt": "shadow",
+      "description": "物体挡光后形成明确的暗部或投影。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "34495a95cab928f5ed0659d99351a3f6",
+      "name": "彩色阴影",
+      "category": "scene",
+      "prompt": "colored_shadow",
+      "description": "阴影不是普通灰黑，而带明显颜色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7e843743db3aed1d2ea865f8feba1e8c",
+      "name": "窗影",
+      "category": "scene",
+      "prompt": "window_shadow",
+      "description": "窗框或窗格投下的规则阴影。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "29f24081761107d43cb7efd51fc0fd3e",
+      "name": "黑暗",
+      "category": "scene",
+      "prompt": "darkness",
+      "description": "环境几乎没有光，大片区域接近全黑。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9d41e4e56d4454bcbad839e3ffa927e1",
+      "name": "透视剪影",
+      "category": "scene",
+      "prompt": "see-through_silhouette",
+      "description": "黑暗剪影里还能隐约看到内部细节或后方图像。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d557b3826fe55300ad56639c7d8be0b8",
+      "name": "荷兰角/倾斜构图",
+      "category": "scene",
+      "prompt": "dutch_angle",
+      "description": "镜头歪着拍，整个画面斜向一边。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7522c4209bc014d9c5c0f35d553af86b",
+      "name": "俯视/俯拍",
+      "category": "scene",
+      "prompt": "from_above",
+      "description": "镜头从角色头顶上方往下拍。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "bb28bba1be5c16006895b2317e3f23c0",
+      "name": "背面视角",
+      "category": "scene",
+      "prompt": "from_behind",
+      "description": "镜头在角色身后，拍她的后背。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fd7215e65670caf02803739ba065c676",
+      "name": "仰视/仰拍",
+      "category": "scene",
+      "prompt": "from_below",
+      "description": "镜头从角色脚边下方往上拍。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7f56ed63b59ad7f78ab3e3cabe0db453",
+      "name": "侧面视角",
+      "category": "scene",
+      "prompt": "from_side",
+      "description": "镜头从角色正侧面拍过去。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e97b69a2bf06fea3c2e0484448eeab62",
+      "name": "正面直拍",
+      "category": "scene",
+      "prompt": "straight-on",
+      "description": "镜头正对角色脸平视拍摄。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c619d6468f00f949b47ea1d704299783",
+      "name": "横躺构图",
+      "category": "scene",
+      "prompt": "sideways",
+      "description": "角色或整个画面横向水平摆放。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3920579c2a5d0ba01c233c15bb2f99eb",
+      "name": "颠倒/倒立",
+      "category": "scene",
+      "prompt": "upside-down",
+      "description": "画面上下完全倒过来拍。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8ab872eda308fd2ca08bd8788ae3fdb0",
+      "name": "侧脸",
+      "category": "scene",
+      "prompt": "profile",
+      "description": "只拍角色的侧面轮廓。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "cfa5bccacb4b222c562d16adcfda7213",
+      "name": "多人侧脸",
+      "category": "scene",
+      "prompt": "group_profile",
+      "description": "多个角色并排一起拍侧面。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4254a45cbf743a792df03d6248a02204",
+      "name": "第一人称视角",
+      "category": "scene",
+      "prompt": "pov",
+      "description": "画面里通常会出现观察者身体的一部分。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f265048ca7d10594129b859188b69793",
+      "name": "女性视角",
+      "category": "scene",
+      "prompt": "female_pov",
+      "description": "画面的观察者是一名女性",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4e3a8660b9e4d5e5f4633b711d853391",
+      "name": "第一人称双手",
+      "category": "scene",
+      "prompt": "pov_hands",
+      "description": "画面中有观察者的双手",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a26ac3a5f4ddec97b8940a44696504cc",
+      "name": "第一人称腿部",
+      "category": "scene",
+      "prompt": "pov_legs",
+      "description": "画面中有观察者的双腿",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fb046a704dab39fd002814b7f49b9383",
+      "name": "第一人称胯下",
+      "category": "scene",
+      "prompt": "pov_crotch",
+      "description": "画面中有观察者的跨",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8106d969cc93f74324b04ccd683b1c8f",
+      "name": "第一人称胸口",
+      "category": "scene",
+      "prompt": "pov_breasts",
+      "description": "画面中有观察者的胸口",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6b1f9e248cf08f0a5c782beec6e0ca85",
+      "name": "第一人称影子",
+      "category": "scene",
+      "prompt": "pov_shadow",
+      "description": "画面中是观察者的影子",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a1586cabf44399239d22e052bc4b8a94",
+      "name": "穿衣影子梗",
+      "category": "scene",
+      "prompt": "dressed_shadow_(meme)",
+      "description": "添加衣服描述词可以做出衣服脱光的效果",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d4029c2a7f737c45261095e6e93ce9e2",
+      "name": "眼镜视角",
+      "category": "scene",
+      "prompt": "eyewear_view",
+      "description": "透过观察者的眼镜镜片看出去",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "010bdbbb126d9920535dd82cb9692fec",
+      "name": "猫眼/小孔视角",
+      "category": "scene",
+      "prompt": "pov_peephole",
+      "description": "从门缝或猫眼小孔里往外看角色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f677d1da66162d3aa25dfa9831f36c02",
+      "name": "隔床视角",
+      "category": "scene",
+      "prompt": "pov_across_bed",
+      "description": "隔着床从这头看对面躺着的人。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c40c623dfd196266bdd1f578fff3b07f",
+      "name": "隔桌视角",
+      "category": "scene",
+      "prompt": "pov_across_table",
+      "description": "隔着桌子和角色面对面坐着。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7c9a7e2ad95ee20f8e87ff59a2d0909a",
+      "name": "约会视角",
+      "category": "scene",
+      "prompt": "pov_dating",
+      "description": "模拟和角色约会时面对面的第一人称。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fa7a8c0945580ee3d161002f4e717663",
+      "name": "门口视角",
+      "category": "scene",
+      "prompt": "pov_doorway",
+      "description": "站在门口看角色开门迎接你。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "98b800fe9ad6d66e6d4ec0d9c073bda9",
+      "name": "腿间视角",
+      "category": "scene",
+      "prompt": "view_between_legs",
+      "description": "角色分开腿，镜头从腿缝之间看出去。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "13813decbbf84203df1f311c60863dbf",
+      "name": "牵绳视角",
+      "category": "scene",
+      "prompt": "viewer_on_leash",
+      "description": "角色牵着绳子，观察者是宠物",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "f3ed7b8738a484332ad774ba8584009b",
+      "name": "半水下镜头",
+      "category": "scene",
+      "prompt": "partially_underwater_shot",
+      "description": "水面上下各占一半，角色半身浸在水里。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "749d0422cece455c8cc1e6bdc4eb3adc",
+      "name": "对镜自拍",
+      "category": "scene",
+      "prompt": "mirror_selfie",
+      "description": "举着手机对着镜子拍自己。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "0b8ce09aa87d672b42c513bf46ce4213",
+      "name": "从内往外拍",
+      "category": "scene",
+      "prompt": "from_inside",
+      "description": "镜头在室内或车内，朝外拍窗外景象。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7ac18a959f7ed02f6f3e303b67e627de",
+      "name": "从外往内拍",
+      "category": "scene",
+      "prompt": "from_outside",
+      "description": "镜头在窗外或门外，朝室内拍角色。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e32ecd4c19c6c2f3a6de7474272c4fe8",
+      "name": "望向里面",
+      "category": "scene",
+      "prompt": "looking_inside",
+      "description": "角色站在外边，朝门里或窗里看。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "da49115d4bdab90866b44884e6f4e01a",
+      "name": "望向外面",
+      "category": "scene",
+      "prompt": "looking_outside",
+      "description": "角色在室内，朝窗外看出去。",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4d7f84099b0efcc7c3788601c972855b",
+      "name": "肖像构图",
+      "category": "scene",
+      "prompt": "portrait",
+      "description": "画面以角色脸部为中心，通常只拍到头部加肩膀，像证件照那样的胸像特写",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ddd1cd0b0985437cfc03934a9e3847b2",
+      "name": "上半身",
+      "category": "scene",
+      "prompt": "upper_body",
+      "description": "画面拍到角色头部到腰部，露出胸肩和手臂",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "263421977efac5fa9045c9e1b38eac11",
+      "name": "牛仔镜头",
+      "category": "scene",
+      "prompt": "cowboy_shot",
+      "description": "从头部拍到大腿中部（约胯到膝盖之间），像西部片牛仔站姿那样的七分身",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a4b3813ae796377982e92f726a380439",
+      "name": "脚部出画",
+      "category": "scene",
+      "prompt": "feet_out_of_frame",
+      "description": "角色基本全身入镜，但脚被画面底部裁掉、看不到鞋子",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4166ba3dd39611addf07a5a9e43853c5",
+      "name": "全身构图",
+      "category": "scene",
+      "prompt": "full_body",
+      "description": "完整拍到角色从头到脚，全身都在画面里",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "87ee3e5d0ff21c57dab95ccc34516215",
+      "name": "全景宽镜头",
+      "category": "scene",
+      "prompt": "wide_shot",
+      "description": "把角色放进较大的环境里拍，人物占画面比例小、能看到周围场景",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "56dea81a1dd4bcd2300d847a5d1d5d08",
+      "name": "极远景",
+      "category": "scene",
+      "prompt": "very_wide_shot",
+      "description": "人物缩得很小，画面几乎被风景和环境占满",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a7d95b43e62f7006427fd0bb072197f5",
+      "name": "下半身",
+      "category": "scene",
+      "prompt": "lower_body",
+      "description": "画面只拍角色腰部以下，重点是腿、裙子和脚部",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fb9b20e543fd811621f59e28ba09c941",
+      "name": "头部出画",
+      "category": "scene",
+      "prompt": "head_out_of_frame",
+      "description": "头完全不在画面里，从脖子肩膀往下拍、看不到脸",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "7398855726e224c28e5a10460e624e46",
+      "name": "眼部出画",
+      "category": "scene",
+      "prompt": "eyes_out_of_frame",
+      "description": "眼睛被画面上沿裁掉，只拍到鼻子、嘴巴或额头以下",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a31b36f83f718caba5037b58b94b831c",
+      "name": "单脚出画",
+      "category": "scene",
+      "prompt": "foot_out_of_frame",
+      "description": "身体基本都在画面里，但有一只脚没拍到、留在画框外",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ad101b2ebdde256d755f5b5ee8c19cd4",
+      "name": "膝盖出画",
+      "category": "scene",
+      "prompt": "knees_out_of_frame",
+      "description": "拍到大腿中部附近，膝盖及以下被画面裁掉",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "604929e93e0b2277ed40e0da3c4fadae",
+      "name": "特写",
+      "category": "scene",
+      "prompt": "close-up",
+      "description": "镜头拉得极近，聚焦脸部或某个身体部位，背景几乎被挤掉",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e1d7c08c04489d8e15892c78507235e2",
+      "name": "腿部裁切",
+      "category": "scene",
+      "prompt": "cropped_legs",
+      "description": "腿在画面里但没画完",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "aabfc042d08cb4c93ed5b05c490761aa",
+      "name": "躯干裁切",
+      "category": "scene",
+      "prompt": "cropped_torso",
+      "description": "身体中段在画面里但没画完",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "84305c258136604011cc10931e072f0f",
+      "name": "手臂裁切",
+      "category": "scene",
+      "prompt": "cropped_arms",
+      "description": "手臂入镜但没画完",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "40482a76c60f2e47448ae9f0f62e9fe7",
+      "name": "肩部裁切",
+      "category": "scene",
+      "prompt": "cropped_shoulders",
+      "description": "肩膀附近没画完",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "16cdf84295c6659332363eb8d012d6ee",
+      "name": "头部裁切",
+      "category": "scene",
+      "prompt": "cropped_head",
+      "description": "面部画面，再往下就没画完了",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "308513b5f984d4ef7270c1918db9ebb9",
+      "name": "插入特写",
+      "category": "scene",
+      "prompt": "cut-in",
+      "description": "画面中突然插入一小块放大特写镜头，常见于对话或战斗瞬间",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fec0a282c69f27ffa079ff0eec3443ca",
+      "name": "分割裁切",
+      "category": "scene",
+      "prompt": "split_crop",
+      "description": "画面被一条线分成两半，左右或上下各裁出一部分内容",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fccef7ffe99f4c3bc38cc1af812e9713",
+      "name": "透视",
+      "category": "scene",
+      "prompt": "perspective",
+      "description": "运用透视原理营造空间纵深感，近大远小、线条向远方汇聚",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a56b9ff2d11fa431a8a76990f9eab613",
+      "name": "透视缩短",
+      "category": "scene",
+      "prompt": "foreshortening",
+      "description": "近大远小的透视缩短，靠近镜头的部位被放大夸张",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "8a8db9c72bef524ce53f918394508a6f",
+      "name": "鱼眼镜头",
+      "category": "scene",
+      "prompt": "fisheye",
+      "description": "鱼眼镜头造成的边缘球面畸变，视野极广且画面弯曲",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "20818ac3ad37409a9b1c976cc9bdbd81",
+      "name": "消失点",
+      "category": "scene",
+      "prompt": "vanishing_point",
+      "description": "平行线条向远方汇聚于一点，营造强烈的深度延伸感",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "3c06025b8171b1b5aa163ceac23e9dae",
+      "name": "强制透视",
+      "category": "scene",
+      "prompt": "forced_perspective",
+      "description": "利用近大远小的错觉制造大小对比，前景物体看似触碰远方景物",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9718052b1f9ef5f0284c7bfae3e70fe3",
+      "name": "空气透视",
+      "category": "scene",
+      "prompt": "atmospheric_perspective",
+      "description": "远景因雾气空气呈现偏蓝偏灰的朦胧感，拉开空间距离",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1402fc62b290ad179b3470846577e3a7",
+      "name": "多版本展示",
+      "category": "scene",
+      "prompt": "variations",
+      "description": "同一角色的不同服装、表情或姿态并排排列展示",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6ad135bbf5dc7dc4cccbf9142d815c12",
+      "name": "焦外光斑",
+      "category": "scene",
+      "prompt": "bokeh",
+      "description": "背景失焦形成的圆润光斑虚化效果",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5fcb5002dd71d8b526671a9ed8f8109e",
+      "name": "前景虚化",
+      "category": "scene",
+      "prompt": "blurry_foreground",
+      "description": "画面前景物体失焦模糊，增加前后景深层次感",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e26b33cc8c4c5b48beee6bf892ce433b",
+      "name": "背景虚化",
+      "category": "scene",
+      "prompt": "blurry_background",
+      "description": "背景模糊失焦，将视觉焦点集中到前方人物主体",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a4d2d186a2079f50401ff4db7decd9a6",
+      "name": "列队排列",
+      "category": "scene",
+      "prompt": "lineup",
+      "description": "多个角色横向排成一排，正面朝向观众",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "65259ebc654dd1702441bb5f0a107a09",
+      "name": "竖列排列",
+      "category": "scene",
+      "prompt": "column_lineup",
+      "description": "多个角色竖排成一列，通常只露脸或上半身",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "876ff1343b623ba2cb368c30af1d2154",
+      "name": "围成圆圈",
+      "category": "scene",
+      "prompt": "circle_formation",
+      "description": "多个角色围成一个圆圈，互相朝向圆心",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "b649568c0ec1e1991fc733592e165d33",
+      "name": "并排站立",
+      "category": "scene",
+      "prompt": "side-by-side",
+      "description": "两个角色肩并肩并排站在一起",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2a108d2689060bfd5bca3d77a811beff",
+      "name": "对立两侧",
+      "category": "scene",
+      "prompt": "opposing_sides",
+      "description": "两个角色分别站在画面左右两侧，面对面相对",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "4b959dcdc599393d2b4e9bf4e29d2cea",
+      "name": "对称构图",
+      "category": "scene",
+      "prompt": "symmetry",
+      "description": "两个角色沿中轴线左右对称站位，姿势呈镜像",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "ccbf70b4ef873113bb8af08df1526f36",
+      "name": "旋转对称",
+      "category": "scene",
+      "prompt": "rotational_symmetry",
+      "description": "两个角色绕画面中心旋转180度后重合，呈旋转对称",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "d8596173770c50bfe8cce3b61609611b",
+      "name": "极端对比",
+      "category": "scene",
+      "prompt": "polar_opposites",
+      "description": "两个角色在外观、气质、色调上形成强烈反差",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "39b4557454670e712e44d41baa9fed00",
+      "name": "留白构图",
+      "category": "scene",
+      "prompt": "negative_space",
+      "description": "画面留出大量空白，角色只占一小部分",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "17c5e4dd862443bf3a2cb4c24d4216e1",
+      "name": "分屏画面",
+      "category": "scene",
+      "prompt": "split_screen",
+      "description": "画面被分割成左右两屏，各自独立展示一个场景",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "5d8dc4b71b342fcef8b40ca8b49e09b5",
+      "name": "主题分割",
+      "category": "scene",
+      "prompt": "split_theme",
+      "description": "画面左右两半呈现截然不同的主题或氛围",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9861e6ac6af1ca70393a1f0a98ffa0e1",
+      "name": "前后对比",
+      "category": "scene",
+      "prompt": "before_and_after",
+      "description": "同一角色变化前后的状态并排展示",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "59d13d8696f6a3ec24372636dfd53043",
+      "name": "对比展示",
+      "category": "scene",
+      "prompt": "comparison",
+      "description": "两个角色并排放置进行直观对比",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "2726806e9bcd11624ee696f2ed730225",
+      "name": "年龄对比",
+      "category": "scene",
+      "prompt": "age_comparison",
+      "description": "展示同一角色不同年龄段的样子并排对照",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "e67a819ebf0e3ab3130a59527e8a9d69",
+      "name": "体型对比",
+      "category": "scene",
+      "prompt": "size_comparison",
+      "description": "两个角色并排放置，突出身高或体型差异",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "799b5d78c805a26b72b86e1efe031d06",
+      "name": "身高图",
+      "category": "scene",
+      "prompt": "height_chart",
+      "description": "多个角色全身排列成一张身高对照表",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "c62074f15782960a6cc7f8414c2d3e82",
+      "name": "参考设定图",
+      "category": "scene",
+      "prompt": "reference_sheet",
+      "description": "单个角色的多角度、多视图设定参考图",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "9b74995cd6f57f8eca237d686040b881",
+      "name": "胸像参考图",
+      "category": "scene",
+      "prompt": "bust_chart",
+      "description": "单个角色胸部以上的多角度参考图",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "af2c28197e2c316b91a905d3aac1ee3a",
+      "name": "多视图",
+      "category": "scene",
+      "prompt": "multiple_views",
+      "description": "同一角色从正面、侧面、背面等多个角度展示",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "a34110c40dceb265fdf0d8599a66974a",
+      "name": "集体合影",
+      "category": "scene",
+      "prompt": "group_picture",
+      "description": "一群角色聚在一起拍合影",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "fe67fe603818cd2a49517604508308d6",
+      "name": "全员登场",
+      "category": "scene",
+      "prompt": "everyone",
+      "description": "作品中所有角色全部出现在画面中",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "6d00b2e06aea9b6cf8469fa23988ecd9",
+      "name": "全员大集合",
+      "category": "scene",
+      "prompt": "absolutely_everyone",
+      "description": "几乎所有角色都登场的超大型集合图",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    },
+    {
+      "id": "1dacec239e6b06dd491276bc79575714",
+      "name": "立绘",
+      "category": "scene",
+      "prompt": "tachi-e",
+      "description": "单个角色全身正面站立的标准立绘",
+      "model": "nai4",
+      "favorite": false,
+      "shared": true
+    }
+  ],
+  "defaults": {
+    "nai4": "",
+    "nai5": ""
+  }
+}

@@ -1,0 +1,2930 @@
+{
+  "version": 1,
+  "presets": [],
+  "fragments": [
+    {
+      "id": "c492a6bfd441910febca52f445d10d85",
+      "name": "斜躺",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "reclining",
+      "description": "身体向后倚靠、半躺半坐。",
+      "aliases": [
+        "倚躺"
+      ],
+      "use_image": false,
+      "image": "images/c492a6bfd441910febca52f445d10d85.png"
+    },
+    {
+      "id": "2bfe6fc4b7e6a8a1686c7f64fdadfa8d",
+      "name": "正座",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "seiza",
+      "description": "日式正座，跪坐在脚跟上。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/2bfe6fc4b7e6a8a1686c7f64fdadfa8d.png"
+    },
+    {
+      "id": "2d1c76f65410d7c185ddf411ea3a16f6",
+      "name": "鸭子坐",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "wariza",
+      "description": "双腿分别折向身体两侧的坐姿。",
+      "aliases": [
+        "w坐"
+      ],
+      "use_image": false,
+      "image": "images/2d1c76f65410d7c185ddf411ea3a16f6.png"
+    },
+    {
+      "id": "e4366fd81c68ef41867be1921f096507",
+      "name": "盘腿坐",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "indian_style",
+      "description": "双腿交叉盘坐。",
+      "aliases": [
+        "胡坐"
+      ],
+      "use_image": false,
+      "image": "images/e4366fd81c68ef41867be1921f096507.png"
+    },
+    {
+      "id": "70b9b49284f0ad12babc81144b69e66a",
+      "name": "莲花坐",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "lotus_position",
+      "description": "双腿盘起、双脚置于对侧大腿附近。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/70b9b49284f0ad12babc81144b69e66a.png"
+    },
+    {
+      "id": "005f08794ab22c632f240137d78bec80",
+      "name": "蝴蝶坐",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "butterfly_sitting",
+      "description": "屈膝向两侧打开，双脚靠近。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/005f08794ab22c632f240137d78bec80.png"
+    },
+    {
+      "id": "1b0f02d629f2be7e7e1ecc18989049dd",
+      "name": "4字坐姿",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "figure_four_sitting",
+      "description": "一只脚踝搭在另一条腿上形成4字。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/1b0f02d629f2be7e7e1ecc18989049dd.png"
+    },
+    {
+      "id": "98908de1341141ce3610bdcbb4f90798",
+      "name": "抱膝坐",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "hugging_own_legs",
+      "description": "坐着抱住自己的双腿或膝盖。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/98908de1341141ce3610bdcbb4f90798.png"
+    },
+    {
+      "id": "755e05f36288971ee6579e51231c5bf1",
+      "name": "胎儿姿势",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "fetal_position",
+      "description": "身体蜷缩，膝盖靠近胸部。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/755e05f36288971ee6579e51231c5bf1.png"
+    },
+    {
+      "id": "f8ad94316f57807f3fe24a657e6e2f0c",
+      "name": "胸部支撑倒立",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "chest_stand",
+      "description": "胸部着地支撑，双腿向上翻起。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/f8ad94316f57807f3fe24a657e6e2f0c.png"
+    },
+    {
+      "id": "be83c8007ed8355f6c53501f3a0b2631",
+      "name": "超级英雄落地",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "superhero_landing",
+      "description": "低身单膝或手撑地的英雄式落地姿势。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/be83c8007ed8355f6c53501f3a0b2631.png"
+    },
+    {
+      "id": "d381a466a83d3327b4b69e43557ec0d2",
+      "name": "对立式站姿",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "contrapposto",
+      "description": "重心偏向一条腿，髋肩形成自然反向倾斜。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/d381a466a83d3327b4b69e43557ec0d2.png"
+    },
+    {
+      "id": "0c1722d3976596eb562fec644db6df0e",
+      "name": "歪头",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "head_tilt",
+      "description": "头部向左或右侧倾斜。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/0c1722d3976596eb562fec644db6df0e.png"
+    },
+    {
+      "id": "96ee29e50ec9f429638936f8b116b6fe",
+      "name": "单臂置于脑后",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "arm_behind_head",
+      "description": "一只手臂弯曲放到头后方。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/96ee29e50ec9f429638936f8b116b6fe.png"
+    },
+    {
+      "id": "5a3a64d5cafe22c8443c5f9746283829",
+      "name": "双臂置于脑后",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "arms_behind_head",
+      "description": "双臂弯曲放在头后方。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/5a3a64d5cafe22c8443c5f9746283829.png"
+    },
+    {
+      "id": "710f05ac4f9cbc617e0d7f1a5d0e61e5",
+      "name": "双臂背后",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "arms_behind_back",
+      "description": "双臂都放在背后。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/710f05ac4f9cbc617e0d7f1a5d0e61e5.png"
+    },
+    {
+      "id": "41f78573c9148f1fb700c017761f8b60",
+      "name": "双臂交叉",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "crossed_arms",
+      "description": "双臂在胸前交叉。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/41f78573c9148f1fb700c017761f8b60.png"
+    },
+    {
+      "id": "6ad046378f9a95cd1c19ddbddabafa31",
+      "name": "单手插入头发",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "hand_in_own_hair",
+      "description": "一只手伸进或抓入自己的头发。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/6ad046378f9a95cd1c19ddbddabafa31.png"
+    },
+    {
+      "id": "15b1caaf0e753fc2b45f0af9ef21fdb0",
+      "name": "双手插入头发",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "hands_in_own_hair",
+      "description": "双手伸进或抓入自己的头发。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/15b1caaf0e753fc2b45f0af9ef21fdb0.png"
+    },
+    {
+      "id": "99b0bca6e32cdf682544fc68cb75e024",
+      "name": "双手捧脸",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "hands_on_own_face",
+      "description": "双手放在自己的脸部。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/99b0bca6e32cdf682544fc68cb75e024.png"
+    },
+    {
+      "id": "dedbb42d76e8a51c8da1d094358c037e",
+      "name": "单手托腮",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "hand_on_own_cheek",
+      "description": "一只手放在自己的脸颊上。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/dedbb42d76e8a51c8da1d094358c037e.png"
+    },
+    {
+      "id": "8f64abe33fb3372c5358b9bd36d697f0",
+      "name": "双手捧脸颊",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "hands_on_own_cheeks",
+      "description": "双手分别放在自己的两侧脸颊。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/8f64abe33fb3372c5358b9bd36d697f0.png"
+    },
+    {
+      "id": "20a2c536e318ba5f282c839e2f9c8e0c",
+      "name": "单手托下巴",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "hand_on_own_chin",
+      "description": "一只手放在自己的下巴上。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/20a2c536e318ba5f282c839e2f9c8e0c.png"
+    },
+    {
+      "id": "fc90b90745d48e93fb551641e1e4f4d7",
+      "name": "双手托下巴",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "hands_on_own_chin",
+      "description": "双手一起托住自己的下巴。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/fc90b90745d48e93fb551641e1e4f4d7.png"
+    },
+    {
+      "id": "1eb91bec72f6aabeea512807b2cfb41b",
+      "name": "双手叉腰",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "hands_on_own_hips",
+      "description": "双手分别放在自己的两侧髋部。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/1eb91bec72f6aabeea512807b2cfb41b.png"
+    },
+    {
+      "id": "a64209ed7cc5cfe44a0bb03522fe0dff",
+      "name": "握住自己手腕",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "holding_own_wrist",
+      "description": "一只手握住自己的另一侧手腕或前臂。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/a64209ed7cc5cfe44a0bb03522fe0dff.png"
+    },
+    {
+      "id": "fc072915ab93d3865930de91db9476df",
+      "name": "双手藏进对侧袖子",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "hands_in_opposite_sleeves",
+      "description": "双手分别伸进相对一侧的袖子里。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/fc072915ab93d3865930de91db9476df.png"
+    },
+    {
+      "id": "e9f52260e0640865e1fbe455f76dca5a",
+      "name": "单手插兜",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "hand_in_pocket",
+      "description": "一只手插进一个口袋。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/e9f52260e0640865e1fbe455f76dca5a.png"
+    },
+    {
+      "id": "500f7ea82961668e2803ae98e216a2ea",
+      "name": "双手同兜",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "hands_in_pocket",
+      "description": "双手插进同一个口袋，常见于连帽衫袋。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/500f7ea82961668e2803ae98e216a2ea.png"
+    },
+    {
+      "id": "377152900847b3b3aa3e3673098189e1",
+      "name": "双手插兜",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "hands_in_pockets",
+      "description": "双手分别插进两个口袋。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/377152900847b3b3aa3e3673098189e1.png"
+    },
+    {
+      "id": "7ab3a685a734bf619476a214199801a7",
+      "name": "单肘撑膝",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "elbow_on_knee",
+      "description": "一只手肘支在膝盖上。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/7ab3a685a734bf619476a214199801a7.png"
+    },
+    {
+      "id": "2cf9daf68e7a29c649fccd6da6b8cb94",
+      "name": "双肘撑膝",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "elbows_on_knees",
+      "description": "双肘分别支在膝盖上。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/2cf9daf68e7a29c649fccd6da6b8cb94.png"
+    },
+    {
+      "id": "d8f594318d4f097ae2d61cc226baf47a",
+      "name": "头靠手",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "head_on_hand",
+      "description": "头部靠在自己的手上。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/d8f594318d4f097ae2d61cc226baf47a.png"
+    },
+    {
+      "id": "564af894105938abb52207c81d0ddacb",
+      "name": "蹦跳前进",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "skipping",
+      "description": "以轻快的跳步方式向前移动。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/564af894105938abb52207c81d0ddacb.png"
+    },
+    {
+      "id": "8acf20449fd5b28aed0c34f07d56c9b6",
+      "name": "跺脚",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "stomping",
+      "description": "用脚重重踩下。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/8acf20449fd5b28aed0c34f07d56c9b6.png"
+    },
+    {
+      "id": "f060516a2e10d4f9280664224fb4b300",
+      "name": "单脚跳",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "hopping",
+      "description": "以单脚或短促方式跳动。",
+      "aliases": [
+        "小跳"
+      ],
+      "use_image": false,
+      "image": "images/f060516a2e10d4f9280664224fb4b300.png"
+    },
+    {
+      "id": "b65fb9c9f1fe9ec546806acaa0536036",
+      "name": "飞身双脚踢",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "drop_kick",
+      "description": "跳起后以双脚同时朝目标踢出，身体常呈后仰或近水平状态。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/b65fb9c9f1fe9ec546806acaa0536036.png"
+    },
+    {
+      "id": "47c5332baa220d435f14d3a08c387578",
+      "name": "脚踝交叉",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "crossed_ankles",
+      "description": "双腿主要在脚踝处交叉。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/47c5332baa220d435f14d3a08c387578.png"
+    },
+    {
+      "id": "c482d0557b52d610ac2ecc285099e7ee",
+      "name": "横坐",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "yokozuwari",
+      "description": "坐地时双腿折向身体同一侧。",
+      "aliases": [
+        "侧坐"
+      ],
+      "use_image": false,
+      "image": "images/c482d0557b52d610ac2ecc285099e7ee.png"
+    },
+    {
+      "id": "fe8f05c6cedd10a923d6b2c7f0be61de",
+      "name": "站立劈叉",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "standing_split",
+      "description": "站立时将一条腿大幅抬高形成劈叉。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/fe8f05c6cedd10a923d6b2c7f0be61de.png"
+    },
+    {
+      "id": "fe9e07ba8f8174747d7eaa29c39f1432",
+      "name": "双腿越过头部",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "legs_over_head",
+      "description": "双腿向上或向后翻过头部。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/fe9e07ba8f8174747d7eaa29c39f1432.png"
+    },
+    {
+      "id": "795182398b9ece43bd801f08ab52fa13",
+      "name": "内八字",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "pigeon-toed",
+      "description": "脚尖向内靠拢形成内八站姿。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/795182398b9ece43bd801f08ab52fa13.png"
+    },
+    {
+      "id": "a0d105b6f12d75fc10797d0154f72c64",
+      "name": "踮脚",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "tiptoes",
+      "description": "脚跟抬起，以前脚掌或脚趾支撑。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/a0d105b6f12d75fc10797d0154f72c64.png"
+    },
+    {
+      "id": "971263683cbd74e0d008ee488966e22e",
+      "name": "双脚后翘",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "feet_up_heels_up",
+      "description": "屈膝后双脚和脚跟向后上方翘起。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/971263683cbd74e0d008ee488966e22e.png"
+    },
+    {
+      "id": "b76483d6dda8163d868655b2405ad875",
+      "name": "空气引号",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "air_quotes",
+      "description": "双手用手指做出引号动作。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/b76483d6dda8163d868655b2405ad875.png"
+    },
+    {
+      "id": "0366d45ab318e440b1879c148923e432",
+      "name": "圆圈手势",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "circle_hands",
+      "description": "双手围成圆形。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/0366d45ab318e440b1879c148923e432.png"
+    },
+    {
+      "id": "0c754bb838a49697964227ded5e5b800",
+      "name": "双手紧握",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "clenched_hands",
+      "description": "双手彼此紧紧握在一起。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/0c754bb838a49697964227ded5e5b800.png"
+    },
+    {
+      "id": "2f6df4f32e4c2269dced8f20374d687f",
+      "name": "双手捧起",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "cupping_hands",
+      "description": "双手并拢形成捧物状。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/2f6df4f32e4c2269dced8f20374d687f.png"
+    },
+    {
+      "id": "c2f8432c7d922cbfef84ae7553c7f679",
+      "name": "双手手枪手势",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "double_finger_gun",
+      "description": "两只手同时做手枪手势。",
+      "aliases": [
+        "双手手枪"
+      ],
+      "use_image": false,
+      "image": "images/c2f8432c7d922cbfef84ae7553c7f679.png"
+    },
+    {
+      "id": "0f4255f84ee8698cc4ef1bf96a145aba",
+      "name": "双手指心",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "double_finger_heart",
+      "description": "两只手分别做韩式指心。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/0f4255f84ee8698cc4ef1bf96a145aba.png"
+    },
+    {
+      "id": "3586de8a9bda913ec88baf5396c5e3b8",
+      "name": "双手倒赞",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "double_thumbs_down",
+      "description": "两只手同时竖起向下的大拇指。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/3586de8a9bda913ec88baf5396c5e3b8.png"
+    },
+    {
+      "id": "4c117d33a7a3c68c2eb97e5e13a12748",
+      "name": "双手点赞",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "double_thumbs_up",
+      "description": "两只手同时竖起大拇指。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/4c117d33a7a3c68c2eb97e5e13a12748.png"
+    },
+    {
+      "id": "28d28257694a87786ab46ade9e37dee8",
+      "name": "双手剪刀手",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "double_v",
+      "description": "两只手同时做 V 字手势。",
+      "aliases": [
+        "双V手势"
+      ],
+      "use_image": false,
+      "image": "images/28d28257694a87786ab46ade9e37dee8.png"
+    },
+    {
+      "id": "b36b6d0c44ef011f83880c9945432344",
+      "name": "双手爱心",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "heart_hands",
+      "description": "用双手共同组成爱心形。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/b36b6d0c44ef011f83880c9945432344.png"
+    },
+    {
+      "id": "402097105c0238c7407cffd281be0035",
+      "name": "翘小指",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "pinky_out",
+      "description": "小拇指单独向外伸出。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/402097105c0238c7407cffd281be0035.png"
+    },
+    {
+      "id": "9ded8ce023509916100fbb75819323ce",
+      "name": "点赞",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "thumbs_up",
+      "description": "竖起大拇指表示赞同或很好。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/9ded8ce023509916100fbb75819323ce.png"
+    },
+    {
+      "id": "dec7215ab24b8ecc05fa4600a97b5c78",
+      "name": "倒赞",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "thumbs_down",
+      "description": "大拇指朝下表示否定或不满。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/dec7215ab24b8ecc05fa4600a97b5c78.png"
+    },
+    {
+      "id": "76ebe9ba656a903fe5a0b3f0424b3c2a",
+      "name": "指自己",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "pointing_at_self",
+      "description": "用手指指向自己。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/76ebe9ba656a903fe5a0b3f0424b3c2a.png"
+    },
+    {
+      "id": "3903c93b4177b2533b5f5fbbe2237eb4",
+      "name": "指向观众",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "pointing_at_viewer",
+      "description": "手指直接指向画面观看者。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/3903c93b4177b2533b5f5fbbe2237eb4.png"
+    },
+    {
+      "id": "ff4f389e3031af3b85f6e2ed5ab38c07",
+      "name": "交叉手指",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "crossed_fingers",
+      "description": "两根手指交叉，常表示祈愿或好运。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/ff4f389e3031af3b85f6e2ed5ab38c07.png"
+    },
+    {
+      "id": "e3684eb0e1ed52d764c0f58f2f98027e",
+      "name": "手枪手势",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "finger_gun",
+      "description": "用手指模仿手枪形状。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/e3684eb0e1ed52d764c0f58f2f98027e.png"
+    },
+    {
+      "id": "73cf5604524ff65bcaca579bb90d277a",
+      "name": "指心",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "finger_heart",
+      "description": "拇指和食指交叉形成小爱心。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/73cf5604524ff65bcaca579bb90d277a.png"
+    },
+    {
+      "id": "8dcc0c614f3f1810411d54f9e2f9ec3d",
+      "name": "拇指小指手势",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "shaka_sign",
+      "description": "伸出拇指和小指的手势。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/8dcc0c614f3f1810411d54f9e2f9ec3d.png"
+    },
+    {
+      "id": "39305b578c504941c3ea9b14e6ec3297",
+      "name": "双指敬礼",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "two-finger_salute",
+      "description": "用两根手指做敬礼动作。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/39305b578c504941c3ea9b14e6ec3297.png"
+    },
+    {
+      "id": "1001ff92f27bb866d477eeee3c8288eb",
+      "name": "剪刀手",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "v",
+      "description": "食指和中指张开形成 V 字。",
+      "aliases": [
+        "V字手势"
+      ],
+      "use_image": false,
+      "image": "images/1001ff92f27bb866d477eeee3c8288eb.png"
+    },
+    {
+      "id": "d709a76395a64fb68dd0d8e5dd327aea",
+      "name": "辣妹剪刀手",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "gyaru_v",
+      "description": "带明显辣妹风格的 V 字手势。",
+      "aliases": [
+        "辣妹V手势"
+      ],
+      "use_image": false,
+      "image": "images/d709a76395a64fb68dd0d8e5dd327aea.png"
+    },
+    {
+      "id": "dbef4f80a0377d03f80c442a5a552d30",
+      "name": "反向剪刀手",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "inward_v",
+      "description": "手背朝外或 V 字朝向脸部的手势。",
+      "aliases": [
+        "反向V手势"
+      ],
+      "use_image": false,
+      "image": "images/dbef4f80a0377d03f80c442a5a552d30.png"
+    },
+    {
+      "id": "652635eba4311336bd614f1d1d5b2e7e",
+      "name": "剪刀手遮眼",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "v_over_eye",
+      "description": "用 V 字手势框住或遮住一只眼睛。",
+      "aliases": [
+        "V遮眼"
+      ],
+      "use_image": false,
+      "image": "images/652635eba4311336bd614f1d1d5b2e7e.png"
+    },
+    {
+      "id": "1f9c424c38640c37fb3cd29f348e81df",
+      "name": "剪刀手遮嘴",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "v_over_mouth",
+      "description": "用 V 字手势放在嘴边或嘴前。",
+      "aliases": [
+        "V遮嘴"
+      ],
+      "use_image": false,
+      "image": "images/1f9c424c38640c37fb3cd29f348e81df.png"
+    },
+    {
+      "id": "bb5aada91d83c7d07325cc60efde48e4",
+      "name": "搓钱手势",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "money_gesture",
+      "description": "手指做出表示钱或索要钱的动作。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/bb5aada91d83c7d07325cc60efde48e4.png"
+    },
+    {
+      "id": "40d0a0f89a20daabb63247cd8f4b87dc",
+      "name": "OK手势",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "ok_sign",
+      "description": "拇指和食指围成圆圈的 OK 手势。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/40d0a0f89a20daabb63247cd8f4b87dc.png"
+    },
+    {
+      "id": "440da8063a53b79b759ed7e13906f440",
+      "name": "W手势",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "w",
+      "description": "手指排列形成 W 形。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/440da8063a53b79b759ed7e13906f440.png"
+    },
+    {
+      "id": "f23ec5e013cfb4f492dcf24432bd4225",
+      "name": "爪子手",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "claw_pose",
+      "description": "张开并弯曲手指，像爪子一样。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/f23ec5e013cfb4f492dcf24432bd4225.png"
+    },
+    {
+      "id": "cd108b3ab923d24be50080b4464d2617",
+      "name": "扶额",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "facepalm",
+      "description": "用手掌或手指捂住自己的脸或额头。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/cd108b3ab923d24be50080b4464d2617.png"
+    },
+    {
+      "id": "871be8a8f6ba26f85f888d9424baeda2",
+      "name": "敬礼",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "salute",
+      "description": "手抬到额头附近做敬礼动作。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/871be8a8f6ba26f85f888d9424baeda2.png"
+    },
+    {
+      "id": "082d4301e6ad6e5ec25284c3a78d74df",
+      "name": "瓦肯举手礼",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "vulcan_salute",
+      "description": "中间两指分开形成经典瓦肯手势。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/082d4301e6ad6e5ec25284c3a78d74df.png"
+    },
+    {
+      "id": "9088dd3d65a2c81767e0a19dd96e8c7f",
+      "name": "挥手",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "waving",
+      "description": "张手挥动，常用于打招呼或告别。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/9088dd3d65a2c81767e0a19dd96e8c7f.png"
+    },
+    {
+      "id": "ef223ed0dc2d3273ad684f63422e06d4",
+      "name": "嘘手势",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "shushing",
+      "description": "食指放在嘴唇前示意安静。",
+      "aliases": [
+        "噤声手势"
+      ],
+      "use_image": false,
+      "image": "images/ef223ed0dc2d3273ad684f63422e06d4.png"
+    },
+    {
+      "id": "47c41bcaa761223302589a3debdd1f68",
+      "name": "冒失娘手势",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "dojikko_pose",
+      "description": "握拳靠近头部的经典冒失娘姿势。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/47c41bcaa761223302589a3debdd1f68.png"
+    },
+    {
+      "id": "40346b4753c9ade046e26f19d2766946",
+      "name": "振臂握拳",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "fist_pump",
+      "description": "握拳向上或向前挥动表示兴奋。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/40346b4753c9ade046e26f19d2766946.png"
+    },
+    {
+      "id": "1e7f443c561e14f7a02632f3f647f007",
+      "name": "招手示意过来",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "beckoning",
+      "description": "用手指或手掌做“过来”的招呼动作。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/1e7f443c561e14f7a02632f3f647f007.png"
+    },
+    {
+      "id": "b24f4715dd4c113d94dc924a762139ea",
+      "name": "鞠躬",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "bowing",
+      "description": "上身前倾表示礼貌、感谢或道歉。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/b24f4715dd4c113d94dc924a762139ea.png"
+    },
+    {
+      "id": "2f6788fad964fcc0421fc30d080a3ead",
+      "name": "屈膝礼",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "curtsey",
+      "description": "女性式屈膝行礼动作。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/2f6788fad964fcc0421fc30d080a3ead.png"
+    },
+    {
+      "id": "5f7e37d4492dbbdeefa8fdf889071bd2",
+      "name": "耸肩",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "shrugging",
+      "description": "抬起肩膀，常配合摊手表示不知道或无奈。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/5f7e37d4492dbbdeefa8fdf889071bd2.png"
+    },
+    {
+      "id": "df1013259d294a6b397989bdc763f229",
+      "name": "帽檐致意",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "hat_tip",
+      "description": "用手碰帽檐做简短致意。",
+      "aliases": [
+        "轻触帽檐"
+      ],
+      "use_image": false,
+      "image": "images/df1013259d294a6b397989bdc763f229.png"
+    },
+    {
+      "id": "93d9167ea251085b52a601ad9eb015bd",
+      "name": "求抱手势",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "carry_me",
+      "description": "张开手臂或伸手示意让别人抱起自己。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/93d9167ea251085b52a601ad9eb015bd.png"
+    },
+    {
+      "id": "5d5cb1ed12c2cad67aa552ba9494d7d7",
+      "name": "伸手邀请",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "offering_hand",
+      "description": "向对方或观众伸出手，常用于牵手或扶起。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/5d5cb1ed12c2cad67aa552ba9494d7d7.png"
+    },
+    {
+      "id": "81c765c370c5f77ce91c96d41a719e9f",
+      "name": "叠罗汉",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "human_pyramid",
+      "description": "多人用身体堆叠成人体金字塔。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/81c765c370c5f77ce91c96d41a719e9f.png"
+    },
+    {
+      "id": "e6464b3bd19c1f573074eeb6e0cb0262",
+      "name": "飞吻",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "blowing_a_kiss",
+      "description": "用手和嘴做出把吻送出去的动作。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/e6464b3bd19c1f573074eeb6e0cb0262.png"
+    },
+    {
+      "id": "c389fbfe9e5468fa6624bc419c9e95ce",
+      "name": "JOJO立",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "jojo_pose",
+      "description": "把身体扭成夸张、不自然但很有戏剧感的JOJO式站姿。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/c389fbfe9e5468fa6624bc419c9e95ce.png"
+    },
+    {
+      "id": "4236963a18547b05ae129ec6e4844ccc",
+      "name": "代表月亮惩罚你",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "tsuki_ni_kawatte_oshioki_yo",
+      "description": "摆出《美少女战士》“代表月亮惩罚你”的经典指人动作。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/4236963a18547b05ae129ec6e4844ccc.png"
+    },
+    {
+      "id": "89a96dffcaf3a914a7e02f85388372e5",
+      "name": "碇源堂姿势",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "gendou_pose",
+      "description": "坐着把十指交握挡在嘴前，摆出冷静沉思的碇源堂式姿势。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/89a96dffcaf3a914a7e02f85388372e5.png"
+    },
+    {
+      "id": "94447847faf40816f893ca1c17757cb4",
+      "name": "抱胸分腿站姿",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "gunbuster_pose",
+      "description": "双臂抱胸、双脚大幅分开，直挺挺站出很有气势的主角姿势。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/94447847faf40816f893ca1c17757cb4.png"
+    },
+    {
+      "id": "89a9f4c884aaa9f823ac6af12aabc322",
+      "name": "星野爱双剪刀手",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "hoshino_ai's_pose",
+      "description": "双手同时比V并向下指，手掌朝外，可配合吐舌。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/89a9f4c884aaa9f823ac6af12aabc322.png"
+    },
+    {
+      "id": "51d484a80ec5313dcb02a8f8b1f34a11",
+      "name": "大小姐姿势",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "ojou-sama_pose",
+      "description": "一手靠近嘴边或脸侧，摆出大小姐式优雅得意姿态。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/51d484a80ec5313dcb02a8f8b1f34a11.png"
+    },
+    {
+      "id": "7847113cfc8c34a57d1e93ea1948320b",
+      "name": "幽灵姿势",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "ghost_pose",
+      "description": "双臂向前抬起、手腕下垂，模仿幽灵飘荡。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/7847113cfc8c34a57d1e93ea1948320b.png"
+    },
+    {
+      "id": "b2dd3514bac20bb92c3e8c7cafe25c09",
+      "name": "僵尸姿势",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "zombie_pose",
+      "description": "双臂僵直向前伸，像僵尸走路。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/b2dd3514bac20bb92c3e8c7cafe25c09.png"
+    },
+    {
+      "id": "a911a1f1a6783fce9d24edb890ad2a43",
+      "name": "兔耳姿势",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "rabbit_pose",
+      "description": "双手举到头顶两侧当作兔耳朵。",
+      "aliases": [
+        "兔子姿势"
+      ],
+      "use_image": false,
+      "image": "images/a911a1f1a6783fce9d24edb890ad2a43.png"
+    },
+    {
+      "id": "23b9ddd6d30d3759666791505f4a0d75",
+      "name": "比角手势",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "horns_pose",
+      "description": "双手放在头顶两侧，用手指摆出角。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/23b9ddd6d30d3759666791505f4a0d75.png"
+    },
+    {
+      "id": "a8a80e786d94982cfe42c105633fc8b4",
+      "name": "食指对碰",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "index_fingers_together",
+      "description": "两根食指在身前轻轻碰在一起，显得害羞或扭捏。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/a8a80e786d94982cfe42c105633fc8b4.png"
+    },
+    {
+      "id": "c38587b8dc05175b2befc35c5fb7118b",
+      "name": "双臂比叉",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "x_arms",
+      "description": "双臂在身前交叉成X，表示拒绝或“不行”。",
+      "aliases": [
+        "双臂X"
+      ],
+      "use_image": false,
+      "image": "images/c38587b8dc05175b2befc35c5fb7118b.png"
+    },
+    {
+      "id": "6a3b13ea14300300fccec2be74d8da3a",
+      "name": "手指取景框",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "finger_frame",
+      "description": "用手指在脸前或眼前比出一个取景框。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/6a3b13ea14300300fccec2be74d8da3a.png"
+    },
+    {
+      "id": "2ac0a0b4beab741f6a034d00c9ea04fc",
+      "name": "手臂大爱心",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "heart_arms",
+      "description": "双臂举过头顶并弯成一个大爱心。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/2ac0a0b4beab741f6a034d00c9ea04fc.png"
+    },
+    {
+      "id": "797a3350059de628622961a9c4e27870",
+      "name": "Jack-O挑战",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "jack-o'_challenge",
+      "description": "身体压得很低，双腿大幅分开，臀部抬高的Jack-O挑战姿势。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/797a3350059de628622961a9c4e27870.png"
+    },
+    {
+      "id": "7201e29aedfd22a8296125a4162bdb03",
+      "name": "周六夜狂热姿势",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "saturday_night_fever",
+      "description": "一只手斜向上指，摆出经典迪斯科海报式姿势。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/7201e29aedfd22a8296125a4162bdb03.png"
+    },
+    {
+      "id": "51c4638909a02cef3bdaf7303451d89b",
+      "name": "雅木茶倒地梗",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "yamcha_pose_(meme)",
+      "description": "侧身蜷倒在地上，摆出“被一击放倒”的雅木茶经典阵亡姿势。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/51c4638909a02cef3bdaf7303451d89b.png"
+    },
+    {
+      "id": "adddd1e45ecbfd954507cb3c10e3dbb8",
+      "name": "病娇恍惚姿势",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "yandere_trance",
+      "description": "双手捧住脸颊，直盯镜头，摆出病娇式恍惚表情。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/adddd1e45ecbfd954507cb3c10e3dbb8.png"
+    },
+    {
+      "id": "ca25e74a6b355b228d9269fd84d3ccdc",
+      "name": "趴地崩溃梗",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "speakiposting_(meme)",
+      "description": "四肢着地趴着，眼泪汪汪地摆出委屈崩溃的梗图姿势。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/ca25e74a6b355b228d9269fd84d3ccdc.png"
+    },
+    {
+      "id": "cfd1f4ec9c9a71887d84ab9d309d6947",
+      "name": "隐形椅子",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "invisible_chair",
+      "description": "膝盖弯着半蹲，像坐在一把看不见的椅子上。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/cfd1f4ec9c9a71887d84ab9d309d6947.png"
+    },
+    {
+      "id": "c6939ded3d87bf71dfbe336369cc26c8",
+      "name": "胯下回看",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "looking_through_own_legs",
+      "description": "大幅向前弯腰，从自己两腿之间往后看。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/c6939ded3d87bf71dfbe336369cc26c8.png"
+    },
+    {
+      "id": "8fb250a4e703f108c49ae34e685dcee3",
+      "name": "下犬式",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "downward_dog",
+      "description": "双手双脚撑地，臀部向上顶，身体形成倒V。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/8fb250a4e703f108c49ae34e685dcee3.png"
+    },
+    {
+      "id": "37523669449f85637616f88d93fd129a",
+      "name": "趴卧抬脚",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "the_pose",
+      "description": "趴着，单脚或双脚向后抬起，脚也要露出来。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/37523669449f85637616f88d93fd129a.png"
+    },
+    {
+      "id": "f3327ebe9737abf4381fa7baac618602",
+      "name": "自己梳头",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "brushing_own_hair",
+      "description": "角色正在梳理自己的头发。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/f3327ebe9737abf4381fa7baac618602.png"
+    },
+    {
+      "id": "72a704903cb8822312eda11452bb451c",
+      "name": "扎头发",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "tying_hair",
+      "description": "把头发扎成马尾等发型。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/72a704903cb8822312eda11452bb451c.png"
+    },
+    {
+      "id": "4c5a7c45d07b2a1a16898059f1f08cf7",
+      "name": "系鞋带",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "tying_footwear",
+      "description": "正在系鞋或靴子的鞋带。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/4c5a7c45d07b2a1a16898059f1f08cf7.png"
+    },
+    {
+      "id": "c12720916d92be6ce8561033fe6a28cb",
+      "name": "系围巾",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "scarf_tying",
+      "description": "正在把围巾围好或打结。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/c12720916d92be6ce8561033fe6a28cb.png"
+    },
+    {
+      "id": "f6630d22097ced9f3d172200a745dc9a",
+      "name": "打哈欠",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "yawning",
+      "description": "张嘴打哈欠，常表示困倦。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/f6630d22097ced9f3d172200a745dc9a.png"
+    },
+    {
+      "id": "659a976a6ce2c23a7128b8800889c399",
+      "name": "吹口哨",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "whistling",
+      "description": "用嘴吹出哨声。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/659a976a6ce2c23a7128b8800889c399.png"
+    },
+    {
+      "id": "4f7bccea61c0cdfb0066895dc612f015",
+      "name": "咯咯笑",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "giggling",
+      "description": "轻声、连续地笑。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/4f7bccea61c0cdfb0066895dc612f015.png"
+    },
+    {
+      "id": "3334da8a187b6d7beb7e611777cfa34d",
+      "name": "欢呼",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "cheering",
+      "description": "正在为某人或某事加油欢呼。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/3334da8a187b6d7beb7e611777cfa34d.png"
+    },
+    {
+      "id": "e6301b72539ae0d5cc16ff2ec2125c8b",
+      "name": "鼓掌",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "clapping",
+      "description": "双手反复拍击表示赞赏或庆祝。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/e6301b72539ae0d5cc16ff2ec2125c8b.png"
+    },
+    {
+      "id": "0eac55e03841fd76935d52b2df8c084b",
+      "name": "祈祷",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "praying",
+      "description": "双手合拢等进行祈祷。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/0eac55e03841fd76935d52b2df8c084b.png"
+    },
+    {
+      "id": "affc87c127359319d4d2ad2b14bf7a97",
+      "name": "侧坐2",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "双腿一起偏向身体一侧坐着，看起来比较柔和、端庄。",
+      "description": "双腿一起偏向身体一侧坐着，看起来比较柔和、端庄。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/affc87c127359319d4d2ad2b14bf7a97.png"
+    },
+    {
+      "id": "079311307d0f01bb15660725e70a9c46",
+      "name": "抱膝",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "坐着把自己的腿或膝盖抱在怀里，常显得孤单、拘谨或软萌。",
+      "description": "坐着把自己的腿或膝盖抱在怀里，常显得孤单、拘谨或软萌。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/079311307d0f01bb15660725e70a9c46.png"
+    },
+    {
+      "id": "2c578a47aadec1dde9c717e9790d95c1",
+      "name": "双手背后",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "两只手放在背后，常见于轻松、俏皮或者略带羞涩的站姿。",
+      "description": "两只手放在背后，常见于轻松、俏皮或者略带羞涩的站姿。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/2c578a47aadec1dde9c717e9790d95c1.png"
+    },
+    {
+      "id": "e6ccf5afd305f811e92f7396565adb00",
+      "name": "猫爪手",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "双手抬起来弯成像猫爪一样的姿势，典型卖萌动作。",
+      "description": "双手抬起来弯成像猫爪一样的姿势，典型卖萌动作。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/e6ccf5afd305f811e92f7396565adb00.png"
+    },
+    {
+      "id": "9d4582c47021baad6365c2bdb1c33040",
+      "name": "剪刀手2",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "用手指比出 V 字，拍照和卖萌最常见的动作之一。",
+      "description": "用手指比出 V 字，拍照和卖萌最常见的动作之一。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/9d4582c47021baad6365c2bdb1c33040.png"
+    },
+    {
+      "id": "0a816be70b6a8233810b538fd6edaebd",
+      "name": "手指比心",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "用拇指和食指捏出一个小爱心。",
+      "description": "用拇指和食指捏出一个小爱心。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/0a816be70b6a8233810b538fd6edaebd.png"
+    },
+    {
+      "id": "4fb8bd0181cf92e269e60b9658beef40",
+      "name": "双手比心",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "两只手合起来组成一个大爱心形状。",
+      "description": "两只手合起来组成一个大爱心形状。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/4fb8bd0181cf92e269e60b9658beef40.png"
+    },
+    {
+      "id": "069f142a519a98f7eb3e27a369e1dce4",
+      "name": "捂嘴",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "用手遮住嘴，可能是在偷笑、惊讶、害羞或者忍住不说话。",
+      "description": "用手遮住嘴，可能是在偷笑、惊讶、害羞或者忍住不说话。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/069f142a519a98f7eb3e27a369e1dce4.png"
+    },
+    {
+      "id": "4a904ff4d595a5a5883b5c58f570f630",
+      "name": "手肘撑桌",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "手肘放在桌子上的姿势，多作为描述的一部分出现。",
+      "description": "手肘放在桌子上的姿势。手肘没有单独tag，多作为描述的一部分出现。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/4a904ff4d595a5a5883b5c58f570f630.png"
+    },
+    {
+      "id": "94b2ec31b390694cee3102ebaf3318be",
+      "name": "举手",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "双手举起的姿势，多作为描述的一部分出现。",
+      "description": "双手举起的姿势。手没有单独tag，多作为描述的一部分出现。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/94b2ec31b390694cee3102ebaf3318be.png"
+    },
+    {
+      "id": "",
+      "name": "自然站姿",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "一侧腿自然承重，另一腿轻轻错后或脚尖向外，肩线放松；手部可轻触衣摆、腰线或套装配饰，展示服装剪裁和层次，不摆证件照式双脚并拢正面站姿。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "正面肩侧展示袖口",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物正面或轻微三分之四朝向镜头站立，一侧腿自然承重；双肘弯曲并向外微开，双手停在肩线附近，分别轻捏袖口或袖侧布料，动作自然错开，不把手臂伸向镜头、不遮挡服装主体。只整理当前 COS 服装原有袖子，不新增或改变服装；若服装无袖，双手放松停在肩线外侧，不虚抓布料。肩颈放松，保持稳定的静态展示姿势。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "正面轻提衣摆",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物正面或三分之四侧前方站立，一条腿自然承重，另一条腿轻轻错开。仅当当前服装本身有可活动的裙摆或外层衣摆时，双手分别轻扶衣摆两侧并小幅向外展开，展示原有廓形和层次；不高举、不大幅掀起、不拉扯或改变服装。若服装没有合适衣摆，双手分别轻触腰侧与服装侧缝，不凭空添加裙装。保持覆盖得体、重心稳定，手指与布料接触清楚，采用静态服装展示姿势。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "正面折拢前裙摆",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物正面或轻微侧前方站立，上身从髋部轻轻前倾，双腿靠近、膝部微屈，重心稳定。仅当当前服装有可活动的前裙摆时，双手在身体前下方分别握住前裙片左右两处，将前片向上收拢、自然折叠，布料轻搭在大腿前侧形成松散堆褶；保留原有内层与自然覆盖，不拉至腰部，不向两侧展开或卷成规则筒状。手指与布料接触清楚，静态保持。若服装无合适前裙摆，双手轻触原有服装侧缝，不添加裙装或改换服饰。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "正面坐姿轻前倾",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "正面坐在当前场景已有的稳固座面前沿，双脚自然落地承重，双膝靠近但略有前后错位；双手分别轻压同侧大腿靠近膝部的位置，上身从髋部轻微前倾，肩膀放松，腰部保持自然弧度，展示腰线、服装前片与腿部层次。头颈随躯干自然延伸，不弓背探头，不把膝部推到镜头前；衣物自然覆盖，不拉扯裙裤，不凭空增加家具。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "正面单臂抬起",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物保持展示服装前片的站姿，一侧手臂弯曲抬起，手停在头顶外侧或发旁；另一只手轻放腰侧，承重腿稳定，另一侧膝盖微松，肩腰自然错开，形成舒展的上身与腰线。头部轻微偏斜，手臂保持舒适自然的抬起幅度；保持静态，不改变原有领口、袖子或服装结构。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "正面错胯站姿",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物保持展示服装前片的站姿，一侧腿稳定承重，另一条腿轻轻错前并放松膝盖，髋部向承重侧小幅外移，肩线与髋部保持轻微自然错位，呈现柔和腰胯曲线。一只手轻贴腰侧，另一只手放松落在大腿外侧，手指自然贴合手臂；上身保持稳定舒展，服装前片、腰线与两侧轮廓清楚，保持自然静态。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "正面背后牵腕站姿",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物正面或轻微三分之四朝向镜头自然站立，双臂放松绕到腰后，一只手在身后握住另一只手腕并轻轻向后牵住，左右手可互换；肩背自然舒展，躯干保持稳定。髋部轻微错位，一侧腿自然承重，另一侧膝盖放松；手腕连接关系清楚，可从髋侧后方自然露出少许手部，双臂在腰后自然相接并保持肩、肘、腕连续。头部自然微倾或顺着身体朝向，保持静态人像姿势。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "正面手停颈侧",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物保持展示服装前片的姿态，一只手手指自然舒展，停在颈侧、下颌外侧或锁骨旁，面部五官清晰可见；另一只手放松停在腰侧或服装原有配饰旁。肩线轻微倾斜，躯干稳定，头部轻偏，颈部自然延伸并与肩线连贯；展示肩颈、服装领口与腰线，保留真实手指连接，不凭空添加颈饰或改变衣领。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "自然侧身",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物呈侧前三分之四站姿，胸口斜向镜头，服装前片与一侧轮廓自然可见；一侧腿略前、一侧腿略后，肩胯轻微错开以展示腰线和衣摆。头部与胸口同向，视线顺着身体朝向，颈部自然延伸，手部轻触衣料或配饰但不遮挡服装主体。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "端正坐姿",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "只使用当前场景中已经存在且合适的椅子、沙发、矮凳或榻榻米边缘坐下；若场景没有合适支撑面则改为自然站姿，不凭空增加家具。上身舒展，双腿并拢后自然斜向一侧；手部动作遵循套装已有道具与配饰，衣摆自然落下。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "椅上单腿斜伸",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "只坐在当前场景已经存在的稳固椅子、长凳或试衣凳上；躯干正面或略偏三分之四，背部自然舒展。一条腿从膝部向前方斜伸，另一条腿屈膝并稳定落地，双腿保持自然间距，膝踝连接和脚部方向自然；一只手轻放座面或椅侧，另一只手自然落在大腿或衣摆边缘，服装顺势垂落。保持稳定坐姿，双腿与镜头保持自然距离；若场景没有合适座位或服装不支持该腿部姿势，改为双腿斜向一侧的端坐。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "地毯跪坐",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物正面朝向镜头，在柔软地毯上双膝自然靠近跪坐，小腿向后收在身下，臀部自然落在脚跟上，双脚顺着小腿方向贴近地面；上身舒展直立，双手分别放在同侧大腿靠近膝部的位置，肩线轻微错位，展示服装前片与自然腰线。衣料顺势覆盖腿部，保持轻松稳定的静态跪坐。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "侧坐地面",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "坐在干净柔软的地面或地毯上，双腿收拢并自然转向身体一侧，一只手轻撑身侧保持平衡；上身舒展，不盘腿、不大幅分腿，服装结构清晰。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "单膝低姿",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "采用稳定的单膝低姿，一腿弯曲支撑、另一腿自然屈起，上身保持舒展；只有在套装下摆允许时执行，不拉扯或压住服装，避免夸张蹲姿。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "低位双膝跪蹲",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "在当前场景干净平整的地面做稳定低位双膝跪蹲，双膝自然弯曲并略微分开，与脚尖方向一致；小腿和脚部按当前鞋履自然落地，臀部降低至脚跟上方附近，上身保持舒展直立，双手轻放在大腿上方以稳定姿态。衣摆和长外套自然垂落，膝踝连接清楚，重心稳定，保持静态姿势。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "倚靠停留",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "仅轻靠当前场景中明确存在且位置合适的窗框、栏杆或墙面；若没有合适支撑物则保持自然站姿，不凭空增加墙、栏杆或道具。肩部放松，一腿自然微屈，身体重心稳定，手部动作遵循套装已有道具。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "台阶坐姿",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "坐在宽阔平整的台阶边缘，一条腿自然屈起、另一条腿顺着台阶放低；身体重心稳定，衣摆顺着台阶铺开但不遮住服装细节。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "伸手触景",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "身体微微转向一侧；仅在当前场景确实有近处枝叶、窗框或栏杆时，一只手自然抬起轻触该物件，否则手自然停在身侧。视线顺着动作方向，动作克制，不凭空增加道具。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "背后三分之四展示",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物以背后三分之四角度朝向场景纵深，背部和一侧身形自然呈现；肩线、胯部与头部朝向一致，头部自然朝向场景纵深，面部按背面构图留在画外。重心自然落在一条腿上，另一腿轻轻错后，髋部向一侧自然外移，展示后背剪裁、腰胯曲线和服装侧后方层次；保持静态、稳定、自然的站姿。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "纯侧身",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物一侧肩膀朝向镜头，胸口、髋部与头部朝向画面同一侧，保持稳定的侧面站姿；一条腿自然承重，另一条腿轻轻错开，双手放松或轻触服装侧缝，展示腰线、腿部比例和服装侧面剪裁。头颈顺着躯干自然延伸，仅呈现自然可见的一侧五官。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "背对镜头",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物背部朝向镜头，肩线、胯部和头部朝向一致，头部自然朝向场景纵深，面部按背面构图自然留在画外；一侧腿自然承重、另一侧腿略错后，展示后背剪裁、腰线和衣摆层次；身体面向当前场景纵深；双手按场景已有支撑物或衣摆自然摆放，不凭空增加道具。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "沙发斜倚",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "只倚靠当前场景中已经存在的沙发、床沿或日间榻边；若没有合适的柔软支撑面则改为端坐，不凭空增加家具。由一侧前臂稳定支撑上身，双腿自然收拢；呈放松休息状态，不完全躺倒，不遮挡或压乱服装。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "安静低眸",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "头部自然微微低垂，闭眼或低眸，嘴唇保持放松；肩颈和下颌线自然连贯，双手放松并遵循套装已有动作。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "胸前拢衣",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "双手在胸骨上方自然收拢当前服装前襟或衣摆，手指轻柔交叠并与布料真实接触；头部自然低垂，肩线放松，衣料保持不透明和得体覆盖，不把构图中心转向裸露或身体解剖细节。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "窗边背影抬臂",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物背对镜头站在已经存在的窗边，双臂略微向上抬起或整理头发，肩线、胯部和头部朝向一致，头部自然朝向窗外；背部、服装后侧和手臂连接自然，不凭空增加窗户或设备。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "栏杆侧后方倚靠",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物以侧身或侧后三分之四角度倚靠当前场景已有的栏杆，双手自然搭在栏杆上，身体向画面内微倾；肩线、胯部和头部方向连贯，头部沿身体朝向自然停留，稳定展示服装侧后方轮廓，不凭空添加栏杆。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "扶墙侧身微弯",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物以侧后三分之四角度站在当前场景已经存在的墙面、门框或窗框旁，靠近支撑面的一只手抬到肩部以上轻扶，另一只手自然整理腰侧或衣摆；髋部向外略推，腰部形成自然S曲线，一条腿承重、另一条腿膝盖放松微屈，脚尖轻触地面以展示侧腰、胯线和服装侧面剪裁。采用贴近的侧后方近中景，允许只露半边脸，肩胯保持自然错位，重心稳定，不凭空增加墙面或道具。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "背身扶墙微弯",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物背向镜头并略偏向一侧，站在当前场景已经存在的墙面、门框或窗边；双手分开抬到肩部以上自然扶住支撑面，手臂顺着墙面延伸，从髋部做明确但舒适的前倾，髋部后移、双膝微屈以保持重心，形成背部、腰线与衣摆的自然曲线。镜头从背后偏侧的略低处取贴近近中景，优先展示后背剪裁、腰胯线条和服装后侧；头部顺着躯干方向自然朝向支撑面。保持稳定的静态支撑，腰背沿自然曲线舒展，不凭空增加支撑物。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "侧边支撑前倾",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物站在当前场景已经存在的窄竖向侧边旁，例如门框窄边、墙角、柱子侧面或柜体侧板；身体侧面或背侧朝向镜头，胸口和肩部朝向侧边支撑物。双手同时扶住同一条窄侧边：两只手都在肩部至头部附近接触并支撑同一边缘，位置可相邻或轻微上下错开；两只手清楚压扶边缘，双臂共同承担身体前倾的支撑力。头部靠近并朝向侧边，视线落在支撑边附近，可只见侧脸、由手臂或头发自然遮住面部，也可完全不露脸。从髋部明显但舒适地向前倾，臀胯向后外移，双膝微屈稳定重心，形成清楚的前倾斜线和自然腰胯曲线，突出侧腰、臀胯、腿部比例和 COS 服装侧后方剪裁；保持稳定静态支撑。采用贴近的竖幅近景或近中景，双手始终共同扶住同一条窄侧边。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "侧身扶边外推腰胯",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物站在已有的门框侧边、墙角、廊柱侧面或栏杆立柱旁；一只手在较高处轻扶侧边，另一只手自然停在腰侧或轻拎衣摆。支撑边位于身体前侧，肩胸、骨盆与脚尖整体朝向支撑边，胸口迎向支撑边，背部朝向外侧机位；镜头从侧面或侧后方观察身体。扶边侧肩部位于接触手的后下方，上臂经自然弯曲的肘部向前上方连到前臂与手掌，掌面自然贴住侧边；肩、肘、腕、掌处在同一侧并自然连贯。承重腿保持稳定，另一腿向后错开或膝盖放松，髋部向远离支撑边的一侧自然外推，肩胯轻微错开形成柔和S曲线，展示侧腰、臀胯和服装侧面层次。头部顺着胸口方向，可保留自然侧脸或半边脸；画面采用贴近近中景，侧边结构清楚可见。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "背身侧边前倾",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物背向镜头并偏向一侧，靠近当前场景已有的门框侧边、墙角、柱子侧面或窄栏杆边缘；一侧手臂在较高处扶住侧边，另一只手可在较低处轻触同一支撑边或整理后腰衣料。身体从髋部明显但舒适地前倾，髋部后移，一条腿承重、另一条腿向后错开，膝盖微屈并保持稳定，突出后腰、臀胯曲线和服装后侧垂坠。镜头从背后偏侧的近中景或轻低机位拍摄，允许露出侧脸轮廓或由发丝自然遮住面部；头部顺着躯干方向，腰背保持自然连贯的弧线和稳定支撑。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "背身偏侧展示后腰",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物背对镜头并保持背后三分之四角度，站在当前场景已有的窄侧边、门框或柱边；一只手轻扶侧边或搭在边缘，另一只手自然整理腰后或衣摆，两手分别落在侧边与腰后。重心落在一条腿上，另一条腿自然错后，髋部轻轻向一侧外移，肩胯形成自然错位，清楚展示后腰、臀胯、腿部线条和服装背面剪裁。采用贴近的背后偏侧近中景，允许半边脸自然露出或完全不露脸，头部与肩背自然同向；使用静态近距离构图。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "坐姿侧腰展示",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "坐在当前场景已经存在的椅子、长凳或矮榻边缘，身体向一侧自然转开并由一只手轻撑，另一侧手整理腰前衣料；一条腿自然屈起、另一条腿顺势放低，展示侧腰、腰线和服装层次，肩颈放松，腰背舒展，肩胯保持自然错位，不凭空增加家具。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "缘侧扶手侧颜",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物站在已有的缘侧或廊檐扶手旁，面部保持自然侧颜并望向远方；一只手轻搭扶手，另一只手轻捏腰前衣料，重心偏向扶手一侧，肩腰轻微自然错位，头部顺着肩线朝向远方。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "椅上抬膝",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "坐在当前场景已经存在的椅子或软垫上，一只膝盖自然抬起并靠近镜头，双手放在衣摆附近；背部有稳定支撑，腿部和脚部连接自然，不凭空增加椅子，不把膝盖或身体裁成畸形。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "前倾伸手",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "上半身自然向镜头前倾，双手从身体两侧向镜头前方伸出但保持属于主角自身，肩膀放松、手腕和手指连接自然；头部微微低垂，视线柔和向下，不出现摄影者手臂、自拍设备或第二人物。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "正面前倾近镜比V",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物正面站立，双脚自然前后错开，一侧膝盖放松；从髋部轻轻向镜头前倾，让脸和上身靠近镜头。一只手臂自然向前伸出，在镜头附近清楚地比出 V 手势，近处手掌因透视略大但不遮住眼睛或面部；另一只手自然停在腰侧或身旁，不再做第二个手势。头部轻微偏斜，视线自然看向镜头附近，表情保持轻松；肩颈放松，手腕与五指连接正确，前倾幅度克制，保持稳定静态，不出现摄影者肢体、手机或额外手臂。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "侧向单膝跪姿抬臂",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物在当前场景已有的平整地面采取稳定单膝跪姿：一侧膝盖与小腿自然落地承重，另一侧脚掌稳稳踩地、膝盖弯曲抬起；身体朝镜头斜侧约三分之四方向，腰胯与肩线自然错开，躯干舒展。靠外侧的一只手臂弯曲举至头侧上方，手停在发侧附近，另一只手自然落在抬起的大腿或腰侧作为平衡，服装主体清晰可见；头部随身体方向轻偏，视线自然落在侧前方，可由发丝自然遮住部分面部。膝、踝和支撑关系清楚，重心稳定，保持单膝跪姿的静态支撑，颈部与肩线自然连贯。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "正面双臂抬起轻仰",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物正面或轻微三分之四朝向镜头自然站立，双臂抬至头部两侧或头顶外缘，肘部向外舒展，双手分别停在发侧或头后上方，手指放松并分置两侧。肩颈舒展，腰胯轻轻偏向一侧，上身从髋部自然微仰，头部顺着脊柱略微抬起；膝盖放松，重心稳定，身体保持舒适活动幅度。脸可被前臂或发丝自然局部遮挡，不为露脸改变手臂位置或头部方向；手臂和服装轮廓清楚，作为静态姿态展示。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "抬臂靠墙侧背前倾",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物面向当前场景已有的墙面站立，身体侧面偏背朝外；靠近墙面的一侧手臂屈肘举过头顶，肘部与前臂贴住墙面支撑，手自然停在后脑附近，另一只手沿身侧放松，可被躯干遮挡。双脚离墙适当距离稳稳站立，膝盖微松，髋部后移，上身从髋部向墙面舒适前倾，形成连贯的侧腰与服装侧后方轮廓。头部顺着胸口朝向墙面，面部可被头发或抬起的手臂自然遮挡；保持静态轻靠，支撑手臂保持单侧屈肘、肩肘腕连续，腰背保留自然弧度。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "跪坐后撑仰身",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物在当前场景已有的柔软地毯上侧向跪坐，双膝自然靠拢落地，小腿向后收拢、脚背贴地，臀部轻落脚跟。双手分别放在髋部后方的同一地毯上，手掌稳稳撑住，双臂共同支撑，上身自然轻后倾、胸口舒展；近侧手掌与手臂连接清楚，远侧手可按透视被身体部分遮挡，双手共同支撑身体。头部随躯干轻仰，视线自然落在侧上方；腰背保留自然弧线，臀部稳定落在脚跟上方，保持静态坐姿。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "床上自然熟睡",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物自然躺在当前场景已有的床铺上熟睡，眼睛闭合，呼吸放松，头发和衣料有真实睡乱褶皱；被子、枕头或毯子自然遮挡身体，四肢连接完整，不摆拍、不睁眼直视镜头、不出现额外人物或设备。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "清透自然妆造",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "妆面清透自然，眉眼线条干净，底妆保留真实皮肤纹理，唇色柔和，与服装色彩协调。",
+      "description": "妆容",
+      "aliases": [
+        "自然妆",
+        "清透自然妆",
+        "淡妆"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "柔和女性化妆造",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "妆容柔和细腻，眼下和唇部带轻微暖粉色，睫毛自然清楚，整体温柔但不过度浓艳。",
+      "description": "妆容",
+      "aliases": [
+        "柔和妆",
+        "温柔妆"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "明亮清新妆造",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "妆面明亮清新，肤色均匀有自然光泽，眼妆轻盈，唇色清爽，适合日光和浅色服装。",
+      "description": "妆容",
+      "aliases": [
+        "清新妆",
+        "明亮妆"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "暖调腮红妆造",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "以暖杏和淡珊瑚色为主的轻妆，腮红自然晕开，眼神柔软，保留鼻梁、嘴唇和皮肤细节。",
+      "description": "妆容",
+      "aliases": [
+        "暖调腮红",
+        "暖妆"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "冷调雾面妆造",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "冷调低饱和雾面妆，眉眼轮廓清晰但不过重，唇色克制，妆面保留真实质感与自然明暗过渡。",
+      "description": "妆容",
+      "aliases": [
+        "冷调雾面",
+        "冷妆"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "舞台精致妆造",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "精致但真实的舞台妆，眼线和睫毛略有强调，唇色与服装呼应，轮廓清晰，不使用夸张荧光或厚重面具感。",
+      "description": "妆容",
+      "aliases": [
+        "舞台妆",
+        "精致妆"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "古典清雅妆造",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "古典清雅妆面，眉形修长，眼妆细致克制，唇色低饱和，妆容与传统服装和发饰保持统一。",
+      "description": "妆容",
+      "aliases": [
+        "古典妆",
+        "古风妆"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "暗色哥特妆造",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "暗色系精致妆容，眼部轮廓略深、唇色偏莓红或深玫瑰，面部仍保持清晰自然，不做骷髅或夸张伤妆。",
+      "description": "妆容",
+      "aliases": [
+        "哥特妆",
+        "暗色妆"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "俏皮彩色妆造",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "轻快俏皮的彩色点缀妆，眼尾或眼影带少量与服装呼应的颜色，底妆清透，表情和五官保持真实。",
+      "description": "妆容",
+      "aliases": [
+        "彩色妆",
+        "俏皮妆"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "座沿并膝悬腿",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "坐稳较高座沿，双膝轻轻靠近，小腿松弛悬下，双脚离地。两侧脚踝略有前后差，脚尖与脚踝自然放松，保持轻松坐姿。",
+      "description": "姿势",
+      "aliases": [
+        "并膝悬腿",
+        "并腿悬垂",
+        "双腿悬垂",
+        "双脚悬垂",
+        "座沿垂腿",
+        "悬腿",
+        "双脚悬空",
+        "椅上并膝垂腿",
+        "椅上并腿垂腿",
+        "并膝垂腿"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "座沿并膝分踝悬腿",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "坐稳较高座沿，大腿自然靠拢，双膝相邻，小腿分别向外下方舒展，脚踝间距略大于膝间距，形成清楚的上窄下宽倒V轮廓。双脚离地后自然放松、彼此分开；左右小腿分别顺接同侧脚，动作幅度克制。",
+      "description": "姿势",
+      "aliases": [
+        "并膝分踝",
+        "小腿倒V",
+        "倒V",
+        "倒V悬腿",
+        "倒V坐姿"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "座沿分踝双脚轻勾",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "坐稳较高座沿，大腿与双膝自然靠近，小腿从膝部向两侧小幅分开，脚踝间距略大于膝间距。双脚离地，两侧脚尖以舒适幅度向小腿方向轻勾，脚趾放松，双手轻扶身侧座面。",
+      "description": "姿势",
+      "aliases": [
+        "倒V双脚轻勾",
+        "分踝双脚勾起"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "并膝自然跪坐",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "双膝自然靠近落在平整硬质地面上，小腿顺势向后放平，臀部轻落脚跟，上身自然直立。膝盖与脚踝朝向和腿部线条自然一致。",
+      "description": "姿势",
+      "aliases": [
+        "跪坐",
+        "双膝跪坐",
+        "坐在脚跟上"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "直身轻侧跪姿",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "双膝轻轻靠近并稳落平整硬质地面，小腿向后自然放平，臀部轻轻离开脚跟，大腿与髋部向上舒展。身体轻侧转，一膝比另一膝稍向前错开，保持松弛直身跪姿。",
+      "description": "姿势",
+      "aliases": [
+        "直身跪姿",
+        "直身跪",
+        "高跪姿",
+        "并膝直身跪姿",
+        "镜前并膝跪姿",
+        "镜前直身跪姿",
+        "跪立"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "椅上叠腿斜伸",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "自然坐稳椅座，右大腿轻搭在左大腿靠近膝部的位置，右膝位于交叠点上方，右小腿向斜前方舒展并连到悬空的右脚；左小腿从下方左膝落向地面，左脚着地。两脚前后错开，髋部稳定，双手轻搭椅座两侧。",
+      "description": "姿势",
+      "aliases": [
+        "椅上大腿交叠斜伸",
+        "椅上翘腿斜伸"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "椅上并膝同向斜放",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "自然坐稳在有靠背的椅面，双膝轻轻靠近并一同转向身体一侧；两条小腿保持平行、朝同一方向斜放，双脚分别自然落在地面，不交叉、不相叠。髋部稳定，上身轻松，双手自然放在椅面两侧。",
+      "description": "姿势",
+      "aliases": [
+        "并膝同向斜放",
+        "椅上并膝斜放",
+        "椅上平行腿斜放"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "床面屈膝并腿",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "仰卧在宽而平整的软面上，髋部与大腿自然由支撑面承托，双膝舒适弯曲并靠近，小腿大致平行，双脚自然落在同一支撑面上。双腿放松，沿同侧髋膝踝连续，脚尖方向与小腿自然一致；双手留在腿部构图之外。",
+      "description": "姿势",
+      "aliases": [
+        "床上屈膝并腿",
+        "平躺屈膝并腿",
+        "床面并膝屈腿"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "座沿单脚轻勾",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "坐稳较高座沿，双膝自然靠近，两条小腿松弛悬下。右小腿比左侧稍向前，右脚尖舒适地轻勾，左脚放松下垂；双脚均离地，脚踝前后错开而不交缠。髋部由座面承托，双手轻放座面两侧，保持随意坐稳的状态。",
+      "description": "姿势",
+      "aliases": [
+        "单脚轻勾",
+        "一脚轻勾一脚下垂",
+        "座沿单脚勾起"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "座沿并膝斜垂",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "坐稳较高座沿，髋部轻转向一侧，双膝自然靠近并略有前后错位，两条小腿顺势向同一侧斜垂。双脚离地，脚踝自然相邻，脚尖随重力放松；双腿保持同向。",
+      "description": "姿势",
+      "aliases": [
+        "并膝斜垂",
+        "并腿斜垂",
+        "座沿斜垂腿"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "坐姿双膝轻错位",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "自然坐稳当前场景已选的同一座面，双大腿轻靠近，右膝稍向前、左膝稍向后，形成轻微前后层次。右脚随右腿略向前，左脚靠近座下落地，两脚均有地面承托；小腿各自舒适弯曲、左右间距自然，髋部获得稳定承托，上身放松。",
+      "description": "姿势",
+      "aliases": [
+        "双膝轻错位",
+        "坐姿错膝",
+        "双膝前后错位"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "并膝坐姿轻捏大腿",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "自然坐稳座面，双大腿轻轻靠近、双膝相邻，小腿松弛落向座前地面。本人一只手从腰侧自然落到同侧大腿中段，拇指与其余手指轻轻捏住一小处皮肤或隔着当前袜料轻压，形成轻微自然凹陷；不拉扯衣物，不把手伸入两腿之间，另一只手留在取景外。",
+      "description": "姿势",
+      "aliases": [
+        "并膝轻捏大腿",
+        "轻捏大腿",
+        "轻掐大腿",
+        "捏腿坐姿"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "自视并腿双膝轻错位",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "自然靠坐稳固座面，双大腿轻轻靠近，右膝比左膝稍向前，两侧膝部有小幅前后和高低差。小腿顺势落向座前地面，两脚各自承重；双腿不交叉、不翘起叠腿，不把一只膝盖收至胸前。",
+      "description": "姿势",
+      "aliases": [
+        "自视并膝错位",
+        "第一人称并膝错位",
+        "自视错膝坐姿",
+        "自拍双膝错位"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "镜前侧坐屈膝叠小腿",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "臀部坐稳宽软地毯，上身自然直立并略侧转，双腿舒适屈膝收向身前偏一侧。近侧小腿斜横在另一条小腿前上方，交叠处前后层次清楚；两侧脚踝错开，近侧脚底随角度部分朝向镜面，远侧腿脚由近侧小腿自然遮挡。重心留在臀部，双膝与小腿自然朝向身前，脚底按腿部自然方向部分可见。",
+      "description": "姿势",
+      "aliases": [
+        "镜前侧坐叠小腿",
+        "镜前屈膝叠小腿",
+        "侧坐屈膝叠小腿"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "镜前分膝收腿双脚相靠坐",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "臀部坐稳宽软地毯，上身自然直立，双膝舒适弯曲、抬起并向两侧展开，小腿从各自膝部斜向身前中央收拢。双脚内侧靠近并略有前后差，脚部外缘自然接触地毯，脚底斜朝镜面；双腿各自沿同侧髋、膝、踝连续，膝部保持抬起，双脚轻松相靠。",
+      "description": "姿势",
+      "aliases": [
+        "镜前分膝收腿·双脚相靠坐",
+        "镜前分膝收腿",
+        "镜前双脚相靠坐",
+        "分膝收腿双脚相靠坐"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "椅上并腿微错膝斜俯自拍",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "自然坐稳椅面，臀部和大腿后侧由同一座面承托，两条大腿轻轻靠拢并近乎平行，双膝仅小幅前后错开。小腿越过座沿后顺势向下落向地面，双腿沿同侧髋、膝、踝自然连续；上身放松，髋部稳定贴合座面。",
+      "description": "姿势",
+      "aliases": [
+        "椅上并腿微错膝·斜俯自拍",
+        "椅上并腿微错膝",
+        "椅上并腿斜俯自拍"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "软面自然分膝跪姿",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "双膝稳落同一柔软平面，间距略小于髋宽，一膝可稍靠前；两条大腿从髋部顺势下落到各自膝部，小腿向后贴住软面。臀部离开脚跟，上身直立放松，手轻放身侧，不做弓步、劈叉或大幅度拉伸。",
+      "description": "姿势",
+      "aliases": [
+        "分膝跪姿",
+        "床面分膝跪姿",
+        "床上分膝跪姿",
+        "自然分膝跪立"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "半躺同向屈膝",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "上身半躺倚住软靠，髋部与两腿留在同一宽软面内。双膝舒适弯曲，两腿一同轻倒向身体一侧，一膝比另一膝略向前，形成松弛的同向弧线；小腿与脚顺势由软面承托，双手自然停在主要腿部轮廓之外。",
+      "description": "姿势",
+      "aliases": [
+        "半躺屈膝",
+        "半靠同向屈膝"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "站姿重心侧移",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "自然站在稳固家具旁，左腿承托主要重心，右腿放松微屈并稍向前，右脚轻落地面，双脚自然分开。髋部随承重轻微侧移，上身松弛，双臂按拍摄方式自然放置。",
+      "description": "姿势",
+      "aliases": [
+        "单腿承重站姿",
+        "放松微屈站姿"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "椅上单脚搭低脚凳",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "自然坐稳在单椅座面，一条腿舒适屈膝，脚掌完整放在椅前低脚凳上；另一条腿自然屈膝，脚掌稳稳落在地面。两腿保持分开且各自顺接同侧脚，不交叉、不悬空；髋部稳定，双手轻放椅面两侧。",
+      "description": "姿势",
+      "aliases": [
+        "单脚搭脚凳",
+        "椅上搭脚凳",
+        "椅子脚凳坐姿"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "并腿交踝站立",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "自然站在稳固家具旁，双膝轻轻靠近，右脚踝从前方轻搭过左脚踝，左腿承托主要重心；两脚轻触地面，双腿沿同侧髋、膝、踝自然连续。一手松弛搭在已有家具边沿，上身自然舒展。",
+      "description": "姿势",
+      "aliases": [
+        "交踝站立",
+        "站立交踝",
+        "并腿交踝"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "单腿前伸点地",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "左腿自然站稳承重，右腿向斜前方舒适伸出，右脚尖轻点地面、脚跟略抬；双腿保留自然间距，髋部稳定，上身放松。",
+      "description": "姿势",
+      "aliases": [
+        "站立前伸点地",
+        "前伸脚尖点地"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "侧身前后错步",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "身体自然侧站，肩髋朝向一致，双脚沿前后方向错开约半步，左腿承重、右腿略前，双脚均落在地面；双膝放松并与脚尖朝向自然一致，髋部顺着身体朝向侧转，保持静态站稳。",
+      "description": "姿势",
+      "aliases": [
+        "侧身错步站立",
+        "侧向前后错步"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "扶椅后屈单腿",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "站在稳固椅子旁，一手轻扶椅背，左腿稳稳站在地面承重，右膝向后舒适弯曲、右脚离地抬起；右大腿自然向下，弯曲幅度舒适，整体保持静态放松。",
+      "description": "姿势",
+      "aliases": [
+        "扶椅屈腿",
+        "扶椅后抬脚"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "单脚搭低凳",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "保持站立，左脚稳稳落在地面承重，右膝舒适弯曲，右脚掌完整踩在面前稳固的低脚凳上；髋部保持站立高度，一手轻扶身旁已有家具边沿，双腿自然分开。",
+      "description": "姿势",
+      "aliases": [
+        "站立单脚搭凳",
+        "站姿单脚踩凳"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "扶边轻踮脚",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "双腿自然伸展、双脚间距舒适，脚掌前部稳稳接触地面，双脚脚跟仅轻抬一小段；身体重心稳定，脚趾自然放松，呈现静态日常站姿。",
+      "description": "姿势",
+      "aliases": [
+        "扶边踮脚",
+        "站立轻踮脚"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "并腿自然平伸",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "仰卧在宽长软面上，髋部、双腿和脚跟均由同一软面承托，两条腿轻轻靠近并平行向前伸展，膝部放松、脚尖朝向自然，不悬空抬腿、不交叉。",
+      "description": "姿势",
+      "aliases": [
+        "仰卧并腿平伸",
+        "平躺双腿伸直"
+      ],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "直腿轻交踝",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "仰卧在宽长软面上，双腿舒适伸展，右脚踝轻放在左脚踝上方，仅在脚踝附近形成小幅交叠；两膝自然分开，左脚跟与软面接触，双腿由软面承托。",
+      "description": "姿势",
+      "aliases": [
+        "仰卧交踝",
+        "平躺轻交踝"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "单膝屈起单腿平伸",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "仰卧在宽软面上，右腿舒适屈膝抬起，右脚掌踩稳同一软面；左腿沿软面自然伸直，左脚跟由软面承托。两腿各自沿同侧髋、膝、踝连续，上身保持仰卧，双手自然置于身体两侧。",
+      "description": "姿势",
+      "aliases": [
+        "仰卧单膝屈起",
+        "平躺一屈一伸"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "仰卧双膝轻错位",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "仰卧在宽软面上，双膝舒适弯曲，右脚比左脚稍靠近髋部，使右膝略高于左膝；双脚掌均踩稳同一软面，两膝保持小幅错位与舒适间距，双腿各自连贯自然。",
+      "description": "姿势",
+      "aliases": [
+        "仰卧双膝错位",
+        "平躺屈膝错位"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "双腿并拢微屈",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "身体侧卧在宽长软面上，髋部侧面与下侧腿由软面承托，双膝舒适微弯，上侧腿轻放在下侧腿上方，两脚顺势自然叠放。上下腿保留前后层次，远侧腿沿侧卧方向自然位于近侧腿上方。",
+      "description": "姿势",
+      "aliases": [
+        "侧躺并腿微屈",
+        "侧卧双膝微屈"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "上腿屈膝前放",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "身体侧卧在宽长软面上，下侧腿沿软面自然伸展，上侧腿舒适屈膝并移到身体前方，上侧膝部和小腿自然落在同一软面；两腿分别沿同侧髋、膝、踝连续，髋部与下侧腿稳定由软面承托。",
+      "description": "姿势",
+      "aliases": [
+        "侧躺上腿前放",
+        "侧卧上腿屈膝"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "双腿前后错伸",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "身体自然侧卧，下侧腿顺着宽长软面伸展，上侧腿同样放松伸展但稍向身体前方错开，两腿都留在软面范围内。双膝微松，脚踝自然错开，侧卧重心稳定，腿部动作幅度轻柔。",
+      "description": "姿势",
+      "aliases": [
+        "侧躺错腿平伸",
+        "侧卧双腿错伸"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "双腿平伸",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "自然俯卧在宽长软面上，腹部、髋部和大腿前侧由软面承托，双腿向后舒适平伸，膝部放松，双脚沿腿线自然停在软面上。腰背保持自然曲线，臀部与双腿由软面承托。",
+      "description": "姿势",
+      "aliases": [
+        "俯卧双腿平伸",
+        "趴着双腿伸直"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "单腿屈膝抬脚",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "自然俯卧在宽长软面上，腹部、髋部与双大腿贴住软面，左腿向后平伸；右膝留在软面，右小腿舒适向上弯起，右脚自然放松。腰背保持自然曲线，右膝由软面承托，脚与髋部保持舒适距离。",
+      "description": "姿势",
+      "aliases": [
+        "俯卧单腿抬脚",
+        "趴着单腿屈膝"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "双腿屈膝错落",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "自然俯卧在宽长软面上，髋部与双大腿均由软面承托，两膝留在原处，两条小腿舒适向上弯起。左右膝弯曲角度略有差别，两脚一高一低、彼此分开，脚踝顺着小腿方向自然延伸，腰背保持自然曲线。",
+      "description": "姿势",
+      "aliases": [
+        "俯卧双腿屈膝",
+        "趴着双脚错落抬起"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "靠垫并腿平伸",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "上身半躺倚住稳固软靠垫，髋部留在宽长软面内，两腿沿同一软面自然舒展，双膝放松且左右保留轻微错位，脚踝放松、脚跟由软面承托；双脚沿身体方向自然延伸，与镜头保持正常透视距离。",
+      "description": "姿势",
+      "aliases": [
+        "半躺并腿平伸",
+        "半靠双腿伸展"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "单膝屈起",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "上身半躺倚住软靠垫，左腿沿宽软面自然伸展，右腿舒适屈膝、右脚掌踩稳同一软面。髋部稳定，双手自然留在身体两侧，双腿分别沿同侧髋、膝、踝连贯延伸。",
+      "description": "姿势",
+      "aliases": [
+        "半躺单膝屈起",
+        "半靠一屈一伸"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "双脚搭脚凳",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "上身半靠沙发软垫，髋部由沙发座面稳稳承托，两腿向前舒适伸展，小腿下部和双脚搭在紧邻沙发的宽软脚凳上。双腿自然分开，双膝微松，脚凳高度与座面接近，腿脚由脚凳完整承托。",
+      "description": "姿势",
+      "aliases": [
+        "半躺脚凳承腿",
+        "半靠双脚搭凳"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "侧向跪坐",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "自然跪坐在平整硬质地面上，双膝靠近并落稳，小腿一同收向身体右侧，臀部轻落在双腿左侧的平整硬质地面。上身直立放松，一手轻搭同侧平整硬质地面保持稳定，膝踝顺着小腿方向自然延伸。",
+      "description": "姿势",
+      "aliases": [
+        "双腿侧收跪坐",
+        "腿侧软面跪坐"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "单膝跪地",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "左膝与右脚掌直接落在同一块平整硬质地面上，所有接触点高度一致；左小腿向后沿地面自然放平，右脚向前踩稳、右膝舒适弯曲。髋部保持低而稳定，一手掌自然撑在左膝旁的同一地面上，手腕与前臂方向连贯。",
+      "description": "姿势",
+      "aliases": [
+        "单膝跪",
+        "一膝跪地一脚踩地"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "跪坐轻前倾",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "双膝靠近落在平整硬质地面，小腿向后放平，臀部轻坐在脚跟；上身仅小幅前倾，双手掌自然扶在膝前同一平整硬质地面上。手腕与手臂连接清楚，臀部由脚跟稳定承托，前倾幅度轻柔自然。",
+      "description": "姿势",
+      "aliases": [
+        "跪坐前倾扶垫",
+        "坐脚跟轻前倾"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "池沿侧坐后撑",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "坐在当前泳池已有的干燥宽池沿上，臀部与座面稳定贴合，双腿靠近后自然偏向一侧；一只手在身侧后方撑住池沿，另一只手轻放大腿或同侧座面，肩线略倾，上身舒展，头部轻偏向画外。双腿可自然垂在池沿外侧，不要求脚接触水面、不自动下水，服装保持原有结构与覆盖。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "背侧撑台回望",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "站在已有洗手台前，身体背侧朝向镜头，双脚稳定落地，上身从髋部小幅前倾，双手分开放在宽台沿上轻撑；肩颈与头部向同一侧自然转动，近侧面部从肩外自然可见，颈部沿肩线舒展。双手保持撑台，不另加持物手，服装随动作自然垂落。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "正面轻撑台沿",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物正面或侧前三分之四站在已有洗手台沿旁，一只手自然轻撑台沿，另一只手放松停在身侧，双脚稳定承重；肩胯轻微错开，头部随躯干自然轻偏。手指与台沿接触清楚，不抓扯衣物、不持手机或改变当前COS服装。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "后排自然靠坐",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "自然坐靠在当前车内后排座椅上，肩背由椅背承托，肩线轻微倾斜，头部随肩颈自然轻偏；双手放松落在腿上或同侧座面，腿脚在近景取景之外保持普通坐姿。保持原有服装、头饰与发型，不站起、不跪坐、不在狭窄车厢中伸展四肢。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "后排扶发坐姿",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "自然坐靠在当前车内后排椅背上，肩线略斜，一只手轻停在同侧太阳穴外侧自然扶发，不压眼或遮住五官；另一只手放松落在腿上，头部轻偏。保持当前COS发型与头饰，不重新梳发或添加配饰；腿脚保持正常坐姿，不抬到镜头前。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "贴地近距仰拍自然站姿",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物保持自然站立，一侧腿自然承重，另一条腿轻轻错后或放松膝盖，肩线放松，双手自然停在衣摆或腰侧；不摆证件照式并脚站姿。镜头构图固定为贴近地面的低机位近距离强仰拍：机位明显低于膝盖并从下往上看，人物从头部拍到大腿中段且占据画面大部分，不改成平视、轻微仰拍、远景或全身照。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "床面侧卧轻靠",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物侧卧在当前场景已有的床面上，身体轴线自然形成斜线；近侧前臂轻撑床面以抬起肩胸，另一只手放松停在大腿外侧或床面，手指与手臂连接清楚。双膝自然微弯并轻轻错开，髋部、肩线和头颈方向连贯，腿部与床面的承托关系明确；视线自然投向镜头附近，颈部沿肩线延伸。保持稳定的侧卧支撑，上身与髋部自然协调，保留当前 COS 服装结构与覆盖，不虚构场景中不存在的床品。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "镜前侧身整理发丝",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物站在场景已有的镜面前，身体朝向镜子并以三分之四侧身呈现；重心自然落在一条腿上，另一腿放松错前，肩胯轻微错开。一只手抬至耳侧轻整理发丝，另一只手自然停在腰侧，不额外触碰镜面或持物；头部顺着肩线面向自己的倒影，视线落在镜中本人，颈部自然延伸并与肩线连贯。保持静态轻松的站姿，保留当前 COS 服装结构与覆盖。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "软面半躺后撑",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物臀部落在当前场景已有且足够宽的承托面上，上身从髋部自然轻后倾，身体轴线在画面中略呈对角线。一只手放在同侧髋部后方的承托面上，手掌与肩、肘、腕形成连续自然的支撑关系；另一只手放松轻停腰侧或同侧髋旁。头颈顺着躯干自然微抬，朝向斜前上方的镜头。保持静态坐靠，腰背沿自然曲线舒展；画外腿部自然放松，不额外指定跪姿或伸腿动作。保留当前 COS 衣装的结构与覆盖。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "半躺轻捏衣摆",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物臀部落在当前场景已有且足够宽的承托面上，上身从髋部自然轻后倾，身体轴线在画面中略呈对角线。一只手放在同侧髋部后方的承托面上，手掌与肩、肘、腕形成连续自然的支撑关系；另一只手仅在当前服装本身有可活动的上衣下摆时，轻捏腰侧自由下摆，手指与布料接触清楚，衣摆只有轻微横向牵引，不大幅提起、不拉领口或改变服装。若服装没有合适的自由下摆，空闲手放松轻停腰侧或同侧髋旁，不凭空生成短上衣。头颈顺着躯干自然微抬，朝向斜前上方的镜头。保持静态坐靠，腰背沿自然曲线舒展；画外腿部自然放松，不额外指定跪姿或伸腿动作。保留当前 COS 衣装的结构与覆盖。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "白边照片前倾破框",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "画面中有一张边缘清楚的白边矩形照片。人物原本位于照片画面内，上身从照片平面向镜头前倾探出，头部和肩部越过边框，腰部以下仍留在照片内部，形成明确的前后层次。一只手搭压在照片底部白边靠中间的位置，另一只手搭住左侧白边；两只手分别接触不同边缘并共同支撑前倾的上身，手腕、手指和手臂连接自然。人物面向镜头，身体保持稳定的静态支撑，不穿过边框，不把照片边框变成窗框，不增加额外肢体或摄影者的手。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "照片上下沿探身破框",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物位于一张有清晰上下边缘的照片画面内，上身越过照片平面向镜头探出，腰部以下仍留在照片内部。一只手臂从肩旁抬起，手掌搭扶照片上沿；另一只手臂朝镜头前方伸出，手掌张开并搭在照片下沿，近处手掌略大但手腕和五指结构完整自然。上、下两处支撑点高低分明，共同承托前倾的肩胸，人物面向镜头并保持稳定静态姿势；不穿过边框，不把两只手放到同一边，不增加额外手臂或摄影者肢体。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "顶拍抬眼错胯站姿",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物在当前场景中自然站立，双脚前后错开并稳定承重，一侧膝部放松；肩线与髋部轻微错开，使身体形成舒展的斜向线条。一只手抬到头侧，轻触当前发型或头饰边缘，另一只手自然停在腰侧或大腿外侧；手臂彼此分开，手指和肢体连接清楚。下巴微抬并看向正上方镜头，颈部沿脊柱自然延伸；保留当前 COS 服装、发型和配饰，不添加道具或改变穿搭。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "椅上舒展坐姿",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "人物坐在当前场景已有且稳固的椅子、长凳或试衣凳上，臀部稳定落在座面前半部，上身向上舒展并轻微侧弯。一只手抬至头侧轻触发丝，另一只手臂越过头顶自然伸展，双肩保持放松，手指和手臂连接清楚；双膝自然靠近，小腿略微分开，双脚稳定落地。头部轻转看向镜头，腰背保持自然弧度，肩胯轻微错开；保留当前 COS 服装、发型和配饰，不拉扯衣物、不添加道具。若当前场景没有合适座椅，不使用此姿势。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "沙发侧坐并膝垂腿",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "坐稳已选座沿，臀部由同一座面稳定承托，上身自然直立；双膝轻轻并拢并向一侧自然偏转，小腿沿同侧膝踝顺势向前下方垂落，双脚轻松落地；肩膀放松，手部按已选拍摄方式自然放置。",
+      "description": "姿势",
+      "aliases": [
+        "沙发侧坐",
+        "沙发并膝侧坐",
+        "座沿侧坐并膝"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "坐姿脚踝轻叠",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "自然坐稳在座面靠前位置，双大腿轻靠近、双膝略有前后错位。一侧小腿顺势斜向前，近侧脚踝在另一侧脚踝前方轻轻交叠；双脚仍轻触同一平面地面，小腿沿各自膝踝连续，髋部保持座面承托。",
+      "description": "姿势",
+      "aliases": [
+        "椅上脚踝轻叠",
+        "坐姿交踝",
+        "并膝轻叠脚踝"
+      ],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "并膝坐姿轻触大腿外侧",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "自然坐稳座面，双大腿轻轻靠近、双膝相邻，小腿松弛落向座前地面。本人一只手从腰侧自然落到同侧大腿外侧，另一只手留在取景外；手掌沿衣料轻放，腿间保持自然距离。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "平整硬质地面自然分膝跪姿",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "双膝稳落平整硬质地面，间距略小于髋宽，一膝可稍靠前；两条大腿从髋部顺势下落到各自膝部，小腿向后贴住平整硬质地面。臀部离开脚跟，上身直立放松，手轻放身侧，动作幅度适中、支撑稳定。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    },
+    {
+      "id": "",
+      "name": "仰卧双腿自然舒展",
+      "category": "action",
+      "category_ours": "action",
+      "prompt": "仰卧在宽长软面上，髋部、大腿和脚跟均由同一软面承托，双腿沿软面自然舒展，双膝保持放松；左右腿留出舒适间距并轻微前后错位，脚踝放松，脚尖沿各自小腿自然延伸。",
+      "description": "姿势",
+      "aliases": [],
+      "image": "",
+      "use_image": false
+    }
+  ],
+  "defaults": {}
+}

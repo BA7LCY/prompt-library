@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "presets": [],
+  "fragments": [
+    {
+      "id": "3c127272c9822ab7c6fad12ec572674c",
+      "name": "蓬松发",
+      "category": "hair",
+      "category_ours": "hair",
+      "prompt": "头发看起来柔软蓬松。",
+      "description": "头发看起来柔软蓬松。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/3c127272c9822ab7c6fad12ec572674c.png"
+    },
+    {
+      "id": "961ddf192b172f9808941827ba1411ae",
+      "name": "凌乱发",
+      "category": "hair",
+      "category_ours": "hair",
+      "prompt": "头发凌乱、不整齐。",
+      "description": "头发凌乱、不整齐。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/961ddf192b172f9808941827ba1411ae.png"
+    },
+    {
+      "id": "4ad08a7f7cb1bc1f30d3f744809534d9",
+      "name": "半散开发型",
+      "category": "hair",
+      "category_ours": "hair",
+      "prompt": "原本扎好的头发有一部分散开。",
+      "description": "原本扎好的头发有一部分散开。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/4ad08a7f7cb1bc1f30d3f744809534d9.png"
+    },
+    {
+      "id": "66f6bede4b9bed912bfb440f0a078fa1",
+      "name": "发束翘起",
+      "category": "hair",
+      "category_ours": "hair",
+      "prompt": "一束或几束头发明显翘起。",
+      "description": "一束或几束头发明显翘起。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/66f6bede4b9bed912bfb440f0a078fa1.png"
+    },
+    {
+      "id": "c547b4f34508c46107b4bc6b31591024",
+      "name": "头发散开",
+      "category": "hair",
+      "category_ours": "hair",
+      "prompt": "头发大面积散开铺开。",
+      "description": "头发大面积散开铺开。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/c547b4f34508c46107b4bc6b31591024.png"
+    },
+    {
+      "id": "2db80fea2afb9da4d7dbc364a40e8867",
+      "name": "散开发型",
+      "category": "hair",
+      "category_ours": "hair",
+      "prompt": "原本扎起的头发已经散开。",
+      "description": "原本扎起的头发已经散开。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/2db80fea2afb9da4d7dbc364a40e8867.png"
+    },
+    {
+      "id": "ca5c47557cc80986103e3794f0a49925",
+      "name": "透视头发",
+      "category": "hair",
+      "category_ours": "hair",
+      "prompt": "头发呈半透明或透视效果。",
+      "description": "头发呈半透明或透视效果。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/ca5c47557cc80986103e3794f0a49925.png"
+    },
+    {
+      "id": "9d9d8e6a4298367043ccae77302ec811",
+      "name": "湿发",
+      "category": "hair",
+      "category_ours": "hair",
+      "prompt": "头发处于明显湿润状态。",
+      "description": "头发处于明显湿润状态。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/9d9d8e6a4298367043ccae77302ec811.png"
+    },
+    {
+      "id": "31ec965101ea4a18ad27e96740d48da3",
+      "name": "双角之间的头发",
+      "category": "hair",
+      "category_ours": "hair",
+      "prompt": "头发位于两只角之间。",
+      "description": "头发位于两只角之间。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/31ec965101ea4a18ad27e96740d48da3.png"
+    },
+    {
+      "id": "0d1aac0a6ab4c21106baf83a0d787fb6",
+      "name": "垂落头发",
+      "category": "hair",
+      "category_ours": "hair",
+      "prompt": "发束明显向下垂落。",
+      "description": "发束明显向下垂落。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/0d1aac0a6ab4c21106baf83a0d787fb6.png"
+    },
+    {
+      "id": "2554c05ee261e9c1e3d6c94fb68a3404",
+      "name": "头发搭肩",
+      "category": "hair",
+      "category_ours": "hair",
+      "prompt": "长发搭在肩膀前后。",
+      "description": "长发搭在肩膀前后。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/2554c05ee261e9c1e3d6c94fb68a3404.png"
+    },
+    {
+      "id": "919f1d1dcc5636fef36429af69a438b9",
+      "name": "头发穿过头饰",
+      "category": "hair",
+      "category_ours": "hair",
+      "prompt": "头发从帽子或头饰中穿出来。",
+      "description": "头发从帽子或头饰中穿出来。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/919f1d1dcc5636fef36429af69a438b9.png"
+    },
+    {
+      "id": "6f264ead44b36b73831138931a5ea83f",
+      "name": "散落发丝",
+      "category": "hair",
+      "category_ours": "hair",
+      "prompt": "有一束头发从整体发型中散落出来。",
+      "description": "有一束头发从整体发型中散落出来。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/6f264ead44b36b73831138931a5ea83f.png"
+    },
+    {
+      "id": "0eb267e0ebf48876a63e438e731fa5ad",
+      "name": "隔着头发可见眼睛",
+      "category": "hair",
+      "category_ours": "hair",
+      "prompt": "头发挡在前面，但眼睛仍被画出来看得见。",
+      "description": "头发挡在前面，但眼睛仍被画出来看得见。",
+      "aliases": [],
+      "use_image": false,
+      "image": "images/0eb267e0ebf48876a63e438e731fa5ad.png"
+    }
+  ],
+  "defaults": {}
+}
