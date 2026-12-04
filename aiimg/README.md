@@ -5,7 +5,7 @@
 | 目录 | 条目 | 配图 | 配图体积 |
 | --- | --- | --- | --- |
 | `aiimg/发型-hair/` | 14 | 14 | 1.2 MB |
-| `aiimg/衣柜-clothing/` | 2989 | 2057 | 176.3 MB |
+| `aiimg/衣柜-clothing/` | 2997 | 2057 | 176.4 MB |
 | `aiimg/场景-scene/` | 84 | 7 | 0.7 MB |
 | `aiimg/动作-action/` | 245 | 132 | 10.9 MB |
 | `aiimg/表情-expression/` | 199 | 189 | 16.6 MB |

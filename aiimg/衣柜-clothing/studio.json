@@ -38072,6 +38072,94 @@
       "aliases": [],
       "image": "",
       "use_image": false
+    },
+    {
+      "id": "",
+      "name": "Claude",
+      "category": "clothing",
+      "category_ours": "clothing",
+      "prompt": "米白色复古宫廷风长裙，采用高领蕾丝衬衣与黑色束腰马甲组合，搭配橘红色垂坠裙片、黑色拼接裙摆和精致的花卉刺绣。袖口与裙边层层叠叠的白色荷叶边，配合系带短靴，整体呈现出优雅的复古学院风。",
+      "description": "",
+      "aliases": [],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "ChatGPT",
+      "category": "clothing",
+      "category_ours": "clothing",
+      "prompt": "纯白色幻想系礼服，以修身立体胸衣为主体，搭配轻薄的露肩纱袖与不对称多层裙摆。裙身融入精致的银色绳结纹样、花卉装饰和半透明薄纱，侧边延伸出羽翼般的披帛结构，整体轻盈华丽，具有圣洁的幻想风格。",
+      "description": "",
+      "aliases": [],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "Grok",
+      "category": "clothing",
+      "category_ours": "clothing",
+      "prompt": "黑红配色的哥特式洛丽塔长裙，采用露肩泡泡袖、白色蕾丝荷叶领与紧身束腰设计。裙身以黑色为主，内衬呈现暗红色，搭配多层不规则裙摆、金色链条、金属扣饰与暗金刺绣，整体华丽而带有暗黑贵族气息。",
+      "description": "",
+      "aliases": [],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "DeepSeek",
+      "category": "clothing",
+      "category_ours": "clothing",
+      "prompt": "深蓝与纯白相结合的经典女仆装，采用长袖泡泡袖、白色蕾丝翻领、深蓝色收腰连衣裙与蓬松的多层裙摆。前方搭配宽大的白色围裙，腰后系有醒目的白色蝴蝶结，裙摆点缀金色刺绣与鲸鱼图案，整体清新、规整而具有辨识度。",
+      "description": "",
+      "aliases": [],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "Gemini",
+      "category": "clothing",
+      "category_ours": "clothing",
+      "prompt": "蓝紫渐变的未来幻想系短款服饰，以露腰短上衣搭配不对称短裙，外层延伸出两侧飘逸的长款披风式衣摆。服装采用深蓝、紫色与白色拼接，搭配星星图案、几何装饰、垂坠流苏、独立式长袖套与厚底长靴，整体具有浓厚的星空魔法风格。",
+      "description": "",
+      "aliases": [],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "Qwen",
+      "category": "clothing",
+      "category_ours": "clothing",
+      "prompt": "蓝白配色的新中式古风长裙，采用交领内搭、宽袖外袍与多层长裙组合。外层披着深蓝色宽袖长披风，衣缘装饰精致的传统回纹与花卉刺绣，腰间搭配绳结、玉饰与流苏，整体呈现出典雅的东方古典韵味。",
+      "description": "",
+      "aliases": [],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "Kimi",
+      "category": "clothing",
+      "category_ours": "clothing",
+      "prompt": "深蓝与银白配色的星月哥特风礼服，采用高领白色褶皱衬衣、深蓝色束腰马甲与不对称层叠裙摆。外层披覆带有星空纹理的深蓝色短斗篷，裙身融合半透明薄纱、蕾丝花边与月亮、星辰刺绣，搭配蝴蝶结与精致高跟鞋，整体优雅而神秘。",
+      "description": "",
+      "aliases": [],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "Z.ai",
+      "category": "clothing",
+      "category_ours": "clothing",
+      "prompt": "黑白配色的暗黑哥特女仆风长裙，以白色高领衬衣搭配黑色束腰马甲和层叠式长裙。外层采用黑色披肩与宽大的不规则裙片，裙身融入几何纹样、对称刺绣和白色装饰边缘，袖口与领口点缀蕾丝花边，搭配黑白拼色长靴，整体简洁、冷峻且具有强烈的视觉对比。",
+      "description": "",
+      "aliases": [],
+      "use_image": false,
+      "image": ""
     }
   ],
   "defaults": {}
