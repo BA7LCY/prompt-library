@@ -59,7 +59,7 @@
 
 ## 配图怎么拿
 
-图片体积大，没放进 Git（只有 JSON 和说明文字在仓库里）。每个分类的配图单独打包，放在仓库的 **Releases** 里，文件名是「插件名-目录名.zip」，例如 `aiimg-衣柜-clothing.zip`、`nai-角色-character.zip`。aiimg 和 nai 都有场景、动作、物品这三类，所以文件名前面要带插件名。
+图片体积大，没放进 Git（只有 JSON 和说明文字在仓库里）。每个分类的配图单独打包，放在仓库的 **Releases** 里，文件名是「插件名-分类英文名.zip」，例如 `aiimg-clothing.zip`、`nai-character.zip`。GitHub 的附件名只认英文，所以这里用分类的英文名；aiimg 和 nai 都有场景、动作、物品这三类，所以前面还要带插件名。
 
 画风（style）那类没有任何配图，目录里只有 `studio.json`，直接导入就行。
 
