@@ -133,17 +133,6 @@
       "aliases": [],
       "use_image": false,
       "image": ""
-    },
-    {
-      "id": "",
-      "name": "动漫或游戏CG",
-      "category": "style",
-      "category_ours": "style",
-      "prompt": "动漫采用精致线稿和高完成度数字插画；游戏CG采用电影级渲染、复杂光照和概念艺术质感。",
-      "description": "",
-      "aliases": [],
-      "use_image": false,
-      "image": ""
     }
   ],
   "defaults": {}
