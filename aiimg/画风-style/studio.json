@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "presets": [],
+  "fragments": [
+    {
+      "id": "",
+      "name": "手机随手拍",
+      "category": "style",
+      "category_ours": "style",
+      "prompt": "iPhone手机真实照片、画面清晰无噪点",
+      "description": "",
+      "aliases": [],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "电影画面",
+      "category": "style",
+      "category_ours": "style",
+      "prompt": "电影级摄影与电影画面构图，浅景深，真实镜头光学效果，丰富光影层次，胶片质感，克制的色彩分级，像真实电影剧照",
+      "description": "",
+      "aliases": [],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "单反人像",
+      "category": "style",
+      "category_ours": "style",
+      "prompt": "全画幅相机拍摄，85mm人像镜头，大光圈浅景深，背景自然虚化，真实肤色，专业人像摄影",
+      "description": "",
+      "aliases": [],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "社交媒体人像",
+      "category": "style",
+      "category_ours": "style",
+      "prompt": "第三方视角拍摄，近距离真实视角，自然表情，真实生活场景，通透但不过度修饰的社交媒体照片质感",
+      "description": "",
+      "aliases": [],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "旅行街拍",
+      "category": "style",
+      "category_ours": "style",
+      "prompt": "城市街头自然抓拍，真实游客视角，生活化环境叙事，动态瞬间，纪录片式摄影",
+      "description": "",
+      "aliases": [],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "日系写真",
+      "category": "style",
+      "category_ours": "style",
+      "prompt": "柔和自然光，清新低对比色调，轻盈空气感，适度高曝光，温柔日系写真氛围",
+      "description": "",
+      "aliases": [],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "韩系写真",
+      "category": "style",
+      "category_ours": "style",
+      "prompt": "干净背景，通透肤色，柔和布光，清爽精致的韩系人像摄影，轻微时尚杂志感",
+      "description": "",
+      "aliases": [],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "胶片风",
+      "category": "style",
+      "category_ours": "style",
+      "prompt": "Kodak 胶片质感，细腻颗粒，自然复古色调，高光过渡柔和无过曝，暗部影调细腻，真实胶片冲印质感，画面右下角带有橙色数字胶片时间水印",
+      "description": "",
+      "aliases": [],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "复古港风",
+      "category": "style",
+      "category_ours": "style",
+      "prompt": "90年代香港电影风格，城市霓虹，浓郁但自然的色彩对比，复古胶片质感，夜景电影构图",
+      "description": "",
+      "aliases": [],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "新闻纪实",
+      "category": "style",
+      "category_ours": "style",
+      "prompt": "新闻现场摄影，真实采访画面，电视新闻镜头语言，未经修饰的记录感",
+      "description": "",
+      "aliases": [],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "商业广告",
+      "category": "style",
+      "category_ours": "style",
+      "prompt": "商业广告摄影，专业布光，清晰材质与高端视觉设计，时尚品牌宣传质感",
+      "description": "",
+      "aliases": [],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "纪录片",
+      "category": "style",
+      "category_ours": "style",
+      "prompt": "纪录片摄影，真实环境，非摆拍效果，自然光线，现场记录感",
+      "description": "",
+      "aliases": [],
+      "use_image": false,
+      "image": ""
+    },
+    {
+      "id": "",
+      "name": "动漫或游戏CG",
+      "category": "style",
+      "category_ours": "style",
+      "prompt": "动漫采用精致线稿和高完成度数字插画；游戏CG采用电影级渲染、复杂光照和概念艺术质感。",
+      "description": "",
+      "aliases": [],
+      "use_image": false,
+      "image": ""
+    }
+  ],
+  "defaults": {}
+}
