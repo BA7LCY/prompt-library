@@ -5,11 +5,11 @@
 | 目录 | 条目 | 配图 | 配图体积 |
 | --- | --- | --- | --- |
 | `aiimg/画风-style/` | 12 | 0 | — |
-| `aiimg/发型-hair/` | 124 | 124 | 10.1 MB |
-| `aiimg/衣柜-clothing/` | 2928 | 1947 | 167.4 MB |
+| `aiimg/发型-hair/` | 196 | 196 | 23.1 MB |
+| `aiimg/衣柜-clothing/` | 6152 | 5171 | 388.0 MB |
 | `aiimg/场景-scene/` | 84 | 7 | 0.7 MB |
-| `aiimg/动作-action/` | 247 | 132 | 10.9 MB |
-| `aiimg/表情-expression/` | 199 | 189 | 16.6 MB |
+| `aiimg/动作-action/` | 713 | 598 | 40.3 MB |
+| `aiimg/表情-expression/` | 294 | 284 | 17.9 MB |
 | `aiimg/机位-camera/` | 97 | 51 | 4.9 MB |
 | `aiimg/物品-item/` | 62 | 62 | 5.1 MB |
 

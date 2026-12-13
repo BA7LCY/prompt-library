@@ -11,20 +11,20 @@
 
 | 位置 | 条目 | 配图 | 配图体积 |
 | --- | --- | --- | --- |
-| `aiimg/` 全部 | 3753 | 2512 | 215.7 MB |
+| `aiimg/` 全部 | 7610 | 6369 | 480.0 MB |
 | `nai/` 全部 | 6879 | 6878 | 584.0 MB |
-| 合计 | 10632 | 9390 | 799.8 MB |
+| 合计 | 14489 | 13247 | 1064.0 MB |
 
 ## aiimg（摄影棚）分类
 
 | 目录 | 条目 | 配图 | 配图体积 |
 | --- | --- | --- | --- |
 | `aiimg/画风-style/` | 12 | 0 | — |
-| `aiimg/发型-hair/` | 124 | 124 | 10.1 MB |
-| `aiimg/衣柜-clothing/` | 2928 | 1947 | 167.4 MB |
+| `aiimg/发型-hair/` | 196 | 196 | 23.1 MB |
+| `aiimg/衣柜-clothing/` | 6152 | 5171 | 388.0 MB |
 | `aiimg/场景-scene/` | 84 | 7 | 0.7 MB |
-| `aiimg/动作-action/` | 247 | 132 | 10.9 MB |
-| `aiimg/表情-expression/` | 199 | 189 | 16.6 MB |
+| `aiimg/动作-action/` | 713 | 598 | 40.3 MB |
+| `aiimg/表情-expression/` | 294 | 284 | 17.9 MB |
 | `aiimg/机位-camera/` | 97 | 51 | 4.9 MB |
 | `aiimg/物品-item/` | 62 | 62 | 5.1 MB |
 
@@ -77,7 +77,7 @@
 
 ## 来源与版权
 
-- `aiimg/` 的数据整理自 [法典图鉴](https://naitag.com/)、[astrbot_plugin_selfie_image 插件](https://github.com/liyw0205/astrbot_plugin_selfie_image)、[小黑盒社区](https://www.xiaoheihe.cn/app/bbs/home)
+- `aiimg/` 的数据整理自 [法典图鉴](https://naitag.com/)、[astrbot_plugin_selfie_image 插件](https://github.com/liyw0205/astrbot_plugin_selfie_image)、[小黑盒社区](https://www.xiaoheihe.cn/app/bbs/home)、[衣姿](https://posewear.pages.dev/)
 - `nai/` 的数据来自 [法典图鉴](https://naitag.com/)
 
 - 提示词原文没有改写过，只按分类重新分文件。
