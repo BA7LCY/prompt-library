@@ -1,139 +1,344 @@
 {
-  "version": 1,
-  "presets": [],
-  "fragments": [
-    {
-      "id": "",
-      "name": "手机随手拍",
-      "category": "style",
-      "category_ours": "style",
-      "prompt": "iPhone手机真实照片、画面清晰无噪点",
-      "description": "",
-      "aliases": [],
-      "use_image": false,
-      "image": ""
-    },
-    {
-      "id": "",
-      "name": "电影画面",
-      "category": "style",
-      "category_ours": "style",
-      "prompt": "电影级摄影与电影画面构图，浅景深，真实镜头光学效果，丰富光影层次，胶片质感，克制的色彩分级，像真实电影剧照",
-      "description": "",
-      "aliases": [],
-      "use_image": false,
-      "image": ""
-    },
-    {
-      "id": "",
-      "name": "单反人像",
-      "category": "style",
-      "category_ours": "style",
-      "prompt": "全画幅相机拍摄，85mm人像镜头，大光圈浅景深，背景自然虚化，真实肤色，专业人像摄影",
-      "description": "",
-      "aliases": [],
-      "use_image": false,
-      "image": ""
-    },
-    {
-      "id": "",
-      "name": "社交媒体人像",
-      "category": "style",
-      "category_ours": "style",
-      "prompt": "第三方视角拍摄，近距离真实视角，自然表情，真实生活场景，通透但不过度修饰的社交媒体照片质感",
-      "description": "",
-      "aliases": [],
-      "use_image": false,
-      "image": ""
-    },
-    {
-      "id": "",
-      "name": "旅行街拍",
-      "category": "style",
-      "category_ours": "style",
-      "prompt": "城市街头自然抓拍，真实游客视角，生活化环境叙事，动态瞬间，纪录片式摄影",
-      "description": "",
-      "aliases": [],
-      "use_image": false,
-      "image": ""
-    },
-    {
-      "id": "",
-      "name": "日系写真",
-      "category": "style",
-      "category_ours": "style",
-      "prompt": "柔和自然光，清新低对比色调，轻盈空气感，适度高曝光，温柔日系写真氛围",
-      "description": "",
-      "aliases": [],
-      "use_image": false,
-      "image": ""
-    },
-    {
-      "id": "",
-      "name": "韩系写真",
-      "category": "style",
-      "category_ours": "style",
-      "prompt": "干净背景，通透肤色，柔和布光，清爽精致的韩系人像摄影，轻微时尚杂志感",
-      "description": "",
-      "aliases": [],
-      "use_image": false,
-      "image": ""
-    },
-    {
-      "id": "",
-      "name": "胶片风",
-      "category": "style",
-      "category_ours": "style",
-      "prompt": "Kodak 胶片质感，细腻颗粒，自然复古色调，高光过渡柔和无过曝，暗部影调细腻，真实胶片冲印质感，画面右下角带有橙色数字胶片时间水印",
-      "description": "",
-      "aliases": [],
-      "use_image": false,
-      "image": ""
-    },
-    {
-      "id": "",
-      "name": "复古港风",
-      "category": "style",
-      "category_ours": "style",
-      "prompt": "90年代香港电影风格，城市霓虹，浓郁但自然的色彩对比，复古胶片质感，夜景电影构图",
-      "description": "",
-      "aliases": [],
-      "use_image": false,
-      "image": ""
-    },
-    {
-      "id": "",
-      "name": "新闻纪实",
-      "category": "style",
-      "category_ours": "style",
-      "prompt": "新闻现场摄影，真实采访画面，电视新闻镜头语言，未经修饰的记录感",
-      "description": "",
-      "aliases": [],
-      "use_image": false,
-      "image": ""
-    },
-    {
-      "id": "",
-      "name": "商业广告",
-      "category": "style",
-      "category_ours": "style",
-      "prompt": "商业广告摄影，专业布光，清晰材质与高端视觉设计，时尚品牌宣传质感",
-      "description": "",
-      "aliases": [],
-      "use_image": false,
-      "image": ""
-    },
-    {
-      "id": "",
-      "name": "纪录片",
-      "category": "style",
-      "category_ours": "style",
-      "prompt": "纪录片摄影，真实环境，非摆拍效果，自然光线，现场记录感",
-      "description": "",
-      "aliases": [],
-      "use_image": false,
-      "image": ""
-    }
-  ],
-  "defaults": {}
+ "version": 1,
+ "presets": [],
+ "fragments": [
+  {
+   "id": "",
+   "name": "手机随手拍",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "iPhone手机真实照片、画面清晰无噪点",
+   "description": "",
+   "aliases": [],
+   "use_image": false,
+   "image": ""
+  },
+  {
+   "id": "",
+   "name": "电影画面",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "电影级摄影与电影画面构图，浅景深，真实镜头光学效果，丰富光影层次，胶片质感，克制的色彩分级，像真实电影剧照",
+   "description": "",
+   "aliases": [],
+   "use_image": false,
+   "image": ""
+  },
+  {
+   "id": "",
+   "name": "单反人像",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "全画幅相机拍摄，85mm人像镜头，大光圈浅景深，背景自然虚化，真实肤色，专业人像摄影",
+   "description": "",
+   "aliases": [],
+   "use_image": false,
+   "image": ""
+  },
+  {
+   "id": "",
+   "name": "社交媒体人像",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "第三方视角拍摄，近距离真实视角，自然表情，真实生活场景，通透但不过度修饰的社交媒体照片质感",
+   "description": "",
+   "aliases": [],
+   "use_image": false,
+   "image": ""
+  },
+  {
+   "id": "",
+   "name": "旅行街拍",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "城市街头自然抓拍，真实游客视角，生活化环境叙事，动态瞬间，纪录片式摄影",
+   "description": "",
+   "aliases": [],
+   "use_image": false,
+   "image": ""
+  },
+  {
+   "id": "",
+   "name": "日系写真",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "柔和自然光，清新低对比色调，轻盈空气感，适度高曝光，温柔日系写真氛围",
+   "description": "",
+   "aliases": [],
+   "use_image": false,
+   "image": ""
+  },
+  {
+   "id": "",
+   "name": "韩系写真",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "干净背景，通透肤色，柔和布光，清爽精致的韩系人像摄影，轻微时尚杂志感",
+   "description": "",
+   "aliases": [],
+   "use_image": false,
+   "image": ""
+  },
+  {
+   "id": "",
+   "name": "胶片风",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "Kodak 胶片质感，细腻颗粒，自然复古色调，高光过渡柔和无过曝，暗部影调细腻，真实胶片冲印质感，画面右下角带有橙色数字胶片时间水印",
+   "description": "",
+   "aliases": [],
+   "use_image": false,
+   "image": ""
+  },
+  {
+   "id": "",
+   "name": "复古港风",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "90年代香港电影风格，城市霓虹，浓郁但自然的色彩对比，复古胶片质感，夜景电影构图",
+   "description": "",
+   "aliases": [],
+   "use_image": false,
+   "image": ""
+  },
+  {
+   "id": "",
+   "name": "新闻纪实",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "新闻现场摄影，真实采访画面，电视新闻镜头语言，未经修饰的记录感",
+   "description": "",
+   "aliases": [],
+   "use_image": false,
+   "image": ""
+  },
+  {
+   "id": "",
+   "name": "商业广告",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "商业广告摄影，专业布光，清晰材质与高端视觉设计，时尚品牌宣传质感",
+   "description": "",
+   "aliases": [],
+   "use_image": false,
+   "image": ""
+  },
+  {
+   "id": "",
+   "name": "纪录片",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "纪录片摄影，真实环境，非摆拍效果，自然光线，现场记录感",
+   "description": "",
+   "aliases": [],
+   "use_image": false,
+   "image": ""
+  },
+  {
+   "id": "",
+   "name": "自然生活快照",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "自然生活快照的色彩，局部反差适中，明暗过渡柔和。",
+   "description": "风格"
+  },
+  {
+   "id": "",
+   "name": "柔和生活静帧",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "自然肤质与轻微生活抓拍感，色彩柔和，保留人物和衣料的正常局部反差。",
+   "description": "风格"
+  },
+  {
+   "id": "",
+   "name": "清晰角色电影感",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "干净克制的角色电影感影像，色彩层次明确，保留服装和配饰细节。",
+   "description": "风格"
+  },
+  {
+   "id": "",
+   "name": "暖调日常快照",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "生活化暖调胶片快照，细腻颗粒与轻微高光泛白，保留肤色、服装本色和暗部层次。",
+   "description": "风格"
+  },
+  {
+   "id": "",
+   "name": "冷调安静静帧",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "克制的冷调低饱和成像，保留肤色与服装本色，人物轮廓自然。",
+   "description": "风格"
+  },
+  {
+   "id": "",
+   "name": "复古 CCD 静帧",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "早期数码相机静帧，细颗粒、轻微压缩感和边缘泛白，保留主体的正常明暗层次。",
+   "description": "风格"
+  },
+  {
+   "id": "",
+   "name": "梦核柔焦",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "低饱和梦核氛围，背景边缘有轻微柔焦和高光晕，人物与衣料保持自然层次。",
+   "description": "风格"
+  },
+  {
+   "id": "",
+   "name": "夜景霓虹",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "克制的夜景成像，保留青蓝与少量玫红的色彩区分和暗部层次，不过度提亮夜色。",
+   "description": "风格"
+  },
+  {
+   "id": "",
+   "name": "舞台抓拍",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "舞台或时装抓拍质感，色彩反差适度，服装纹理自然，保留现场成片的不完美。",
+   "description": "风格"
+  },
+  {
+   "id": "",
+   "name": "水边数码写真",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "克制的数码写真成像，局部反光清楚、暗部保留少量细噪点，皮肤与衣料有自然质感；不均匀磨皮、不整体失焦，不改变场景原有光色或衣物干湿状态。",
+   "description": "风格"
+  },
+  {
+   "id": "",
+   "name": "冷白数码快照",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "偏冷中性的低饱和数码快照，反差适中，细节有轻微数码锐化与压缩感；保留肤色、服装本色和柔和阴影，不把白色衣料剪白。",
+   "description": "风格"
+  },
+  {
+   "id": "",
+   "name": "暖灰生活快照",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "中性略暖、低饱和的生活照片质感，灰色与深色材质层次清楚，保留自然肤质和轻微数码锐化；不添加暖色滤镜光源或改变衣装配色。",
+   "description": "风格"
+  },
+  {
+   "id": "",
+   "name": "柔灰数码快照",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "低饱和柔灰数码成像，已有明亮边缘保留少量高光泛白与自然散射，暗部有细微噪点；人物与衣料清楚，不整体蒙雾，不新增逆光或改变当前曝光方向。",
+   "description": "风格"
+  },
+  {
+   "id": "",
+   "name": "极简棚拍",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "克制的棚拍成像质感，色彩干净，服装与配饰纹理自然，不过度精修。",
+   "description": "风格"
+  },
+  {
+   "id": "",
+   "name": "动漫-偏柔光京阿尼",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "2D soft Kyoto Animation-like anime illustration",
+   "description": "2D 柔光京阿尼风格动漫插画",
+   "aliases": [
+    "偏柔光京阿尼",
+    "cartoon",
+    "2d",
+    "动漫",
+    "动画",
+    "二次元"
+   ]
+  },
+  {
+   "id": "",
+   "name": "动漫-赛璐璐",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "Pure Japanese 2D cel-shaded anime illustration with crisp line art, clean flat colors, and discrete layered shadow shapes. Retro anime screenshot texture, clear colors, and lighting consistent with the selected scene. Do not mix in painterly rendering, 3D rendering, plastic gloss, or live-action photography.",
+   "description": "纯正日系 2D 赛璐璐动漫插画，清晰线稿、干净平涂与分层色块阴影；复古动漫截图质感，色彩通透，光线方向遵循当前场景；不混入厚涂、3D 感、塑料光泽或真人摄影质感。",
+   "aliases": [
+    "赛璐璐"
+   ]
+  },
+  {
+   "id": "",
+   "name": "动漫-复古赛璐璐",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "80s-90s Japanese TV-anime cel style with steady hand-drawn contours, a slightly limited but vivid palette, hard-edged two- or three-tone shadows, and subtle film grain. Preserve the selected scene, outfit, and identity; avoid modern digital glow effects and 3D rendering.",
+   "description": "80 至 90 年代日本电视动画赛璐璐画风，稳定手绘线条、略受限但鲜明的配色、硬边两三层阴影与克制的胶片颗粒，呈现复古动画原画与胶片截图质感；保留当前场景、服装和人物细节，不加入现代数码光效或 3D 质感。",
+   "aliases": [
+    "复古赛璐璐"
+   ]
+  },
+  {
+   "id": "",
+   "name": "动漫-现代清线",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "Modern Japanese clean-line anime illustration with crisp flowing contours, precise shapes, clear vivid colors, and restrained simple shading. Keep facial, hair, and outfit details legible; avoid retro film grain, painterly rendering, and photography.",
+   "description": "现代日系清线动漫插画，线条清晰流畅、轮廓准确、色彩明快，使用简洁克制的阴影层次；人物五官、发丝和服装结构清楚，不混入复古胶片颗粒、厚涂或摄影质感。",
+   "aliases": [
+    "现代清线"
+   ]
+  },
+  {
+   "id": "",
+   "name": "动漫-水彩淡彩",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "Japanese anime illustration in light transparent watercolor, with gentle color washes and fine paper texture. Keep character contours, facial features, hair, and clothing edges clearly readable; do not let washes obscure key details.",
+   "description": "日系水彩淡彩动漫插画，透明水彩层染、轻柔色彩晕染与细腻纸面纹理；人物轮廓、五官、发丝和服装边缘保持清楚可辨，不让水彩扩散吞没关键细节。",
+   "aliases": [
+    "水彩淡彩"
+   ]
+  },
+  {
+   "id": "",
+   "name": "动漫-少女梦幻",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "Dreamy shoujo anime illustration with delicate refined linework, airy pastel colors, luminous soft shading, and a romantic atmosphere. Keep ornaments and glints restrained and preserve clear natural faces, outfits, and scenery.",
+   "description": "少女梦幻系日漫插画，纤细精致线条、轻盈粉彩配色、通透柔和的明暗与细腻浪漫气息；装饰与微光保持克制，人物五官、服装和场景仍清楚自然，不堆叠文字、符号或夸张光效。",
+   "aliases": [
+    "少女梦幻"
+   ]
+  },
+  {
+   "id": "",
+   "name": "动漫-漫画墨线",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "Japanese manga-ink illustration with expressive clean ink contours, decisive silhouettes, controlled screentone shading, and strong tonal contrast. Retain natural color and complete character details; add no speed lines, speech bubbles, text, or watermark.",
+   "description": "日系漫画墨线插画，富有变化的清晰墨线、利落轮廓、适度网点明暗和鲜明黑白层次；保留自然的色彩与完整人物细节，不添加速度线、对话框、文字或水印。",
+   "aliases": [
+    "漫画墨线"
+   ]
+  },
+  {
+   "id": "",
+   "name": "动漫-厚涂电影感",
+   "category": "style",
+   "category_ours": "style",
+   "prompt": "Cinematic painterly anime illustration with rich but organized brushwork, nuanced color transitions, and unified dramatic scene lighting. Keep faces, hair, outfit structure, and key contours readable; avoid 3D rendering and photography.",
+   "description": "电影感动漫厚涂插画，丰富但有序的笔触色层、细腻色彩过渡与统一的戏剧性场景光线；面部、发型、服装结构和关键轮廓保持清楚，不混入 3D 渲染或真人摄影。",
+   "aliases": [
+    "厚涂电影感"
+   ]
+  }
+ ],
+ "defaults": {}
 }
